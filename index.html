@@ -1,0 +1,1932 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="موقع تفاعلي لدرس الروابط الكيميائية، علوم أولى إعدادي، الوحدة الأولى: شرح وأمثلة ومعامل تفاعلية وبنك تمارين.">
+<meta name="theme-color" content="#26327e">
+<title>الروابط الكيميائية · مؤمن · أولى إعدادي</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2326327e'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23fff'/%3E%3Cellipse cx='32' cy='32' rx='24' ry='10' fill='none' stroke='%23e08a1e' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='10' ry='24' fill='none' stroke='%23e08a1e' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#132038; --ink2:#3d4b66; --paper:#f4f7fc; --card:#ffffff;
+  --brand:#26327e; --brand2:#3a49a8; --accent:#e08a1e; --teal:#0d7a68;
+  --red:#c8372d; --green:#15803d; --line:#dde4f1; --line2:#eef2f9;
+  --shadow:0 10px 26px rgba(20,32,60,.08); --shadow2:0 2px 8px rgba(20,32,60,.06);
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+  font-size:17px;line-height:1.8;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:0}
+p{margin:0 0 .7em}
+a{color:var(--brand2)}
+button{font-family:inherit}
+.wrap{width:min(100% - 28px,1040px);margin-inline:auto}
+.f{direction:ltr;unicode-bidi:isolate;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95em;font-weight:700;letter-spacing:.2px}
+sub{font-size:.72em}
+
+/* ---------- header ---------- */
+.hero{background:linear-gradient(160deg,#1d2a6e 0%,#26327e 45%,#0f1a44 100%);color:#fff;padding:22px 0 20px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -60px -90px auto;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(224,138,30,.42),transparent 62%)}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.06em;color:#b9c6f5}
+.hero h1{font-size:clamp(1.6rem,5.2vw,2.5rem);margin:.15em 0 .1em}
+.hero p{margin:0;color:#dbe3fb;font-size:.95rem}
+.credit{font-weight:800;color:#ffd79a}
+.topbar{background:#0f1738;color:#cfd8f7;border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;font-size:.85rem;font-weight:750}
+.scorepill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:4px 11px;font-size:.82rem;font-weight:800;white-space:nowrap}
+.scorepill b{color:#ffd79a}
+
+/* ---------- nav ---------- */
+.tabs{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding:6px 0;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;text-decoration:none;color:var(--ink2);font-weight:800;font-size:.92rem;padding:9px 14px;border-radius:12px;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.tabs a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* ---------- layout ---------- */
+main{padding:16px 0 96px}
+.grid{display:grid;gap:14px}
+@media(min-width:820px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow2)}
+.card h2{font-size:1.16rem;margin-bottom:.35em}
+.card h3{font-size:1.02rem;margin:.9em 0 .3em}
+.eyebrow{font-size:.74rem;font-weight:900;letter-spacing:.1em;color:var(--brand2);text-transform:uppercase}
+.lead{color:var(--ink2);font-size:1rem}
+.muted{color:#6b7791;font-size:.9rem}
+.pill{display:inline-block;background:#eef2ff;border:1px solid #d5deff;color:#26327e;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:800}
+.pill.amber{background:#fff5e6;border-color:#f6ddb6;color:#8a5a17}
+.pill.green{background:#e9f8ef;border-color:#c6ead4;color:#12653a}
+.pill.red{background:#fdecea;border-color:#f5c6c1;color:#9c2a21}
+
+/* ---------- lesson bits ---------- */
+.def{background:linear-gradient(#f6f9ff,#eef3ff);border:1px solid #d8e2fb;border-right:5px solid var(--brand2);border-radius:14px;padding:12px 14px;margin:.7em 0}
+.def b{color:var(--brand)}
+.note{background:#fffaf0;border:1px solid #f7e3bd;border-right:5px solid var(--accent);border-radius:14px;padding:12px 14px;margin:.7em 0}
+.note b{color:#8a5a17}
+.tip{background:#f2fbf6;border:1px solid #cfe9db;border-right:5px solid var(--teal);border-radius:14px;padding:12px 14px;margin:.7em 0}
+ul.clean{margin:.2em 0 .8em;padding-inline-start:1.15em}
+ul.clean li{margin-bottom:.35em}
+ol.steps{margin:.2em 0 .8em;padding-inline-start:1.3em}
+ol.steps li{margin-bottom:.4em}
+table.tb{width:100%;border-collapse:collapse;margin:.6em 0;font-size:.94rem;background:#fff}
+table.tb th,table.tb td{border:1px solid var(--line);padding:8px 9px;text-align:right;vertical-align:middle}
+table.tb thead th{background:#eef2ff;color:#26327e;font-size:.86rem;font-weight:900}
+table.tb tbody tr:nth-child(even){background:#fafbff}
+.tb .c{text-align:center}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
+.lessonlink{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow2)}
+.lessonlink:hover{border-color:#b9c6f5}
+.numdot{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:#eef2ff;color:var(--brand);display:grid;place-items:center;font-weight:900}
+.lessonlink strong{display:block;font-size:1rem}
+.lessonlink span{font-size:.85rem;color:#6b7791}
+
+/* ---------- buttons ---------- */
+.btn{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:800;font-size:.95rem;padding:11px 16px;border-radius:13px;min-height:46px;cursor:pointer;box-shadow:var(--shadow2)}
+.btn:hover{border-color:#b9c6f5}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand2)}
+.btn.ghost{background:#f6f8fd}
+.btn.amber{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.green{background:var(--green);border-color:var(--green);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.sm{padding:7px 12px;min-height:38px;font-size:.86rem;border-radius:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.spread{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+
+/* ---------- lab shell ---------- */
+.lab{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow2);overflow:hidden;margin-bottom:14px}
+.lab > header{background:linear-gradient(#f7f9ff,#eef2fb);border-bottom:1px solid var(--line);padding:12px 14px}
+.lab > header h2{font-size:1.08rem;margin:0}
+.lab > header p{margin:.15em 0 0;font-size:.87rem;color:#63708c}
+.lab .body{padding:14px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:.4em 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:11px;padding:7px 12px;font-weight:800;font-size:.92rem;cursor:pointer;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.ok{background:#e9f8ef;border-color:#9fd9b6}
+.chip.bad{background:#fdecea;border-color:#f2b7b1}
+
+/* ---------- atom svg ---------- */
+.atomwrap{display:flex;justify-content:center;background:radial-gradient(circle at 50% 40%,#f3f6ff,#e9eefc);border:1px solid #dfe6fa;border-radius:16px;padding:8px}
+.atomwrap svg{width:100%;max-width:330px;height:auto}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:.7em 0}
+.cnt{background:#f7f9ff;border:1px solid #e2e8f8;border-radius:13px;padding:8px;text-align:center}
+.cnt span{display:block;font-size:.74rem;color:#6b7791;font-weight:800}
+.cnt b{font-size:1.2rem;font-variant-numeric:tabular-nums}
+.cnt.charge b{font-size:1.15rem}
+.log{background:#0f1738;color:#dfe6ff;border-radius:13px;padding:10px 12px;font-size:.88rem;max-height:190px;overflow:auto}
+.log div{padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+.log div:last-child{border:0}
+.log b{color:#ffd79a}
+
+/* ---------- lewis builder ---------- */
+.lewisbox{position:relative;background:#fbfcff;border:1px solid #e2e8f8;border-radius:16px;padding:10px;overflow-x:auto}
+.lewis-stage{position:relative;width:100%;max-width:430px;margin:auto;aspect-ratio:1/.72}
+.atomnode{position:absolute;transform:translate(-50%,-50%);text-align:center;user-select:none}
+.atomnode .sym{font-weight:900;font-size:1.35rem;direction:ltr}
+.atomnode .brk{font-weight:900;font-size:1.35rem;color:#26327e;direction:ltr}
+.slot{cursor:pointer}
+.slot:hover{opacity:.92}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#63708c;margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-inline-end:4px}
+
+/* ---------- formula builder ---------- */
+.cross{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:.8em 0}
+.ioncard{border:2px solid #d8e2fb;border-radius:14px;padding:10px;text-align:center;background:#f7f9ff}
+.ioncard.cat{border-color:#bcd0ff;background:#f2f6ff}
+.ioncard.an{border-color:#f6d0a8;background:#fff8ef}
+.ioncard b{font-size:1.3rem;direction:ltr;display:block}
+.ioncard span{font-size:.8rem;color:#6b7791}
+.crossarrow{font-size:1.6rem;color:#9aa7c6;font-weight:900}
+.balance{display:flex;gap:10px;flex-wrap:wrap;margin:.6em 0}
+.balcard{flex:1 1 130px;background:#f7f9ff;border:1px solid #e2e8f8;border-radius:12px;padding:8px 10px;text-align:center;font-size:.9rem}
+.balcard b{display:block;font-size:1.1rem;direction:ltr}
+.inp{width:100%;font-family:inherit;font-size:1.05rem;padding:11px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+.inp:focus{outline:none;border-color:var(--brand2);box-shadow:0 0 0 3px #26327e22}
+.inp.ok{border-color:#9fd9b6;background:#f4fdf7}
+.inp.bad{border-color:#f2b7b1;background:#fff7f6}
+.inp.mono{direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.4px}
+
+/* ---------- feedback ---------- */
+.fb{border-radius:13px;padding:11px 13px;margin:.7em 0;font-size:.95rem;border:1px solid}
+.fb.ok{background:#eefbf3;border-color:#b9e4c9;color:#0f5c33}
+.fb.bad{background:#fdeeec;border-color:#f5c6c1;color:#8f241b}
+.fb.info{background:#f4f6fd;border-color:#dbe2f5;color:#33406b}
+.fb b{display:block;margin-bottom:2px}
+
+/* ---------- quiz ---------- */
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.85rem;color:#63708c;font-weight:800}
+.qbar{height:8px;background:#e7ecf8;border-radius:999px;overflow:hidden;margin:.5em 0 .9em}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#26327e,#3a49a8);border-radius:999px;transition:width .25s}
+.qprompt{font-size:1.06rem;font-weight:800;margin:.2em 0 .6em}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:right;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:11px 13px;font-size:.98rem;font-weight:650;cursor:pointer;min-height:48px}
+.opt:hover{border-color:#b9c6f5}
+.opt .k{flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:#eef2ff;color:#26327e;display:grid;place-items:center;font-weight:900;font-size:.8rem}
+.opt[data-state="pick"]{border-color:var(--brand);background:#f2f5ff}
+.opt[data-state="ok"]{border-color:#7ec99b;background:#eefbf3}
+.opt[data-state="bad"]{border-color:#e89b93;background:#fdeeec}
+.opt[data-state="ok"] .k{background:#15803d;color:#fff}
+.opt[data-state="bad"] .k{background:#c8372d;color:#fff}
+.scoreline{display:flex;gap:8px;flex-wrap:wrap;font-size:.84rem;font-weight:800;color:#3d4b66;margin-top:.5em}
+.scoreline span{background:#f4f6fd;border:1px solid #e2e8f8;border-radius:9px;padding:3px 9px}
+
+/* ---------- report ---------- */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px;text-align:center}
+.kpi span{display:block;font-size:.75rem;color:#6b7791;font-weight:800}
+.kpi b{font-size:1.45rem;font-variant-numeric:tabular-nums}
+.ringwrap{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}
+@media(max-width:560px){.ringwrap{grid-template-columns:1fr}}
+.ring{position:relative;width:150px;height:150px;margin:auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .lbl{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:900}
+.ring .lbl b{font-size:1.7rem;display:block;line-height:1}
+.ring .lbl span{font-size:.72rem;color:#6b7791}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:6px;font-size:.86rem;font-weight:750}
+.bar .track{grid-column:1/-1;height:9px;background:#e7ecf8;border-radius:999px;overflow:hidden;display:flex}
+.bar .track i{display:block;height:100%}
+.bar .track i.g{background:#15803d}
+.bar .track i.r{background:#c8372d}
+.hist{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:12px}
+.hist table{width:100%;border-collapse:collapse;font-size:.84rem}
+.hist td{padding:6px 8px;border-bottom:1px solid var(--line2)}
+.hist tr:last-child td{border:0}
+.hist .g{color:#15803d;font-weight:900}
+.hist .r{color:#c8372d;font-weight:900}
+.sharebox{background:#0f1738;color:#dfe6ff;border-radius:14px;padding:13px}
+.sharebox p{font-size:.87rem;color:#c3cdf3;margin:.2em 0 .6em}
+.sharebox .btn{width:100%;margin-bottom:8px}
+.sharebox .btn.wa{background:#25d366;border-color:#25d366;color:#0b3d22}
+.linkrow{display:flex;gap:6px;align-items:stretch;flex-wrap:nowrap}
+.linkrow .inp{flex:1 1 auto;min-width:0;width:auto;font-size:.76rem;direction:ltr;text-align:left;padding:9px 10px;min-height:42px}
+.linkrow .btn{flex:0 0 auto;width:auto;padding:0 14px;min-height:42px;font-size:.9rem}
+.reportmode{background:#fff8e6;border:1px solid #f6ddb6;border-radius:12px;padding:10px 12px;font-size:.9rem;color:#7a4c08;margin-bottom:12px}
+
+/* ---------- misc ---------- */
+.toast{position:fixed;inset-inline:0;bottom:78px;z-index:90;display:flex;justify-content:center;pointer-events:none}
+.toast div{background:#132038;color:#fff;border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.24);opacity:0;transform:translateY(8px);transition:.2s}
+.toast div.on{opacity:1;transform:none}
+footer.site{border-top:1px solid var(--line);padding:16px 0 26px;color:#6b7791;font-size:.85rem;text-align:center}
+.done{background:#e9f8ef;border:1px solid #b9e4c9;border-radius:10px;padding:2px 8px;font-size:.76rem;font-weight:900;color:#12653a}
+.hide{display:none !important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+select.inp{font-size:.95rem;padding:9px 10px;min-height:44px}
+
+/* ---------- comparison blocks ---------- */
+.cmp{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:.8em 0;background:#fff}
+.cmp-hd{display:grid;grid-template-columns:30% 35% 35%;background:#eef2ff;font-weight:900;font-size:.84rem;color:#26327e}
+.cmp-hd span{padding:8px 9px;border-inline-start:1px solid #dfe6fa}
+.cmp-hd span:first-child{border:0}
+.cmp-row{display:grid;grid-template-columns:30% 35% 35%;border-top:1px solid var(--line2)}
+.cmp-k{background:#f8faff;padding:9px;font-weight:800;font-size:.84rem;color:#3d4b66}
+.cmp-v{padding:9px;font-size:.93rem;border-inline-start:1px solid var(--line2)}
+@media(max-width:600px){
+  .cmp-hd{display:none}
+  .cmp-row{grid-template-columns:1fr;border-top:8px solid #f2f5fc;padding:6px 0}
+  .cmp-row:first-of-type{border-top:0}
+  .cmp-k{background:transparent;color:#26327e;padding:2px 10px 4px;font-size:.8rem}
+  .cmp-v{border:0;background:#f8faff;margin:3px 8px;border-radius:10px;padding:8px 10px;font-size:.94rem}
+  .cmp-v:before{content:attr(data-lbl);display:block;font-size:.7rem;font-weight:900;color:#8a5a17;margin-bottom:2px}
+}
+/* ---------- valence grid ---------- */
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:.7em 0}
+@media(min-width:820px){.vgrid{grid-template-columns:repeat(8,1fr)}}
+.vcol{background:#fff;border:1px solid var(--line);border-radius:12px;padding:7px 6px;text-align:center;box-shadow:var(--shadow2)}
+.vnum{font-weight:900;font-size:1.05rem;color:#26327e;line-height:1.2}
+.vtype{font-size:.7rem;font-weight:800;color:#6b7791;line-height:1.5}
+.vval{font-size:.76rem;font-weight:900;color:#8a5a17;margin-bottom:3px}
+.vcol .chip{padding:4px 5px;font-size:.82rem;min-height:32px;width:100%;margin-top:3px;display:block}
+/* ---------- compact hero on inner pages ---------- */
+body.inner .hero{padding:11px 0}
+body.inner .hero p{display:none}
+body.inner .hero h1{font-size:1.2rem;margin:.05em 0 0}
+body.inner .hero .kicker{font-size:.7rem}
+body.inner main{padding-top:12px}
+.xarrow{width:56px;height:70px}
+@media(max-width:420px){.xarrow{width:44px;height:60px}}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">علوم · الصف الأول الإعدادي · الوحدة الأولى</div>
+    <h1>الروابط الكيميائية</h1>
+    <p>درس الروابط الكيميائية كامل: شرح مبسّط، أمثلة من الكتاب، معامل تفاعلية، وبنك تمارين بشرح لكل إجابة. <span class="credit">إعداد د. محمد حمدي</span></p>
+  </div>
+</header>
+<div class="topbar"><div class="wrap">
+  <span>مؤمن · الترم الأول</span>
+  <span class="scorepill" id="scorepill">صح <b>0</b> · غلط <b>0</b></span>
+</div></div>
+<nav class="tabs" id="tabs">
+  <div class="wrap">
+    <a href="#/">الرئيسية</a>
+    <a href="#/lessons">الدروس</a>
+    <a href="#/labs">المعامل</a>
+    <a href="#/practice">التمارين</a>
+    <a href="#/report">التقرير</a>
+  </div>
+</nav>
+<main id="app" class="wrap"></main>
+<footer class="site">
+  <div class="wrap">
+    <div>إعداد د. محمد حمدي</div>
+    <div id="footscore" style="margin-top:2px">لسه ما بدأتش التمارين</div>
+    <div style="margin-top:6px;font-size:.8rem">النتيجة محفوظة على الجهاز ده بس. مفيش تسجيل دخول ومفيش حساب.</div>
+  </div>
+</footer>
+<div class="toast" id="toast"><div></div></div>
+<noscript><div class="wrap" style="padding:16px">الموقع محتاج تشغيل JavaScript في المتصفح.</div></noscript>
+<script>
+/* ================= عناصر ومعلومات أساسية ================= */
+const EL = {
+  H :{ar:'هيدروجين',  Z:1,  shells:[1],        type:'nonmetal', val:1, ion:'H+',  chg:+1, noble:'He', needs:1},
+  Li:{ar:'ليثيوم',    Z:3,  shells:[2,1],      type:'metal',    val:1, ion:'Li+', chg:+1, noble:'He', needs:0},
+  C :{ar:'كربون',     Z:6,  shells:[2,4],      type:'nonmetal', val:4, ion:'',    chg:0,  noble:'Ne', needs:4},
+  N :{ar:'نيتروجين',  Z:7,  shells:[2,5],      type:'nonmetal', val:3, ion:'N3-', chg:-3, noble:'Ne', needs:3},
+  O :{ar:'أكسجين',    Z:8,  shells:[2,6],      type:'nonmetal', val:2, ion:'O2-', chg:-2, noble:'Ne', needs:2},
+  F :{ar:'فلور',      Z:9,  shells:[2,7],      type:'nonmetal', val:1, ion:'F-',  chg:-1, noble:'Ne', needs:1},
+  Ne:{ar:'نيون',      Z:10, shells:[2,8],      type:'noble',    val:8, ion:'',    chg:0,  noble:'Ne', needs:0},
+  Na:{ar:'صوديوم',    Z:11, shells:[2,8,1],    type:'metal',    val:1, ion:'Na+', chg:+1, noble:'Ne', needs:0},
+  Mg:{ar:'ماغنسيوم',  Z:12, shells:[2,8,2],    type:'metal',    val:2, ion:'Mg2+',chg:+2, noble:'Ne', needs:0},
+  Al:{ar:'ألومنيوم',  Z:13, shells:[2,8,3],    type:'metal',    val:3, ion:'Al3+',chg:+3, noble:'Ne', needs:0},
+  Si:{ar:'سيليكون',   Z:14, shells:[2,8,4],    type:'nonmetal', val:4, ion:'',    chg:0,  noble:'Ar', needs:4},
+  P :{ar:'فوسفور',    Z:15, shells:[2,8,5],    type:'nonmetal', val:3, ion:'P3-', chg:-3, noble:'Ar', needs:3},
+  S :{ar:'كبريت',     Z:16, shells:[2,8,6],    type:'nonmetal', val:2, ion:'S2-', chg:-2, noble:'Ar', needs:2},
+  Cl:{ar:'كلور',      Z:17, shells:[2,8,7],    type:'nonmetal', val:1, ion:'Cl-', chg:-1, noble:'Ar', needs:1},
+  Ar:{ar:'أرجون',     Z:18, shells:[2,8,8],    type:'noble',    val:8, ion:'',    chg:0,  noble:'Ar', needs:0},
+  K :{ar:'بوتاسيوم',  Z:19, shells:[2,8,8,1],  type:'metal',    val:1, ion:'K+',  chg:+1, noble:'Ar', needs:0},
+  Ca:{ar:'كالسيوم',   Z:20, shells:[2,8,8,2],  type:'metal',    val:2, ion:'Ca2+',chg:+2, noble:'Ar', needs:0},
+  He:{ar:'هيليوم',    Z:2,  shells:[2],        type:'noble',    val:2, ion:'',    chg:0,  noble:'He', needs:0}
+};
+const SHELLNAME=['K','L','M','N'];
+
+/* ================= الدروس ================= */
+const LESSONS = [
+{id:'l1', n:'1', title:'إلكترونات التكافؤ ونوع العنصر', sub:'مفتاح الدرس كله: عدد إلكترونات المستوى الأخير', idea:'valence', body:`
+<p class="lead">لو عرفت عدد إلكترونات <b>مستوى الطاقة الأخير</b> في أي ذرة، تعرف على طول: نوع العنصر، وهل يفقد إلكترونات أم يكسبها أم يشاركها.</p>
+<div class="def"><b>إلكترونات التكافؤ (Valence electrons):</b> هي إلكترونات مستوى الطاقة الخارجي (الأخير) في الذرة. هي التي تدخل في التفاعل الكيميائي.</div>
+<p>العناصر كلها يمكن التعرف عليها من عدد إلكترونات التكافؤ، وهي ثلاثة أنواع:</p>
+<ul class="clean">
+<li><b>فلزات (Metals):</b> عدد إلكترونات التكافؤ من 1 إلى 3، وهي <b>تفقد</b> هذه الإلكترونات فتتحول إلى أيون موجب.</li>
+<li><b>لافلزات (Nonmetals):</b> عدد إلكترونات التكافؤ من 4 إلى 7، وهي <b>تكسب</b> إلكترونات أو <b>تشارك</b> بها.</li>
+<li><b>غازات نبيلة (Noble gases):</b> عدد إلكترونات التكافؤ 8 (ما عدا الهيليوم 2)، ومستواها الخارجي مكتمل، فهي <b>لا تتفاعل</b>.</li>
+</ul>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>عدد إلكترونات التكافؤ</th><th>نوع العنصر</th><th class="c">مثال</th><th class="c">التكافؤ</th></tr></thead>
+<tbody>
+<tr><td class="c">1</td><td>فلز</td><td class="c"><span class="f">Na</span></td><td class="c">أحادي</td></tr>
+<tr><td class="c">2</td><td>فلز</td><td class="c"><span class="f">Mg</span></td><td class="c">ثنائي</td></tr>
+<tr><td class="c">3</td><td>فلز</td><td class="c"><span class="f">Al</span></td><td class="c">ثلاثي</td></tr>
+<tr><td class="c">4</td><td>لافلزي</td><td class="c"><span class="f">C</span></td><td class="c">رباعي</td></tr>
+<tr><td class="c">5</td><td>لافلزي</td><td class="c"><span class="f">N</span></td><td class="c">ثلاثي</td></tr>
+<tr><td class="c">6</td><td>لافلزي</td><td class="c"><span class="f">O</span></td><td class="c">ثنائي</td></tr>
+<tr><td class="c">7</td><td>لافلزي</td><td class="c"><span class="f">F</span></td><td class="c">أحادي</td></tr>
+<tr><td class="c">8</td><td>غاز نبيل</td><td class="c"><span class="f">Ne</span></td><td class="c">صفر</td></tr>
+</tbody></table></div>
+<div class="note"><b>خلّي بالك:</b> التكافؤ (Valence) هو عدد الإلكترونات التي <b>يفقدها</b> العنصر أو <b>يكتسبها</b> أو <b>يشاركها</b>. فالفلز الذي يفقد إلكتروناً واحداً تكافؤه أحادي، واللافلزي الذي يحتاج إلكترونين تكافؤه ثنائي، والغاز النبيل تكافؤه صفر لأنه لا يفقد ولا يكتسب ولا يشارك.</div>
+<div class="tip"><b>قاعدة سريعة:</b> الفلزات: التكافؤ = عدد إلكترونات التكافؤ. اللافلزات: التكافؤ = <span class="f">8 −</span> عدد إلكترونات التكافؤ. مثال: الأكسجين عنده 6 إلكترونات تكافؤ، وتكافؤه <span class="f">8 − 6 = 2</span> أي ثنائي.</div>
+<h3>جرّب بنفسك</h3>
+<p>افتح <b>مستكشف إلكترونات التكافؤ</b> واضغط على أي عنصر لترى عدد إلكترونات التكافؤ ونوعه وتكافؤه وما سيفعله بالضبط.</p>
+`},
+{id:'l2', n:'2', title:'سلوك ذرات عناصر الجدول الدوري', sub:'لماذا لا ترتبط الغازات النبيلة؟ ولماذا تفقد الفلزات وتكسب اللافلزات؟', idea:'noble', body:`
+<h3>1) الغازات النبيلة (الخاملة)</h3>
+<p>من تركيب لويس للغازات النبيلة يتضح أن مستوى الطاقة الخارجي فيها <b>مكتمل بـ 8 إلكترونات</b>، ما عدا الهيليوم فمستواه مكتمل بـ <b>2 إلكترون</b>. ولذلك فهي عناصر <b>مستقرة</b>.</p>
+<div class="def"><b>ويترتب على ذلك:</b> عدم ارتباط ذراتها، في الظروف العادية، مع بعضها أو مع غيرها من ذرات العناصر الأخرى.</div>
+<p>شوف الأرجون <span class="f">Ar</span>: توزيعه <span class="f">2 , 8 , 8</span>، المستوى الأخير كامل. والنيون <span class="f">Ne</span>: <span class="f">2 , 8</span>، كامل كذلك. مفيش إلكترون محتاج يروح ولا يجي، فمفيش داعي للارتباط.</p>
+<h3>2) الفلزات</h3>
+<p>الفلز عنده إلكترونات قليلة في المستوى الأخير (1 أو 2 أو 3)، فمن الأسهل عليه أنه <b>يفقدها</b> ويصل إلى توزيع الغاز النبيل الذي <b>يسبقه</b> في الجدول الدوري. النتيجة: <b>أيون موجب (كاتيون)</b>.</p>
+<p>مثال: <span class="f">Na</span> (<span class="f">2 , 8 , 1</span>) يفقد إلكتروناً واحداً فيصبح <span class="f">Na+</span> (<span class="f">2 , 8</span>) مثل النيون.</p>
+<h3>3) اللافلزات</h3>
+<p>اللافلزي عنده إلكترونات كثيرة في المستوى الأخير (5 أو 6 أو 7)، فيحتاج إلكترونات قليلة فقط ليكمل المستوى. فإما:</p>
+<ul class="clean">
+<li><b>يكتسب</b> إلكترونات فيصبح <b>أيون سالب (أنيون)</b> يشبه الغاز النبيل الذي <b>يليه</b>. مثال: <span class="f">Cl</span> (<span class="f">2 , 8 , 7</span>) يكتسب إلكتروناً فيصبح <span class="f">Cl−</span> (<span class="f">2 , 8 , 8</span>) مثل الأرجون.</li>
+<li><b>يشارك</b> إلكتروناته مع لافلزي آخر فتتكون <b>رابطة تساهمية</b> (هذا موضوع الدرس الأخير).</li>
+</ul>
+<div class="note"><b>السبب في سطر واحد:</b> كل ذرة تحاول أن تصل إلى التركيب الإلكتروني المستقر لأقرب غاز نبيل لها. الفلز يفقد، واللافلزي يكسب أو يشارك، والغاز النبيل مستقر أصلاً فلا يفعل شيئاً.</div>
+`},
+{id:'l3', n:'3', title:'الأيون الموجب (الكاتيون)', sub:'ذرة الصوديوم تفقد إلكتروناً فتتحول إلى Na+', idea:'cation', body:`
+<p class="lead">ذرة الصوديوم <span class="f">Na</span> تفقد إلكتروناً لتصل إلى التوزيع الإلكتروني المستقر للغاز النبيل الأقرب لها في الجدول الدوري، وهو النيون <span class="f">Ne</span>، فتصبح أيون صوديوم <span class="f">Na+</span>.</p>
+<div class="def"><b>الأيون الموجب (الكاتيون - Cation):</b> ذرة عنصر <b>فلزي</b> فقدت إلكتروناً أو أكثر أثناء التفاعل الكيميائي. أمثلة: <span class="f">Na+</span> ، <span class="f">Mg2+</span> ، <span class="f">Al3+</span>.</div>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>المقارنة</th><th>ذرة الصوديوم <span class="f">Na</span></th><th>أيون الصوديوم <span class="f">Na+</span></th></tr></thead>
+<tbody>
+<tr><th>النوع</th><td>ذرة متعادلة</td><td>أيون موجب</td></tr>
+<tr><th>عدد البروتونات</th><td class="c">11</td><td class="c">11</td></tr>
+<tr><th>عدد الإلكترونات</th><td class="c">11</td><td class="c">10</td></tr>
+<tr><th>التوزيع الإلكتروني</th><td class="c"><span class="f">2 , 8 , 1</span></td><td class="c"><span class="f">2 , 8</span></td></tr>
+<tr><th>الشحنة الكلية</th><td class="c">0</td><td class="c">+1</td></tr>
+</tbody></table></div>
+<p>تتحول ذرة الفلز بفقد إلكترون أو أكثر إلى أيون موجب، و<b>عدد الشحنات الموجبة التي يحملها يساوي عدد الإلكترونات المفقودة</b>.</p>
+<div class="tip"><b>مما سبق يتضح أن في الأيون الموجب:</b>
+<ol class="steps">
+<li>عدد البروتونات في النواة <b>أكبر من</b> عدد الإلكترونات التي تدور حولها.</li>
+<li>عدد مستويات الطاقة حول النواة <b>أقل من</b> عدد مستويات الطاقة في الذرة.</li>
+<li>عدد الشحنات الموجبة التي يحملها <b>يساوي</b> عدد الإلكترونات المفقودة.</li>
+</ol></div>
+<p>أمثلة سريعة: الماغنسيوم <span class="f">Mg</span> (<span class="f">2 , 8 , 2</span>) يفقد إلكترونين فيصبح <span class="f">Mg2+</span> (<span class="f">2 , 8</span>)، والألومنيوم <span class="f">Al</span> (<span class="f">2 , 8 , 3</span>) يفقد ثلاثة فيصبح <span class="f">Al3+</span> (<span class="f">2 , 8</span>).</p>
+`},
+{id:'l4', n:'4', title:'الأيون السالب (الأنيون)', sub:'ذرة الكلور تكتسب إلكتروناً فتتحول إلى Cl−', idea:'anion', body:`
+<p class="lead">تعمل ذرة العنصر اللافلزي على اكتساب إلكترون أو أكثر حتى تصل إلى التوزيع الإلكتروني المستقر لأقرب غاز نبيل <b>يليها</b> في الجدول الدوري.</p>
+<div class="def"><b>الأيون السالب (الأنيون - Anion):</b> ذرة عنصر <b>لافلزي</b> اكتسبت إلكتروناً أو أكثر أثناء التفاعل الكيميائي. أمثلة: <span class="f">Cl−</span> ، <span class="f">O2−</span> ، <span class="f">N3−</span>.</div>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>المقارنة</th><th>ذرة الكلور <span class="f">Cl</span></th><th>أيون الكلوريد <span class="f">Cl−</span></th></tr></thead>
+<tbody>
+<tr><th>النوع</th><td>ذرة متعادلة</td><td>أيون سالب</td></tr>
+<tr><th>عدد البروتونات</th><td class="c">17</td><td class="c">17</td></tr>
+<tr><th>عدد الإلكترونات</th><td class="c">17</td><td class="c">18</td></tr>
+<tr><th>التوزيع الإلكتروني</th><td class="c"><span class="f">2 , 8 , 7</span></td><td class="c"><span class="f">2 , 8 , 8</span></td></tr>
+<tr><th>الشحنة الكلية</th><td class="c">0</td><td class="c">−1</td></tr>
+</tbody></table></div>
+<div class="tip"><b>مما سبق يتضح أن في الأيون السالب:</b>
+<ol class="steps">
+<li>عدد الإلكترونات التي تدور حول النواة <b>أكبر من</b> عدد البروتونات في النواة.</li>
+<li>عدد مستويات الطاقة حول النواة <b>يساوي</b> عدد مستويات الطاقة في الذرة.</li>
+<li>عدد الشحنات السالبة التي يحملها <b>يساوي</b> عدد الإلكترونات المكتسبة.</li>
+</ol></div>
+<p>أمثلة سريعة: الأكسجين <span class="f">O</span> (<span class="f">2 , 6</span>) يكتسب إلكترونين فيصبح <span class="f">O2−</span> (<span class="f">2 , 8</span>)، والنيتروجين <span class="f">N</span> (<span class="f">2 , 5</span>) يكتسب ثلاثة فيصبح <span class="f">N3−</span> (<span class="f">2 , 8</span>).</p>
+<div class="note"><b>ملحوظة مهمة:</b> عند تحول الذرة إلى أيون، فإن عدد البروتونات (والنيوترونات) يظل كما هو دون تغيير، لكن يتغير فقط <b>عدد الإلكترونات</b>.</div>
+`},
+{id:'l5', n:'5', title:'الذرة والأيون: جداول المقارنة', sub:'ثلاثة جداول بيقفلوا الفكرة تماماً', idea:'compare', body:`
+<h3>أولاً: الذرة والأيون</h3>
+<div class="cmp ">
+<div class="cmp-hd"><span></span><span>الذرة</span><span>الأيون</span></div>
+<div class="cmp-row"><div class="cmp-k">الشحنة</div><div class="cmp-v" data-lbl="الذرة">متعادلة الشحنة الكهربية.</div><div class="cmp-v" data-lbl="الأيون">موجب أو سالب الشحنة الكهربية.</div></div>
+<div class="cmp-row"><div class="cmp-k">الإلكترونات والبروتونات</div><div class="cmp-v" data-lbl="الذرة">عدد الإلكترونات بها يساوي عدد البروتونات.</div><div class="cmp-v" data-lbl="الأيون">عدد الإلكترونات به لا يساوي عدد البروتونات.</div></div>
+<div class="cmp-row"><div class="cmp-k">مستوى الطاقة الخارجي</div><div class="cmp-v" data-lbl="الذرة">مكتمل بالإلكترونات، باستثناء ذرات الغازات النبيلة.</div><div class="cmp-v" data-lbl="الأيون">مكتمل بالإلكترونات.</div></div>
+</div>
+<h3>ثانياً: الأيون الموجب (الكاتيون) والأيون السالب (الأنيون)</h3>
+<div class="cmp ">
+<div class="cmp-hd"><span></span><span>الكاتيون</span><span>الأنيون</span></div>
+<div class="cmp-row"><div class="cmp-k">التكوين</div><div class="cmp-v" data-lbl="الكاتيون">ذرة عنصر فلزي فقدت إلكتروناً أو أكثر.</div><div class="cmp-v" data-lbl="الأنيون">ذرة عنصر لافلزي اكتسبت إلكتروناً أو أكثر.</div></div>
+<div class="cmp-row"><div class="cmp-k">الشحنة</div><div class="cmp-v" data-lbl="الكاتيون">يحمل عدداً من الشحنات الموجبة يساوي عدد الإلكترونات المفقودة.</div><div class="cmp-v" data-lbl="الأنيون">يحمل عدداً من الشحنات السالبة يساوي عدد الإلكترونات المكتسبة.</div></div>
+<div class="cmp-row"><div class="cmp-k">الإلكترونات</div><div class="cmp-v" data-lbl="الكاتيون">عدد الإلكترونات فيه أقل من عدد البروتونات.</div><div class="cmp-v" data-lbl="الأنيون">عدد الإلكترونات فيه أكبر من عدد البروتونات.</div></div>
+<div class="cmp-row"><div class="cmp-k">مستويات الطاقة</div><div class="cmp-v" data-lbl="الكاتيون">أقل من عدد مستويات الطاقة في ذرته.</div><div class="cmp-v" data-lbl="الأنيون">يساوي عدد مستويات الطاقة في ذرته.</div></div>
+<div class="cmp-row"><div class="cmp-k">التوزيع الإلكتروني</div><div class="cmp-v" data-lbl="الكاتيون">يشبه التوزيع الإلكتروني لأقرب غاز نبيل يسبقه في الجدول الدوري.</div><div class="cmp-v" data-lbl="الأنيون">يشبه التوزيع الإلكتروني لأقرب غاز نبيل يليه في الجدول الدوري.</div></div>
+</div>
+<h3>ثالثاً: مثال محلول من الكتاب</h3>
+<p>أكمل الجدول: <span class="f">24Mg12</span> و <span class="f">16O8</span>.</p>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>العنصر</th><th>نوع العنصر</th><th>عدد البروتونات</th><th>عدد الإلكترونات في الأيون</th><th>نوع الأيون</th><th>شحنة الأيون</th></tr></thead>
+<tbody>
+<tr><td class="c"><span class="f">24Mg12</span></td><td>فلز</td><td class="c">12</td><td class="c">10</td><td>كاتيون</td><td class="c">+2</td></tr>
+<tr><td class="c"><span class="f">16O8</span></td><td>لافلزي</td><td class="c">8</td><td class="c">10</td><td>أنيون</td><td class="c">−2</td></tr>
+</tbody></table></div>
+<p class="muted">الطريقة: عدد البروتونات هو العدد الذري السفلي، والماغنسيوم فلز يفقد إلكترونين فيصبح <span class="f">Mg2+</span>، والأكسجين لافلزي يكتسب إلكترونين فيصبح <span class="f">O2−</span>.</p>
+`},
+{id:'l6', n:'6', title:'الترابط الأيوني', sub:'من انتقال الإلكترون إلى التجاذب الكهربي', idea:'ionic', body:`
+<p class="lead">ترتبط الذرات بعضها كيميائياً مكوّنة جزيئات عناصر أو جزيئات مركبات، ويؤدي اختلاف ترابط الذرات إلى اختلاف الخواص الفيزيائية والكيميائية للمواد الناتجة. ومن أنواع الترابط الكيميائي: <b>الترابط الأيوني</b> و<b>الترابط التساهمي</b>.</p>
+<div class="def"><b>الترابط الأيوني (Ionic bond):</b> تجاذب كهربي بين أيون موجب (كاتيون) وأيون سالب (أنيون) مكوّناً جزء مركب أيوني.</div>
+<h3>كيف يحدث؟</h3>
+<p>يوصف الترابط الكيميائي بين ذرات عنصرين مختلفين، أحدهما فلز والآخر لافلزي، بالترابط الأيوني. وعند تفاعل معظم الفلزات مع اللافلزات فإن:</p>
+<ol class="steps">
+<li>ذرة الفلز <span class="f">M</span> <b>تفقد</b> إلكترونات فتكافئ موجبة <span class="f">M+</span> (أيون موجب، كاتيون).</li>
+<li>ذرة اللافلزي <span class="f">X</span> <b>تكسب</b> إلكترونات فتكافئ سالبة <span class="f">X−</span> (أيون سالب، أنيون).</li>
+<li>يحدث <b>تجاذب كهربي</b> بين الكاتيون والأنيون لاختلافهما في الشحنة الكهربية، مكوّناً مركباً أيونياً متعادل الشحنة.</li>
+</ol>
+<div class="note"><b>الخلاصة:</b> انتقال إلكترونات + تجاذب كهربي = رابطة أيونية. الرابطة نفسها ليست الإلكترون المنتقل، لكنها <b>التجاذب</b> الذي نشأ بعد الانتقال.</div>
+<h3>تطبيق 1: كلوريد الصوديوم <span class="f">NaCl</span></h3>
+<ul class="clean">
+<li>تتحول ذرة الصوديوم <span class="f">Na</span> إلى أيون صوديوم موجب <span class="f">Na+</span> (كاتيون) لاكتسابها التركيب الإلكتروني المستقر للغاز النبيل النيون (10 إلكترونات).</li>
+<li>تتحول ذرة الكلور <span class="f">Cl</span> إلى أيون كلوريد سالب <span class="f">Cl−</span> (أنيون) لاكتسابها التركيب الإلكتروني المستقر للغاز النبيل الأرجون (18 إلكتروناً).</li>
+<li>ينشأ التجاذب الكهربي بين كاتيون الصوديوم وأنيون الكلوريد مكوّناً جزيء مركب كلوريد الصوديوم متعادل الشحنة.</li>
+</ul>
+<p>بطريقة لويس النقطية: <span class="f">Na· + ·Cl: → [Na]+ [:Cl:]−</span></p>
+<h3>تطبيق 2: أكسيد الماغنسيوم <span class="f">MgO</span></h3>
+<p><span class="f">12Mg : 2 , 8 , 2 → Mg2+</span> (يفقد إلكترونين) و <span class="f">8O : 2 , 6 → O2−</span> (يكتسب إلكترونين)، فيصبح: <span class="f">Mg· + ·O· → [Mg]2+ [O]2−</span></p>
+<p>جرّب الخطوات بنفسك في <b>مختبر بناء الأيون</b> ثم ارسمها في <b>باني نقاط لويس</b>.</p>
+`},
+{id:'l7', n:'7', title:'الصيغة الجزيئية للمركب الأيوني', sub:'طريقة التبادل والتأكد أن مجموع الشحنات صفر', idea:'formula', body:`
+<p class="lead">الصيغة الجزيئية للمركب الأيوني تُكتب <b>بتبادل أعداد شحنات</b> كل من الكاتيون والأنيون، بحيث يكون مجموع أعداد الشحنات الموجبة مساوياً لمجموع أعداد الشحنات السالبة.</p>
+<div class="def"><b>علّل:</b> المركب الأيوني متعادل الشحنة الكهربية. <b>لأنه</b> تساوى فيه أعداد الشحنات الموجبة مع أعداد الشحنات السالبة.</div>
+<h3>ثلاثة تطبيقات من الكتاب</h3>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>المركب</th><th>الكاتيون</th><th>الأنيون</th><th>التبادل</th><th>الصيغة</th></tr></thead>
+<tbody>
+<tr><td>كلوريد البوتاسيوم</td><td class="c"><span class="f">K+</span></td><td class="c"><span class="f">Cl−</span></td><td class="c"><span class="f">K1 Cl1</span></td><td class="c"><span class="f">KCl</span></td></tr>
+<tr><td>أكسيد الماغنسيوم</td><td class="c"><span class="f">Mg2+</span></td><td class="c"><span class="f">O2−</span></td><td class="c"><span class="f">Mg2 O2</span></td><td class="c"><span class="f">MgO</span></td></tr>
+<tr><td>أكسيد الألومنيوم</td><td class="c"><span class="f">Al3+</span></td><td class="c"><span class="f">O2−</span></td><td class="c"><span class="f">Al2 O3</span></td><td class="c"><span class="f">Al2O3</span></td></tr>
+</tbody></table></div>
+<div class="tip"><b>خطوات الطريقة:</b>
+<ol class="steps">
+<li>اكتب رمز الكاتيون ورمز الأنيون وبجوار كل واحد شحنته.</li>
+<li><b>بادل</b> الرقمين: شحنة الكاتيون تصبح عدد ذرات الأنيون، وشحنة الأنيون تصبح عدد ذرات الكاتيون (بدون إشارة).</li>
+<li>بسّط الأرقام لو فيها قاسم مشترك، مثل <span class="f">Mg2O2</span> تصبح <span class="f">MgO</span>.</li>
+<li>تأكد أن مجموع الشحنات = صفر.</li>
+</ol></div>
+<p>مثال التحقق في <span class="f">Al2O3</span>: <span class="f">2 × (+3) = +6</span> و <span class="f">3 × (−2) = −6</span>، والمجموع صفر. وفي <span class="f">MgO</span>: <span class="f">(+2) + (−2) = 0</span>.</p>
+<p>افتح <b>باني الصيغة الأيونية</b> وجرّب الطريقة خطوة بخطوة، ثم اختبر نفسك في <b>مصنّف نوع الرابطة</b>.</p>
+`},
+{id:'l8', n:'8', title:'الترابط التساهمي وأنواعه', sub:'مشاركة الإلكترونات: أحادية وثنائية وثلاثية', idea:'covalent', body:`
+<h3>كيف يحدث الترابط التساهمي؟</h3>
+<ul class="clean">
+<li>عند ارتباط ذرتين من عنصر لافلزي واحد أو من عنصرين لافلزيين مختلفين، <b>لا يحدث فقد أو اكتساب</b> للإلكترونات.</li>
+<li>بل <b>تشارك (تساهم)</b> كل ذرة بعدد من إلكترونات مستوى الطاقة الخارجي لها مساوٍ لعدد الإلكترونات اللازم لإكمال هذا المستوى.</li>
+<li>فيتكون <b>زوج أو أكثر من الإلكترونات</b> يكون في حياة كل من الذرتين.</li>
+<li>ويحدث <b>تداخل</b> بينهما يؤدي إلى تكوين الرابطة التساهمية.</li>
+</ul>
+<div class="def"><b>الترابط التساهمي (Covalent bond):</b> ترابط بين ذرتين من عنصرين لافلزيين مختلفين عن طريق المشاركة بالإلكترونات.</div>
+<div class="note"><b>علّل:</b> يوصف الترابط الكيميائي بين ذرات العناصر اللافلزية بالترابط التساهمي. <b>لأنه</b> يتم بمشاركة كل ذرة بالإلكترونات دون فقد أو اكتساب.</div>
+<h3>أنواع الروابط التساهمية</h3>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>النوع</th><th>الرمز</th><th>أمثلة</th></tr></thead>
+<tbody>
+<tr><td>رابطة تساهمية أحادية</td><td class="c"><span class="f">−</span></td><td>جزيء عنصر <span class="f">H2</span> ، جزيء مركب <span class="f">HCl</span> ، جزيء مركب <span class="f">H2O</span></td></tr>
+<tr><td>رابطة تساهمية ثنائية</td><td class="c"><span class="f">=</span></td><td>جزيء عنصر <span class="f">O2</span></td></tr>
+<tr><td>رابطة تساهمية ثلاثية</td><td class="c"><span class="f">≡</span></td><td>جزيء عنصر <span class="f">N2</span></td></tr>
+</tbody></table></div>
+<h3>تطبيق: جزيء الماء <span class="f">H2O</span></h3>
+<ul class="clean">
+<li>تحتاج ذرة الهيدروجين إلى <b>إلكترون واحد</b> لتصل إلى التركيب الإلكتروني المستقر للغاز النبيل الهيليوم <span class="f">He</span>.</li>
+<li>تحتاج ذرة الأكسجين إلى <b>إلكترونين</b> لتصل إلى التركيب الإلكتروني المستقر للغاز النبيل النيون <span class="f">Ne</span>.</li>
+<li>تشارك ذرة الأكسجين ذرتي هيدروجين، كل منهما بإلكترون واحد، فيتكون جزيء الماء، ويكون لكل ذرة فيه التركيب الإلكتروني المستقر، وتكون الرابطة التساهمية <b>أحادية</b>.</li>
+</ul>
+<p>بطريقة لويس النقطية: <span class="f">H· + ·O· + ·H → H − O − H</span></p>
+<h3>تطبيق: جزيء الأمونيا <span class="f">NH3</span></h3>
+<p>النيتروجين يحتاج 3 إلكترونات، وكل هيدروجين يحتاج إلكتروناً واحداً، فتتكون <b>ثلاث روابط أحادية</b>: <span class="f">3H· + ·N· → NH3</span> ويبقى على النيتروجين زوج غير مشترك.</p>
+<p>ارسمها بنفسك في <b>باني نقاط لويس</b>.</p>
+`},
+{id:'l9', n:'9', title:'خواص المركبات التساهمية ومقارنة الترابطين', sub:'الجدول الذي يجمع الدرس كله', idea:'props', body:`
+<h3>خواص المركبات التساهمية</h3>
+<div class="grid three">
+<div class="card"><div class="eyebrow">خاصية 1</div><p style="margin:.2em 0 0"><b>معظمها لا يذوب في الماء.</b></p></div>
+<div class="card"><div class="eyebrow">خاصية 2</div><p style="margin:.2em 0 0"><b>لا توصل التيار الكهربي عادة.</b></p></div>
+<div class="card"><div class="eyebrow">خاصية 3</div><p style="margin:.2em 0 0"><b>درجات انصهارها وغليانها منخفضة.</b></p></div>
+</div>
+<h3 style="margin-top:1em">الترابط الأيوني والترابط التساهمي</h3>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>الترابط الأيوني</th><th>الترابط التساهمي</th></tr></thead>
+<tbody>
+<tr><td>ينشأ بين أيون موجب لذرة عنصر فلزي وأيون سالب لذرة عنصر لافلزي.</td><td>ينشأ بين ذرتين لعنصرين لافلزيين، واحد أو مختلفين.</td></tr>
+<tr><td>يتم بفقد واكتساب الإلكترونات.</td><td>يتم بالمشاركة بالإلكترونات دون فقد أو اكتساب.</td></tr>
+<tr><td>ينشأ نتيجة للتجاذب الكهربي بين أيون موجب (كاتيون) وأيون سالب (أنيون).</td><td>ينشأ بمشاركة كل ذرة من الذرتين المرتبطتين إلكتروناً أو أكثر من إلكترونات التكافؤ المفردة.</td></tr>
+<tr><td>لا يمكن أن ينشأ بين ذرتين لعنصر واحد.</td><td>يمكن أن ينشأ بين ذرتين لعنصر واحد (لافلزي)، مثل <span class="f">H2</span>.</td></tr>
+<tr><td>ينتج عنه جزيئات مركبات فقط، مثل <span class="f">NaCl</span>.</td><td>ينتج عنه جزيئات عناصر مثل <span class="f">H2</span> أو جزيئات مركبات مثل <span class="f">HCl</span>.</td></tr>
+</tbody></table></div>
+<p>اقفل الدرس بتجربة <b>الجداول التفاعلية</b>: املأ الجداول الثلاثة بنفسك، وبعدها <b>مصنّف نوع الرابطة</b>.</p>
+`}
+];
+
+/* ============ الدرس 9 (نسخة موسعة بصفحة 151) والدرس 10 (صفحة 152) ============ */
+LESSONS[8] = {id:'l9', n:'9', title:'خواص المركبات ومقارنة الترابطين', sub:'جدول كلوريد الصوديوم وكلوريد الهيدروجين', idea:'props', body:`
+<h3>خواص المركبات الأيونية وخواص المركبات التساهمية</h3>
+<div class="cmp ">
+<div class="cmp-hd"><span></span><span>المركبات الأيونية</span><span>المركبات التساهمية</span></div>
+<div class="cmp-row"><div class="cmp-k">الذوبان في الماء</div><div class="cmp-v" data-lbl="المركبات الأيونية">معظمها تذوب في الماء.</div><div class="cmp-v" data-lbl="المركبات التساهمية">معظمها لا تذوب في الماء.</div></div>
+<div class="cmp-row"><div class="cmp-k">التوصيل الكهربي</div><div class="cmp-v" data-lbl="المركبات الأيونية">محاليلها المائية ومصهوراتها توصل التيار الكهربي.</div><div class="cmp-v" data-lbl="المركبات التساهمية">لا توصل التيار الكهربي عادة.</div></div>
+<div class="cmp-row"><div class="cmp-k">درجات الانصهار والغليان</div><div class="cmp-v" data-lbl="المركبات الأيونية">مرتفعة.</div><div class="cmp-v" data-lbl="المركبات التساهمية">منخفضة.</div></div>
+</div>
+<div class="note"><b>خد بالك من الفرق:</b> كلمة «معظمها» مهمة. المركبات الأيونية معظمها يذوب في الماء، والتساهمية معظمها لا يذوب. والتساهمية «لا توصل التيار عادة»، لأنها لا تتفكك إلى أيونات.</div>
+<h3>مقارنة كاملة: كلوريد الصوديوم <span class="f">NaCl</span> وكلوريد الهيدروجين <span class="f">HCl</span></h3>
+<p>المركبان فيهما نفس العنصرين (هيدروجين وكلور، أو صوديوم وكلور) لكن الفرق في نوع الترابط يغيّر كل شيء.</p>
+<div class="cmp ">
+<div class="cmp-hd"><span></span><span>كلوريد الصوديوم</span><span>كلوريد الهيدروجين</span></div>
+<div class="cmp-row"><div class="cmp-k">نوع المركب</div><div class="cmp-v" data-lbl="كلوريد الصوديوم">مركب أيوني</div><div class="cmp-v" data-lbl="كلوريد الهيدروجين">مركب تساهمي</div></div>
+<div class="cmp-row"><div class="cmp-k">الرابطة في الجزيء</div><div class="cmp-v" data-lbl="كلوريد الصوديوم">ينشأ نتيجة للتجاذب الكهربي بين كاتيون الصوديوم وأنيون الكلوريد.</div><div class="cmp-v" data-lbl="كلوريد الهيدروجين">ينشأ نتيجة مشاركة ذرة الكلور بإلكترون التكافؤ المفرد مع الإلكترون المكافئ لذرة الهيدروجين.</div></div>
+<div class="cmp-row"><div class="cmp-k">الحالة الفيزيائية</div><div class="cmp-v" data-lbl="كلوريد الصوديوم">صلب</div><div class="cmp-v" data-lbl="كلوريد الهيدروجين">غاز</div></div>
+<div class="cmp-row"><div class="cmp-k">درجتا الانصهار والغليان</div><div class="cmp-v" data-lbl="كلوريد الصوديوم">مرتفعة</div><div class="cmp-v" data-lbl="كلوريد الهيدروجين">منخفضة</div></div>
+<div class="cmp-row"><div class="cmp-k">إمكانية تفاعله مع محلول الصودا الكاوية</div><div class="cmp-v" data-lbl="كلوريد الصوديوم">لا يتفاعل</div><div class="cmp-v" data-lbl="كلوريد الهيدروجين">يتفاعل</div></div>
+<div class="cmp-row"><div class="cmp-k">الصيغة الحقيقية</div><div class="cmp-v" data-lbl="كلوريد الصوديوم"><span class="f">NaCl</span></div><div class="cmp-v" data-lbl="كلوريد الهيدروجين"><span class="f">HCl</span></div></div>
+<div class="cmp-row"><div class="cmp-k">تمثيل لويس النقطي</div><div class="cmp-v" data-lbl="كلوريد الصوديوم"><span class="f">[Na]+ [:Cl:]−</span></div><div class="cmp-v" data-lbl="كلوريد الهيدروجين"><span class="f">H − Cl</span></div></div>
+</div>
+<h3>الترابط الأيوني والترابط التساهمي</h3>
+<div class="cmp ">
+<div class="cmp-hd"><span></span><span>الترابط الأيوني</span><span>الترابط التساهمي</span></div>
+<div class="cmp-row"><div class="cmp-k">بين ماذا ينشأ</div><div class="cmp-v" data-lbl="الترابط الأيوني">بين أيون موجب لذرة عنصر فلزي وأيون سالب لذرة عنصر لافلزي.</div><div class="cmp-v" data-lbl="الترابط التساهمي">بين ذرتين لعنصرين لافلزيين، واحد أو مختلفين.</div></div>
+<div class="cmp-row"><div class="cmp-k">كيف يتم</div><div class="cmp-v" data-lbl="الترابط الأيوني">بفقد واكتساب الإلكترونات.</div><div class="cmp-v" data-lbl="الترابط التساهمي">بالمشاركة بالإلكترونات دون فقد أو اكتساب.</div></div>
+<div class="cmp-row"><div class="cmp-k">سبب الارتباط</div><div class="cmp-v" data-lbl="الترابط الأيوني">تجاذب كهربي بين أيون موجب (كاتيون) وأيون سالب (أنيون).</div><div class="cmp-v" data-lbl="الترابط التساهمي">مشاركة كل ذرة بإلكترون أو أكثر من إلكترونات التكافؤ المفردة.</div></div>
+<div class="cmp-row"><div class="cmp-k">ذرتان لعنصر واحد</div><div class="cmp-v" data-lbl="الترابط الأيوني">لا يمكن أن ينشأ بين ذرتين لعنصر واحد.</div><div class="cmp-v" data-lbl="الترابط التساهمي">يمكن، مثل <span class="f">H2</span>.</div></div>
+<div class="cmp-row"><div class="cmp-k">الناتج</div><div class="cmp-v" data-lbl="الترابط الأيوني">جزيئات مركبات فقط، مثل <span class="f">NaCl</span>.</div><div class="cmp-v" data-lbl="الترابط التساهمي">جزيئات عناصر مثل <span class="f">H2</span> أو مركبات مثل <span class="f">HCl</span>.</div></div>
+</div>
+<p>اقفل الدرس في <b>الجداول التفاعلية</b>: رتّب عبارات الجدولين بنفسك، وبعدها اختبر نفسك في <b>مصنّف نوع الرابطة</b>.</p>
+`};
+
+LESSONS.push({id:'l10', n:'10', title:'خواص ذرة الكربون والميثان', sub:'أربع إلكترونات مفردة تصنع سلاسل لا نهائية', idea:'carbon', body:`
+<p class="lead">ذرة الكربون حالة خاصة: عندها <b>4 إلكترونات مفردة</b> في مستوى الطاقة الأخير، ولهذا تقدر ترتبط بنفسها وترتبط بغيرها في أشكال كثيرة.</p>
+<div class="def"><b>خواص ذرة الكربون الفريدة:</b> تمتلك ذرة الكربون في مستوى الطاقة الأخير 4 إلكترونات مفردة، وتتميز ذرات الكربون بقدرتها على الارتباط مع بعضها في أشكال مختلفة في المركبات العضوية، على هيئة سلاسل.</div>
+<h3>أشكال السلاسل الكربونية</h3>
+<div class="scrollx"><table class="tb">
+<thead><tr><th>سلسلة متصلة</th><th>سلسلة متفرعة</th><th>شكل حلقي</th></tr></thead>
+<tbody>
+<tr><td>ذرات الكربون على خط واحد.</td><td>سلسلة رئيسية يخرج منها فرع.</td><td>السلسلة مقفولة على نفسها في حلقة.</td></tr>
+<tr><td class="c"><span class="f">C−C−C−C−C</span></td><td class="c"><span class="f">C−C(C)−C−C</span></td><td class="c"><span class="f">حلقة من 5 ذرات</span></td></tr>
+</tbody></table></div>
+<div class="note"><b>ملحوظة:</b> كل الأشكال السابقة تُعبّر عن سلسلة كربونية متصلة مكونة من <b>5 ذرات كربون</b>. نفس العدد من الذرات، لكن الشكل مختلف، ولذلك تختلف خواص المركب.</div>
+<p>جرّبها بنفسك في <b>مختبر أشكال الكربون</b>: ضع 5 ذرات كربون على الشبكة واعمل سلسلة متصلة، ثم متفرعة، ثم حلقة.</p>
+<h3>الميثان <span class="f">CH4</span>: أبسط مركب عضوي</h3>
+<p>يُعتبر جزيء الميثان <span class="f">CH4</span> أبسط جزيء لمركب عضوي، وفيه ترتبط ذرة كربون بأربع ذرات هيدروجين عن طريق <b>أربع روابط تساهمية أحادية</b>.</p>
+<p>بطريقة لويس النقطية: <span class="f">4H· + ·C· → CH4</span>، وذرة الكربون في المنتصف وحولها أربع ذرات هيدروجين، كل واحدة برابطة أحادية.</p>
+<div class="tip"><b>ليه الميثان تساهمي؟</b> لأن الكربون والهيدروجين كلاهما لافلزي، فالارتباط يتم بالمشاركة بالإلكترونات دون فقد أو اكتساب. الكربون يحتاج 4 إلكترونات، وكل هيدروجين يحتاج إلكتروناً واحداً، فيكتمل للجميع المستوى.</div>
+<p>ارسم الميثان بنفسك في <b>باني نقاط لويس</b>: اختر <span class="f">CH4</span> وضع الأزواج المشتركة الأربعة.</p>
+`});
+
+/* ================= الأفكار ================= */
+const IDEAS = {
+  valence:{name:'إلكترونات التكافؤ ونوع العنصر', short:'إلكترونات التكافؤ', icon:'1'},
+  noble:  {name:'سلوك الغازات النبيلة',          short:'الغازات النبيلة', icon:'2'},
+  cation: {name:'الأيون الموجب (الكاتيون)',      short:'الكاتيون', icon:'3'},
+  anion:  {name:'الأيون السالب (الأنيون)',       short:'الأنيون', icon:'4'},
+  compare:{name:'الذرة والأيون: المقارنة',        short:'المقارنة', icon:'5'},
+  ionic:  {name:'الترابط الأيوني',               short:'الترابط الأيوني', icon:'6'},
+  formula:{name:'الصيغة الجزيئية للمركبات الأيونية', short:'الصيغة الأيونية', icon:'7'},
+  covalent:{name:'الترابط التساهمي وأنواعه',     short:'الترابط التساهمي', icon:'8'},
+  props:  {name:'الخواص ومقارنة الترابطين',       short:'الخواص', icon:'9'}
+};
+
+const Q=[];
+const q=(idea,type,prompt,ans,why,extra={})=>Q.push(Object.assign({id:'q'+(Q.length+1),idea,type,prompt,ans,why},extra));
+
+/* ---------- 1) إلكترونات التكافؤ ---------- */
+q('valence','mcq','إلكترونات التكافؤ هي:',1,'إلكترونات التكافؤ هي إلكترونات مستوى الطاقة الخارجي (الأخير) في الذرة، وهي وحدها التي تدخل في التفاعل الكيميائي.',{opts:['كل إلكترونات الذرة','إلكترونات مستوى الطاقة الخارجي','إلكترونات النواة','النيوترونات']});
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة الصوديوم <span class="f">11Na</span>؟',1,'توزيع الصوديوم <span class="f">2 , 8 , 1</span>، فالمستوى الأخير فيه إلكترون واحد فقط.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة الماغنسيوم <span class="f">12Mg</span>؟',2,'توزيع الماغنسيوم <span class="f">2 , 8 , 2</span>، فالمستوى الأخير فيه إلكترونان.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة الألومنيوم <span class="f">13Al</span>؟',3,'توزيع الألومنيوم <span class="f">2 , 8 , 3</span>، فالمستوى الأخير فيه 3 إلكترونات.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة النيتروجين <span class="f">7N</span>؟',5,'توزيع النيتروجين <span class="f">2 , 5</span>، فالمستوى الأخير فيه 5 إلكترونات.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة الأكسجين <span class="f">8O</span>؟',6,'توزيع الأكسجين <span class="f">2 , 6</span>، فالمستوى الأخير فيه 6 إلكترونات.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة الفلور <span class="f">9F</span>؟',7,'توزيع الفلور <span class="f">2 , 7</span>، فالمستوى الأخير فيه 7 إلكترونات.');
+q('valence','num','كم عدد إلكترونات التكافؤ في ذرة النيون <span class="f">10Ne</span>؟',8,'توزيع النيون <span class="f">2 , 8</span>، فالمستوى الأخير مكتمل بـ 8 إلكترونات.');
+q('valence','mcq','عنصر عدد إلكترونات التكافؤ فيه 2، نوعه:',0,'الفلزات عدد إلكترونات تكافؤها من 1 إلى 3، فهي تفقدها وتصبح أيونات موجبة.',{opts:['فلز','لافلزي','غاز نبيل','ليس عنصراً']});
+q('valence','mcq','عنصر عدد إلكترونات التكافؤ فيه 7، نوعه:',1,'اللافلزات عدد إلكترونات تكافؤها من 4 إلى 7، فهي تكسب إلكترونات أو تشارك بها.',{opts:['فلز','لافلزي','غاز نبيل','فلز انتقالي']});
+q('valence','mcq','العنصر الذي عدد إلكترونات التكافؤ فيه 8 هو:',2,'عدد 8 يعني مستوى خارجياً مكتملاً، وهذا هو الغاز النبيل (ما عدا الهيليوم فمستواه مكتمل بـ 2).',{opts:['فلز','لافلزي نشط','غاز نبيل','فلز قلوي']});
+q('valence','mcq','تكافؤ العنصر الذي عدد إلكترونات التكافؤ فيه 6 هو:',1,'اللافلزي الذي عنده 6 إلكترونات تكافؤ يحتاج إلكترونين لإكمال المستوى، فتكافؤه ثنائي، مثل الأكسجين.',{opts:['أحادي','ثنائي','ثلاثي','رباعي']});
+q('valence','mcq','تكافؤ العنصر الذي عدد إلكترونات التكافؤ فيه 5 هو:',2,'اللافلزي الذي عنده 5 إلكترونات تكافؤ يحتاج 3 إلكترونات لإكمال المستوى، فتكافؤه ثلاثي، مثل النيتروجين.',{opts:['أحادي','ثنائي','ثلاثي','رباعي']});
+q('valence','mcq','تكافؤ الغاز النبيل يساوي:',0,'الغاز النبيل مستقر ولا يفقد ولا يكتسب ولا يشارك، فتكافؤه صفر.',{opts:['صفر','1','2','8']});
+q('valence','mcq','أي العناصر التالية لافلزي؟',2,'الكبريت لافلزي (6 إلكترونات تكافؤ)، أما الصوديوم والماغنسيوم والألومنيوم ففلزات.',{opts:['<span class="f">Na</span>','<span class="f">Mg</span>','<span class="f">S</span>','<span class="f">Al</span>']});
+q('valence','mcq','أي العناصر التالية فلز؟',2,'البوتاسيوم فلز (إلكترون تكافؤ واحد)، أما الأكسجين والفلور فلافلزيان والنيون غاز نبيل.',{opts:['<span class="f">O</span>','<span class="f">F</span>','<span class="f">K</span>','<span class="f">Ne</span>']});
+q('valence','mcq','عنصر عدد إلكترونات تكافؤه 3 وهو فلز، فهو:',1,'الألومنيوم فلز عدده الذري 13 وتوزيعه <span class="f">2 , 8 , 3</span>.',{opts:['<span class="f">N</span>','<span class="f">Al</span>','<span class="f">F</span>','<span class="f">Ar</span>']});
+q('valence','mcq','عنصر لافلزي عدد إلكترونات تكافؤه 6، هو:',2,'الأكسجين توزيعه <span class="f">2 , 6</span>، فهو لافلزي عنده 6 إلكترونات تكافؤ.',{opts:['<span class="f">Na</span>','<span class="f">Ne</span>','<span class="f">O</span>','<span class="f">Mg</span>']});
+q('valence','mcq','الفلزات في الجدول الدوري:',1,'الفلزات تفقد إلكترونات التكافؤ، ولهذا تصبح أيونات موجبة.',{opts:['تكسب إلكترونات','تفقد إلكترونات','لا تتفاعل','تشارك فقط']});
+q('valence','mcq','عدد إلكترونات التكافؤ في ذرة الكلور <span class="f">17Cl</span> يساوي:',3,'توزيع الكلور <span class="f">2 , 8 , 7</span>، فالمستوى الأخير فيه 7 إلكترونات.',{opts:['2','5','6','7']});
+
+/* ---------- 2) الغازات النبيلة ---------- */
+q('noble','mcq','لماذا لا ترتبط ذرات الغازات النبيلة مع غيرها في الظروف العادية؟',1,'لأن مستوى الطاقة الخارجي فيها مكتمل بالإلكترونات (8، والهيليوم 2)، فهي مستقرة ولا تحتاج إلكترونات.',{opts:['لأنها ثقيلة جداً','لأن مستوى طاقتها الخارجي مكتمل بالإلكترونات','لأنها فلزات','لأن عدد بروتوناتها كبير']});
+q('noble','num','كم عدد إلكترونات مستوى الطاقة الخارجي في ذرة الأرجون <span class="f">18Ar</span>؟',8,'توزيع الأرجون <span class="f">2 , 8 , 8</span>، فمستواه الخارجي مكتمل بـ 8 إلكترونات.');
+q('noble','num','كم عدد إلكترونات مستوى الطاقة الخارجي في ذرة الهيليوم <span class="f">2He</span>؟',2,'الهيليوم هو الاستثناء: مستواه الوحيد مكتمل بإلكترونين فقط، ومع ذلك فهو مستقر.');
+q('noble','config','اكتب التوزيع الإلكتروني لذرة الأرجون <span class="f">18Ar</span> (اكتب الأرقام مفصولة بفواصل، مثل <span class="f">2 , 8</span>):','2,8,8','الأرجون عدده الذري 18: أول مستوى 2، الثاني 8، الثالث 8، فيكون <span class="f">2 , 8 , 8</span>.');
+q('noble','mcq','بعد أن يفقد الصوديوم إلكتروناً واحداً، يشبه توزيعه الإلكتروني:',1,'<span class="f">Na+</span> توزيعه <span class="f">2 , 8</span>، وهو نفس توزيع النيون <span class="f">Ne</span> الذي يسبقه في الجدول الدوري.',{opts:['الهيليوم','النيون','الأرجون','الكلور']});
+q('noble','mcq','أيون الكلوريد <span class="f">Cl−</span> يشبه في توزيعه الإلكتروني:',2,'<span class="f">Cl−</span> توزيعه <span class="f">2 , 8 , 8</span>، وهو نفس توزيع الأرجون <span class="f">Ar</span> الذي يليه في الجدول الدوري.',{opts:['النيون','الهيليوم','الأرجون','الصوديوم']});
+q('noble','num','كم عدد إلكترونات ذرة النيون <span class="f">10Ne</span>؟',10,'العدد الذري للنيون 10، والذرة المتعادلة عدد إلكتروناتها يساوي عدد بروتوناتها.');
+q('noble','mcq','أي مما يلي غاز نبيل؟',2,'النيون غاز نبيل مستقر، أما الباقي ففلزات ولافلزات.',{opts:['<span class="f">Na</span>','<span class="f">Cl</span>','<span class="f">Ne</span>','<span class="f">Mg</span>']});
+q('noble','mcq','الهيليوم يختلف عن بقية الغازات النبيلة في أن:',0,'مستوى الطاقة الخارجي للهيليوم مكتمل بإلكترونين فقط، وليس بثمانية.',{opts:['مستواه الخارجي مكتمل بإلكترونين','لا يوجد به إلكترونات','عدد إلكترونات تكافؤه 8','يحتاج إلكترونين ليكتمل']});
+q('noble','mcq','الغاز النبيل الذي يشبه توزيع أيون الماغنسيوم <span class="f">Mg2+</span> هو:',1,'<span class="f">Mg2+</span> توزيعه <span class="f">2 , 8</span> وهو نفس توزيع النيون.',{opts:['الهيليوم','النيون','الأرجون','الكريبتون']});
+q('noble','mcq','ذرة الغاز النبيل تكون:',0,'مستقرة، لأن مستوى طاقتها الخارجي مكتمل، فلا تفقد ولا تكتسب إلكترونات.',{opts:['مستقرة ولا تتفاعل','تفقد إلكتروناتها','تكسب إلكترونات','تشارك بإلكتروناتها']});
+q('noble','mcq','الغاز النبيل الأقرب للألومنيوم <span class="f">13Al</span> بعد أن يفقد إلكتروناته الثلاثة هو:',1,'<span class="f">Al3+</span> توزيعه <span class="f">2 , 8</span>، وهو توزيع النيون الذي يسبق الألومنيوم.',{opts:['الهيليوم','النيون','الأرجون','الكلور']});
+
+/* ---------- 3) الكاتيون ---------- */
+q('cation','num','كم عدد البروتونات في أيون الصوديوم <span class="f">Na+</span>؟',11,'عند تحول الذرة إلى أيون لا يتغير عدد البروتونات، فالصوديوم عدده الذري 11 دائماً.');
+q('cation','num','كم عدد الإلكترونات في أيون الصوديوم <span class="f">Na+</span>؟',10,'ذرة الصوديوم 11 إلكتروناً، وقد فقدت إلكتروناً واحداً، فبقي 10 إلكترونات.');
+q('cation','charge','ما شحنة أيون الماغنسيوم الناتج من ذرة <span class="f">12Mg</span>؟','+2','الماغنسيوم فلز يفقد إلكترونين ليصل إلى توزيع النيون، فيحمل شحنتين موجبتين.');
+q('cation','num','كم عدد الإلكترونات في أيون الماغنسيوم <span class="f">Mg2+</span>؟',10,'ذرة الماغنسيوم 12 إلكتروناً، وفقدت إلكترونين، فبقي 10 إلكترونات.');
+q('cation','num','كم عدد البروتونات في أيون الماغنسيوم <span class="f">Mg2+</span>؟',12,'البروتونات لا تتغير عند تكوين الأيون، وعددها يساوي العدد الذري للماغنسيوم.');
+q('cation','num','كم عدد الإلكترونات في أيون الألومنيوم <span class="f">Al3+</span>؟',10,'ذرة الألومنيوم 13 إلكتروناً، وفقدت ثلاثة، فبقي 10 إلكترونات.');
+q('cation','charge','ما شحنة أيون الألومنيوم <span class="f">Al3+</span>؟','+3','الألومنيوم يفقد 3 إلكترونات، وعدد الشحنات الموجبة يساوي عدد الإلكترونات المفقودة.');
+q('cation','config','اكتب التوزيع الإلكتروني لأيون الصوديوم <span class="f">Na+</span>:','2,8','ذرة الصوديوم <span class="f">2 , 8 , 1</span> تفقد إلكترون المستوى الأخير، فيصبح التوزيع <span class="f">2 , 8</span>.');
+q('cation','config','اكتب التوزيع الإلكتروني لأيون الماغنسيوم <span class="f">Mg2+</span>:','2,8','ذرة الماغنسيوم <span class="f">2 , 8 , 2</span> تفقد إلكتروني المستوى الأخير، فيصبح التوزيع <span class="f">2 , 8</span>.');
+q('cation','mcq','في الأيون الموجب، عدد البروتونات:',0,'لأن الأيون الموجب فقد إلكترونات، فبقيت البروتونات أكثر من الإلكترونات، وهذا سبب الشحنة الموجبة.',{opts:['أكبر من عدد الإلكترونات','أقل من عدد الإلكترونات','يساوي عدد الإلكترونات','يساوي صفراً']});
+q('cation','mcq','عدد الشحنات الموجبة التي يحملها الكاتيون يساوي:',1,'كل إلكترون يفقده الفلز يترك شحنة موجبة زائدة، فعدد الشحنات = عدد الإلكترونات المفقودة.',{opts:['عدد البروتونات','عدد الإلكترونات المفقودة','عدد النيوترونات','عدد مستويات الطاقة']});
+q('cation','mcq','عدد مستويات الطاقة في الأيون الموجب مقارنة بذرته:',0,'لأن الفلز يفقد إلكترونات المستوى الخارجي كله، فيقل عدد المستويات بمستوى واحد.',{opts:['أقل','أكبر','يساوي','يتضاعف']});
+q('cation','mcq','أيون البوتاسيوم <span class="f">19K</span> بعد أن يفقد إلكتروناً واحداً يشبه في توزيعه:',2,'<span class="f">K+</span> توزيعه <span class="f">2 , 8 , 8</span>، وهو توزيع الأرجون الذي يسبق البوتاسيوم.',{opts:['الهيليوم','النيون','الأرجون','الكلور']});
+q('cation','text','اكتب رمز أيون البوتاسيوم (بعد أن يفقد إلكتروناً واحداً):',['k+','+k'],'البوتاسيوم فلز يفقد إلكتروناً واحداً فيصبح <span class="f">K+</span>.');
+q('cation','mcq','الأيون الموجب ينتج من:',0,'الكاتيون ينتج من ذرة فلز فقدت إلكتروناً أو أكثر، أما الأنيون فينتج من لافلزي اكتسب.',{opts:['ذرة فلز فقدت إلكترونات','ذرة لافلزي اكتسبت إلكترونات','ذرة فلز اكتسبت إلكترونات','غاز نبيل فقد إلكتروناً']});
+q('cation','num','كم عدد الإلكترونات في أيون البوتاسيوم <span class="f">K+</span>؟',18,'ذرة البوتاسيوم 19 إلكتروناً، وفقدت إلكتروناً واحداً، فبقي 18 إلكتروناً.');
+q('cation','mcq','أي مما يلي أيون موجب؟',3,'<span class="f">Al3+</span> أيون موجب لأن الألومنيوم فلز فقد 3 إلكترونات، والباقي أيونات سالبة أو ذرات.',{opts:['<span class="f">Cl−</span>','<span class="f">O2−</span>','<span class="f">N3−</span>','<span class="f">Al3+</span>']});
+q('cation','mcq','عند تكوين أيون موجب، عدد النيوترونات في النواة:',2,'الذي يتغير فقط هو عدد الإلكترونات، أما البروتونات والنيوترونات فتبقى كما هي.',{opts:['يقل','يزيد','لا يتغير','يصبح صفراً']});
+
+/* ---------- 4) الأنيون ---------- */
+q('anion','num','كم عدد الإلكترونات في أيون الكلوريد <span class="f">Cl−</span>؟',18,'ذرة الكلور 17 إلكتروناً، واكتسبت إلكتروناً واحداً، فأصبح عندها 18 إلكتروناً.');
+q('anion','num','كم عدد البروتونات في أيون الكلوريد <span class="f">Cl−</span>؟',17,'البروتونات لا تتغير عند تكوين الأيون، وعددها يساوي العدد الذري للكلور.');
+q('anion','charge','ما شحنة أيون الأكسجين الناتج من ذرة <span class="f">8O</span>؟','-2','الأكسجين يحتاج إلكترونين لإكمال مستواه الخارجي، فيكتسبهما ويحمل شحنتين سالبتين.');
+q('anion','num','كم عدد الإلكترونات في أيون الأكسجين <span class="f">O2−</span>؟',10,'ذرة الأكسجين 8 إلكترونات، واكتسبت إلكترونين، فأصبح عندها 10 إلكترونات.');
+q('anion','charge','ما شحنة أيون النيتروجين <span class="f">N3−</span>؟','-3','النيتروجين عنده 5 إلكترونات تكافؤ ويحتاج 3، فيكتسبها ويحمل 3 شحنات سالبة.');
+q('anion','num','كم عدد الإلكترونات في أيون النيتروجين <span class="f">N3−</span>؟',10,'ذرة النيتروجين 7 إلكترونات، واكتسبت ثلاثة، فأصبح عندها 10 إلكترونات.');
+q('anion','num','كم عدد الإلكترونات في أيون الفلوريد <span class="f">F−</span>؟',10,'ذرة الفلور 9 إلكترونات، واكتسبت إلكتروناً واحداً، فأصبح عندها 10 إلكترونات.');
+q('anion','charge','ما شحنة أيون الفلوريد <span class="f">F−</span>؟','-1','الفلور يحتاج إلكتروناً واحداً فقط لإكمال مستواه، فيكتسبه ويحمل شحنة سالبة واحدة.');
+q('anion','config','اكتب التوزيع الإلكتروني لأيون الكلوريد <span class="f">Cl−</span>:','2,8,8','ذرة الكلور <span class="f">2 , 8 , 7</span> تكتسب إلكتروناً فيصبح توزيعها <span class="f">2 , 8 , 8</span> مثل الأرجون.');
+q('anion','config','اكتب التوزيع الإلكتروني لأيون الأكسجين <span class="f">O2−</span>:','2,8','ذرة الأكسجين <span class="f">2 , 6</span> تكتسب إلكترونين فيصبح توزيعها <span class="f">2 , 8</span> مثل النيون.');
+q('anion','mcq','في الأيون السالب، عدد الإلكترونات:',0,'لأن الأنيون اكتسب إلكترونات، فأصبحت الإلكترونات أكثر من البروتونات، وهذا سبب الشحنة السالبة.',{opts:['أكبر من عدد البروتونات','أقل من عدد البروتونات','يساوي عدد البروتونات','يساوي صفراً']});
+q('anion','mcq','عدد الشحنات السالبة التي يحملها الأنيون يساوي:',1,'كل إلكترون يكتسبه اللافلزي يضيف شحنة سالبة، فعدد الشحنات = عدد الإلكترونات المكتسبة.',{opts:['عدد النيوترونات','عدد الإلكترونات المكتسبة','عدد البروتونات','عدد المستويات']});
+q('anion','mcq','عدد مستويات الطاقة في الأنيون مقارنة بذرته:',2,'اللافلزي يكتسب إلكترونات في نفس المستوى الأخير، فلا يزيد عدد المستويات ولا يقل.',{opts:['أقل','أكبر','يساوي','يصبح مستوى واحداً']});
+q('anion','mcq','الأيون السالب ينتج من:',1,'الأنيون ذرة لافلزي اكتسبت إلكتروناً أو أكثر أثناء التفاعل الكيميائي.',{opts:['ذرة فلز فقدت إلكترونات','ذرة لافلزي اكتسبت إلكترونات','ذرة فلز اكتسبت إلكترونات','غاز نبيل فقد إلكتروناً']});
+q('anion','num','كم عدد الإلكترونات في أيون الكبريت <span class="f">S2−</span>؟',18,'ذرة الكبريت 16 إلكتروناً، واكتسبت إلكترونين، فأصبح عندها 18 إلكتروناً.');
+q('anion','mcq','أي مما يلي أيون سالب؟',0,'<span class="f">O2−</span> أيون سالب لأن الأكسجين لافلزي اكتسب إلكترونين.',{opts:['<span class="f">O2−</span>','<span class="f">Na+</span>','<span class="f">Mg2+</span>','<span class="f">K+</span>']});
+q('anion','mcq','أيون الكلوريد <span class="f">Cl−</span> يتكون عندما:',2,'الكلور لافلزي عنده 7 إلكترونات تكافؤ، فيكتسب إلكتروناً واحداً ليكمل الثمانية.',{opts:['يفقد الكلور إلكتروناً','يفقد الكلور سبعة إلكترونات','يكتسب الكلور إلكتروناً واحداً','يكتسب الكلور سبعة إلكترونات']});
+q('anion','mcq','عنصر <span class="f">8O</span> يصل إلى التركيب المستقر عن طريق:',1,'الأكسجين لافلزي عنده 6 إلكترونات تكافؤ، فيكتسب إلكترونين ليصل إلى <span class="f">2 , 8</span>.',{opts:['فقد إلكترونين','اكتساب إلكترونين','فقد ستة إلكترونات','اكتساب ستة إلكترونات']});
+
+/* ---------- 5) المقارنة ---------- */
+q('compare','mcq','الذرة متعادلة الشحنة الكهربية لأن:',1,'في الذرة المتعادلة عدد الإلكترونات السالبة يساوي عدد البروتونات الموجبة، فتتلاشى الشحنتان.',{opts:['عدد النيوترونات يساوي عدد البروتونات','عدد الإلكترونات يساوي عدد البروتونات','مستوى الطاقة الخارجي مكتمل','عدد الإلكترونات أكبر من البروتونات']});
+q('compare','mcq','مستوى الطاقة الخارجي في الأيون يكون:',0,'الأيون يتكون لكي يصل إلى التركيب المستقر، فمستواه الخارجي مكتمل بالإلكترونات دائماً.',{opts:['مكتملاً بالإلكترونات','غير مكتمل','خالياً من الإلكترونات','مساوياً للذرة دائماً']});
+q('compare','mcq','عند تحول الذرة إلى أيون يتغير:',2,'عدد البروتونات والنيوترونات يبقى كما هو، والذي يتغير هو عدد الإلكترونات فقط.',{opts:['عدد البروتونات','عدد النيوترونات','عدد الإلكترونات فقط','عدد البروتونات والنيوترونات']});
+q('compare','mcq','الكاتيون ينتج من فلز فقد إلكترونات، والأنيون ينتج من:',0,'الأنيون ينتج من ذرة لافلزي اكتسبت إلكتروناً أو أكثر.',{opts:['لافلزي اكتسب إلكترونات','فلز اكتسب إلكترونات','غاز نبيل فقد إلكتروناً','فلز فقد بروتوناً']});
+q('compare','mcq','عدد مستويات الطاقة في الأنيون مقارنة بذرته:',2,'اللافلزي يكتسب في نفس المستوى الأخير، فعدد المستويات يبقى كما هو.',{opts:['أقل','أكبر','يساوي','لا يمكن تحديده']});
+q('compare','mcq','عدد مستويات الطاقة في الكاتيون مقارنة بذرته:',0,'الفلز يفقد إلكترونات المستوى الخارجي، فيقل عدد المستويات بمستوى واحد.',{opts:['أقل','أكبر','يساوي','يتضاعف']});
+q('compare','mcq','العنصر <span class="f">12Mg</span> في أيونه <span class="f">Mg2+</span> يكون:',1,'الماغنسيوم فلز يفقد إلكترونين فيصبح كاتيون شحنته +2.',{opts:['أنيوناً شحنته −2','كاتيوناً شحنته +2','ذرة متعادلة','غازاً نبيلاً']});
+q('compare','mcq','العنصر <span class="f">8O</span> في أيونه <span class="f">O2−</span> يكون:',2,'الأكسجين لافلزي يكتسب إلكترونين فيصبح أنيوناً شحنته −2.',{opts:['كاتيوناً شحنته +2','ذرة متعادلة','أنيوناً شحنته −2','غازاً نبيلاً']});
+q('compare','num','في ذرة <span class="f">24Mg12</span>، كم عدد النيوترونات؟',12,'عدد النيوترونات = العدد الكتلي − العدد الذري = <span class="f">24 − 12 = 12</span>.');
+q('compare','multi','أكمل الجدول للعنصر <span class="f">24Mg12</span>:',null,'الماغنسيوم فلز عدده الذري 12، يفقد إلكترونين فيصبح كاتيون <span class="f">Mg2+</span> فيه 10 إلكترونات وشحنته +2.',{rows:[{label:'نوع العنصر',ans:['فلز']},{label:'عدد البروتونات',ans:['12']},{label:'عدد الإلكترونات في الأيون',ans:['10']},{label:'نوع الأيون',ans:['كاتيون','أيون موجب']},{label:'شحنة الأيون',ans:['+2','2+']}]});
+q('compare','multi','أكمل الجدول للعنصر <span class="f">16O8</span>:',null,'الأكسجين لافلزي عدده الذري 8، يكتسب إلكترونين فيصبح أنيون <span class="f">O2−</span> فيه 10 إلكترونات وشحنته −2.',{rows:[{label:'نوع العنصر',ans:['لافلزي','لا فلزي']},{label:'عدد البروتونات',ans:['8']},{label:'عدد الإلكترونات في الأيون',ans:['10']},{label:'نوع الأيون',ans:['أنيون','أيون سالب']},{label:'شحنة الأيون',ans:['-2','2-']}]});
+q('compare','mcq','أي الجمل الآتية صحيحة؟',3,'الجملة الصحيحة: أيون الصوديوم فيه 11 بروتوناً و10 إلكترونات، أي أن البروتونات أكثر.',{opts:['ذرة الصوديوم فيها 10 إلكترونات','أيون الكلوريد فيه 17 إلكتروناً','أيون الماغنسيوم شحنته سالبة','أيون الصوديوم فيه بروتونات أكثر من الإلكترونات']});
+q('compare','mcq','أي الجمل الآتية خطأ؟',1,'هذه الجملة خطأ: أيون الكلوريد <span class="f">Cl−</span> شحنته سالبة، وليس موجباً.',{opts:['ذرة الأكسجين متعادلة','أيون الكلوريد شحنته موجبة','أيون الصوديوم فيه 10 إلكترونات','الغازات النبيلة لا ترتبط']});
+q('compare','mcq','الفرق بين الذرة والأيون في مستوى الطاقة الخارجي:',1,'مستوى الطاقة الخارجي في الذرة مكتمل فقط في الغازات النبيلة، أما في الأيون فمكتمل دائماً.',{opts:['لا يوجد فرق','مكتمل في الأيون دائماً، وفي الذرة باستثناء الغازات النبيلة','مكتمل في الذرة دائماً','كلاهما غير مكتمل']});
+q('compare','mcq','أيون <span class="f">Na+</span> يختلف عن ذرة <span class="f">Na</span> في:',2,'الاختلاف في عدد الإلكترونات: 10 في الأيون مقابل 11 في الذرة، وبالتالي تختلف الشحنة والتوزيع.',{opts:['عدد البروتونات','عدد النيوترونات','عدد الإلكترونات','نوع العنصر']});
+
+/* ---------- 6) الترابط الأيوني ---------- */
+q('ionic','mcq','الترابط الأيوني ينشأ بين:',1,'الترابط الأيوني يوصف بين ذرات عنصرين مختلفين، أحدهما فلز والآخر لافلزي.',{opts:['ذرتين لافلزيين','فلز ولافلزي','ذرتين من نفس العنصر','غازين نبيلين']});
+q('ionic','mcq','الترابط الأيوني هو:',2,'الرابطة الأيونية هي التجاذب الكهربي بين أيون موجب وأيون سالب مكوّناً جزء مركب أيوني.',{opts:['مشاركة إلكترونات بين ذرتين','انتقال بروتونات من ذرة إلى أخرى','تجاذب كهربي بين أيون موجب وأيون سالب','تداخل بين ذرتين لافلزيين']});
+q('ionic','mcq','في جزيء كلوريد الصوديوم <span class="f">NaCl</span> يتحول الصوديوم إلى:',0,'الصوديوم فلز يفقد إلكتروناً فيصبح كاتيون <span class="f">Na+</span>.',{opts:['كاتيون','أنيون','غاز نبيل','ذرة متعادلة']});
+q('ionic','mcq','في <span class="f">NaCl</span> ينتقل الإلكترون من:',1,'الفلز (الصوديوم) يفقد الإلكترون، واللافلزي (الكلور) يكتسبه.',{opts:['الكلور إلى الصوديوم','الصوديوم إلى الكلور','النواة إلى المدار','لا ينتقل أي إلكترون']});
+q('ionic','num','كم عدد الإلكترونات المنتقلة في تكوين <span class="f">NaCl</span>؟',1,'الصوديوم يفقد إلكتروناً واحداً والكلور يكتسبه، فعدد الإلكترونات المنتقلة إلكترون واحد.');
+q('ionic','num','كم عدد الإلكترونات المنتقلة في تكوين <span class="f">MgO</span>؟',2,'الماغنسيوم يفقد إلكترونين والأكسجين يكتسبهما، فعدد الإلكترونات المنتقلة اثنان.');
+q('ionic','mcq','علّل: المركب الأيوني متعادل الشحنة الكهربية، لأنه:',1,'لأن عدد الشحنات الموجبة للكاتيونات يساوي عدد الشحنات السالبة للأنيونات.',{opts:['عدد ذراته زوجي','تساوى عدد الشحنات الموجبة مع السالبة','كل ذراته فلزات','لا يحتوي إلكترونات']});
+q('ionic','mcq','أي مما يلي مركب أيوني؟',2,'<span class="f">CaCl2</span> مركب من فلز (كالسيوم) ولافلزي (كلور)، فهو أيوني، أما الباقي فمركبات تساهمية.',{opts:['<span class="f">H2O</span>','<span class="f">HCl</span>','<span class="f">CaCl2</span>','<span class="f">N2</span>']});
+q('ionic','mcq','الترابط الأيوني لا يمكن أن ينشأ بين:',0,'لأنه يحتاج أيوناً موجباً وأيوناً سالباً، أي عنصرين مختلفين أحدهما فلز والآخر لافلزي.',{opts:['ذرتين لعنصر واحد','ذرتي صوديوم وكلور','أيون موجب وأيون سالب','فلز ولافلزي']});
+q('ionic','mcq','في لويس النقطية، أيون الصوديوم <span class="f">Na+</span> يُكتب:',1,'<span class="f">Na+</span> فقد إلكترون التكافؤ الوحيد، فليس حوله أي نقاط، ويوضع بين قوسين مع الشحنة.',{opts:['بنقطة واحدة','بلا نقاط بين قوسين مع الشحنة +','بثماني نقاط','بسبع نقاط']});
+q('ionic','mcq','في <span class="f">NaCl</span>، أيون الكلوريد يُكتب في لويس النقطية:',2,'الكلور بعد الاكتساب عنده 8 إلكترونات، فتُكتب ثماني نقاط بين قوسين مع الشحنة −.',{opts:['بسبع نقاط','بلا نقاط','بثماني نقاط بين قوسين مع الشحنة −','بنقطة واحدة']});
+q('ionic','mcq','سبب التجاذب بين <span class="f">Na+</span> و <span class="f">Cl−</span> هو:',0,'اختلاف الشحنة الكهربية بين الأيون الموجب والأيون السالب يخلق تجاذباً كهربياً.',{opts:['اختلاف الشحنة الكهربية','تشابه الشحنة','مشاركة الإلكترونات','وجود النيوترونات']});
+q('ionic','mcq','الماغنسيوم في <span class="f">MgO</span> يفقد إلكترونين ليصل إلى توزيع:',1,'<span class="f">Mg2+</span> توزيعه <span class="f">2 , 8</span> وهو توزيع النيون.',{opts:['الهيليوم','النيون','الأرجون','الكلور']});
+q('ionic','mcq','الأكسجين في <span class="f">MgO</span> يكتسب إلكترونين ليصل إلى توزيع:',1,'<span class="f">O2−</span> توزيعه <span class="f">2 , 8</span> وهو توزيع النيون.',{opts:['الهيليوم','النيون','الأرجون','الصوديوم']});
+q('ionic','mcq','أي الجمل الآتية تصف تكوين الرابطة الأيونية وصفاً صحيحاً؟',2,'الفلز يفقد إلكترونات، واللافلزي يكتسبها، ثم يحدث تجاذب كهربي بين الأيونين.',{opts:['الذرتان تشاركان بالإلكترونات','كل ذرة تفقد إلكترونين','الفلز يفقد واللافلزي يكتسب ثم يحدث تجاذب كهربي','النيوترونات تنتقل بين الذرتين']});
+q('ionic','mcq','عدد الأيونات في جزيء <span class="f">NaCl</span>:',1,'جزيء <span class="f">NaCl</span> يتكون من أيون صوديوم واحد وأيون كلوريد واحد.',{opts:['أيون واحد','أيونان','ثلاثة أيونات','أربعة أيونات']});
+q('ionic','mcq','الجزء الناتج من تجاذب الكاتيون والأنيون يسمى:',2,'يسمى جزء مركب أيوني، وهو متعادل الشحنة.',{opts:['ذرة','جزيء عنصر','جزء مركب أيوني','أيون حر']});
+
+/* ---------- 7) الصيغة الأيونية ---------- */
+q('formula','formula','اكتب صيغة كلوريد البوتاسيوم (كاتيون <span class="f">K+</span> وأنيون <span class="f">Cl−</span>):','KCl','شحنة الكاتيون 1 وشحنة الأنيون 1، فالتبادل يعطي <span class="f">K1Cl1</span> أي <span class="f">KCl</span>.');
+q('formula','formula','اكتب صيغة أكسيد الماغنسيوم (كاتيون <span class="f">Mg2+</span> وأنيون <span class="f">O2−</span>):','MgO','التبادل يعطي <span class="f">Mg2O2</span>، وبالتبسيط (قسمة الرقمين على 2) تصبح <span class="f">MgO</span>.');
+q('formula','formula','اكتب صيغة أكسيد الألومنيوم (كاتيون <span class="f">Al3+</span> وأنيون <span class="f">O2−</span>):','Al2O3','التبادل: شحنة الألومنيوم 3 تصبح عدد ذرات الأكسجين، وشحنة الأكسجين 2 تصبح عدد ذرات الألومنيوم، فتصبح <span class="f">Al2O3</span>.');
+q('formula','formula','اكتب صيغة كلوريد الصوديوم (كاتيون <span class="f">Na+</span> وأنيون <span class="f">Cl−</span>):','NaCl','شحنتان متساويتان (1 و1)، فيكون التبادل <span class="f">Na1Cl1</span> أي <span class="f">NaCl</span>.');
+q('formula','formula','اكتب صيغة كلوريد الكالسيوم (كاتيون <span class="f">Ca2+</span> وأنيون <span class="f">Cl−</span>):','CaCl2','شحنة الكالسيوم 2 تصبح عدد ذرات الكلور، وشحنة الكلور 1 تصبح عدد ذرات الكالسيوم، فتصبح <span class="f">CaCl2</span>.');
+q('formula','formula','اكتب صيغة أكسيد الصوديوم (كاتيون <span class="f">Na+</span> وأنيون <span class="f">O2−</span>):','Na2O','شحنة الأكسجين 2 تصبح عدد ذرات الصوديوم، وشحنة الصوديوم 1 تصبح عدد ذرات الأكسجين، فتصبح <span class="f">Na2O</span>.');
+q('formula','formula','اكتب صيغة كلوريد الألومنيوم (كاتيون <span class="f">Al3+</span> وأنيون <span class="f">Cl−</span>):','AlCl3','شحنة الألومنيوم 3 تصبح عدد ذرات الكلور، فتصبح <span class="f">AlCl3</span>.');
+q('formula','formula','اكتب صيغة كلوريد الماغنسيوم (كاتيون <span class="f">Mg2+</span> وأنيون <span class="f">Cl−</span>):','MgCl2','شحنة الماغنسيوم 2 تصبح عدد ذرات الكلور، فتصبح <span class="f">MgCl2</span>.');
+q('formula','formula','اكتب صيغة فلوريد الصوديوم (كاتيون <span class="f">Na+</span> وأنيون <span class="f">F−</span>):','NaF','شحنتان متساويتان، فيكون التبادل <span class="f">Na1F1</span> أي <span class="f">NaF</span>.');
+q('formula','formula','اكتب صيغة كبريتيد البوتاسيوم (كاتيون <span class="f">K+</span> وأنيون <span class="f">S2−</span>):','K2S','شحنة الكبريت 2 تصبح عدد ذرات البوتاسيوم، وشحنة البوتاسيوم 1 تصبح عدد ذرات الكبريت، فتصبح <span class="f">K2S</span>.');
+q('formula','formula','اكتب صيغة أكسيد الكالسيوم (كاتيون <span class="f">Ca2+</span> وأنيون <span class="f">O2−</span>):','CaO','التبادل يعطي <span class="f">Ca2O2</span>، وبالتبسيط تصبح <span class="f">CaO</span>.');
+q('formula','num','في صيغة <span class="f">Al2O3</span>، كم عدد ذرات الألومنيوم؟',2,'الرقم الصغير بعد <span class="f">Al</span> هو 2، أي ذرتان ألومنيوم.');
+q('formula','num','في صيغة <span class="f">Al2O3</span>، كم عدد ذرات الأكسجين؟',3,'الرقم الصغير بعد <span class="f">O</span> هو 3، أي 3 ذرات أكسجين.');
+q('formula','mcq','مجموع الشحنات في <span class="f">Al2O3</span> يساوي:',0,'<span class="f">2 × (+3) = +6</span> و<span class="f">3 × (−2) = −6</span>، والمجموع صفر، فالمركب متعادل.',{opts:['صفر','+6','−6','+1']});
+q('formula','mcq','لماذا تُكتب <span class="f">Mg2O2</span> بالصيغة <span class="f">MgO</span>؟',2,'لأن الرقمين 2 و2 لهما قاسم مشترك، فنبسّط إلى أبسط نسبة، مع بقاء الشحنات متساوية.',{opts:['لأن الماغنسيوم يفقد إلكتروناً','لأن الأكسجين غاز','لتبسيط الأرقام إلى أبسط نسبة','لأن الصيغة الأولى خطأ في الشحنات']});
+q('formula','mcq','في <span class="f">CaCl2</span>، عدد أيونات الكلوريد:',1,'الرقم 2 بعد <span class="f">Cl</span> يعني أيوني كلوريد، لأن الكالسيوم شحنته +2 والكلور −1.',{opts:['1','2','3','4']});
+q('formula','mcq','الطريقة المستخدمة في كتابة صيغة المركب الأيوني تسمى:',1,'تسمى طريقة التبادل: تُتبادل أعداد الشحنات لتصبح أعداد ذرات.',{opts:['طريقة الجمع','طريقة التبادل','طريقة الطرح','طريقة الضرب']});
+q('formula','mcq','أي الصيغ الآتية صحيحة لمركب من <span class="f">Al3+</span> و <span class="f">O2−</span>؟',2,'الصيغة الصحيحة <span class="f">Al2O3</span> لأنها تعطي مجموع شحنات صفراً.',{opts:['<span class="f">AlO</span>','<span class="f">Al3O2</span>','<span class="f">Al2O3</span>','<span class="f">Al2O</span>']});
+q('formula','mcq','شرط صحة صيغة المركب الأيوني أن يكون:',1,'يجب أن يتساوى مجموع الشحنات الموجبة مع مجموع الشحنات السالبة، أي أن الشحنة الكلية صفر.',{opts:['عدد الذرات زوجياً','مجموع الشحنات صفراً','عدد الأنيونات أكبر','كل الذرات لافلزية']});
+q('formula','num','في <span class="f">K2S</span>، ما مجموع الشحنات الموجبة؟',2,'أيونا بوتاسيوم، كل واحد شحنته +1، فالمجموع +2، ويقابله −2 من أيون الكبريت.');
+
+/* ---------- 8) الترابط التساهمي ---------- */
+q('covalent','mcq','الترابط التساهمي ينشأ بين:',2,'بين ذرتين لعنصرين لافلزيين، واحد أو مختلفين.',{opts:['فلز ولافلزي','أيون موجب وأيون سالب','ذرتين لافلزيين','ذرتين من غازين نبيلين']});
+q('covalent','mcq','يتم الترابط التساهمي عن طريق:',1,'بمشاركة كل ذرة بإلكتروناتها دون فقد أو اكتساب.',{opts:['فقد وإكتساب الإلكترونات','المشاركة بالإلكترونات دون فقد أو اكتساب','انتقال البروتونات','انتقال النيوترونات']});
+q('covalent','mcq','الرابطة في جزيء <span class="f">H2</span> هي:',0,'ذرتا الهيدروجين تشاركان بإلكترون واحد لكل منهما، فتتكون رابطة أحادية.',{opts:['أحادية','ثنائية','ثلاثية','أيونية']});
+q('covalent','mcq','الرابطة في جزيء <span class="f">O2</span> هي:',1,'كل ذرة أكسجين تحتاج إلكترونين، فتشتركان بزوجين، أي رابطة ثنائية.',{opts:['أحادية','ثنائية','ثلاثية','أيونية']});
+q('covalent','mcq','الرابطة في جزيء <span class="f">N2</span> هي:',2,'كل ذرة نيتروجين تحتاج 3 إلكترونات، فتشتركان بثلاثة أزواج، أي رابطة ثلاثية.',{opts:['أحادية','ثنائية','ثلاثية','أيونية']});
+q('covalent','mcq','الرابطة بين <span class="f">H</span> و <span class="f">Cl</span> في جزيء <span class="f">HCl</span> هي:',0,'كل من الهيدروجين والكلور يحتاج إلكتروناً واحداً، فيتشاركان بزوج واحد، فرابطة أحادية.',{opts:['أحادية','ثنائية','ثلاثية','أيونية']});
+q('covalent','num','كم عدد الإلكترونات المشتركة في الرابطة الثنائية؟',4,'الرابطة الثنائية تعني زوجين من الإلكترونات المشتركة، أي 4 إلكترونات.');
+q('covalent','num','كم عدد الإلكترونات المشتركة في الرابطة الثلاثية؟',6,'الرابطة الثلاثية تعني ثلاثة أزواج مشتركة، أي 6 إلكترونات.');
+q('covalent','num','كم عدد أزواج الإلكترونات المشتركة في جزيء <span class="f">N2</span>؟',3,'الرابطة في النيتروجين ثلاثية، أي ثلاثة أزواج مشتركة.');
+q('covalent','num','كم عدد الإلكترونات التي تحتاجها ذرة الأكسجين لإكمال مستواها الخارجي؟',2,'الأكسجين عنده 6 إلكترونات تكافؤ ويحتاج 2 ليصل إلى 8.');
+q('covalent','num','كم عدد الإلكترونات التي تحتاجها ذرة الهيدروجين لإكمال مستواها؟',1,'الهيدروجين يحتاج إلكتروناً واحداً ليصبح مثل الهيليوم (2 إلكترون).');
+q('covalent','num','كم عدد الإلكترونات التي تحتاجها ذرة النيتروجين لإكمال مستواها الخارجي؟',3,'النيتروجين عنده 5 إلكترونات تكافؤ ويحتاج 3 ليصل إلى 8.');
+q('covalent','mcq','في جزيء الماء <span class="f">H2O</span>، عدد الروابط التساهمية الأحادية:',1,'الأكسجين يرتبط بذرتي هيدروجين، فتتكون رابطتان أحاديتان.',{opts:['1','2','3','4']});
+q('covalent','mcq','في جزيء الأمونيا <span class="f">NH3</span>، عدد الروابط التساهمية:',2,'النيتروجين يرتبط بثلاث ذرات هيدروجين، فتتكون ثلاث روابط أحادية.',{opts:['1','2','3','4']});
+q('covalent','mcq','علّل: يوصف ترابط ذرات اللافلزات بالترابط التساهمي، لأنه:',1,'لأنه يتم بمشاركة كل ذرة بالإلكترونات دون فقد أو اكتساب.',{opts:['يتم بفقد الإلكترونات','يتم بالمشاركة دون فقد أو اكتساب','يتم باكتساب الإلكترونات','يتم بين فلز ولافلزي']});
+q('covalent','mcq','أي الجزيئات الآتية يحتوي رابطة تساهمية ثنائية؟',2,'<span class="f">O2</span> فيه رابطة ثنائية، أما <span class="f">H2</span> و<span class="f">HCl</span> فرابطتهما أحادية و<span class="f">N2</span> ثلاثية.',{opts:['<span class="f">H2</span>','<span class="f">HCl</span>','<span class="f">O2</span>','<span class="f">NH3</span>']});
+q('covalent','mcq','أي الجزيئات الآتية يحتوي رابطة تساهمية ثلاثية؟',3,'<span class="f">N2</span> فيه رابطة ثلاثية، لأن كل ذرة نيتروجين تحتاج 3 إلكترونات.',{opts:['<span class="f">H2O</span>','<span class="f">O2</span>','<span class="f">H2</span>','<span class="f">N2</span>']});
+q('covalent','mcq','في لويس النقطية للماء <span class="f">H2O</span>، الأكسجين يرتبط بـ:',0,'ذرتي هيدروجين، كل واحدة برابطة أحادية، ويتبقى على الأكسجين زوجان غير مشتركين.',{opts:['ذرتي هيدروجين','ذرة هيدروجين واحدة','ثلاث ذرات هيدروجين','لا يرتبط بشيء']});
+q('covalent','mcq','في جزيء <span class="f">NH3</span>، عدد أزواج الإلكترونات غير المشتركة على النيتروجين:',1,'النيتروجين عنده 5 إلكترونات تكافؤ، استخدم 3 في الروابط وبقي زوج واحد غير مشترك.',{opts:['صفر','زوج واحد','زوجان','ثلاثة أزواج']});
+q('covalent','mcq','أي مما يلي ينطبق على الرابطة التساهمية فقط؟',2,'الترابط التساهمي يمكن أن ينشأ بين ذرتين لعنصر واحد مثل <span class="f">H2</span>، وهذا لا يحدث في الأيوني.',{opts:['تنتج جزيئات مركبات فقط','تحدث فيها تجاذب بين أيونين','يمكن أن تنشأ بين ذرتين لعنصر واحد','تحتاج فلزاً ولافلزياً']});
+q('covalent','mcq','عدد الإلكترونات في المستوى الخارجي لذرة الكلور في جزيء <span class="f">HCl</span> بعد المشاركة:',2,'الكلور عنده 7 إلكترونات، ويشارك بزوج واحد مع الهيدروجين، فيصبح حوله 8 إلكترونات.',{opts:['1','7','8','2']});
+
+/* ---------- 9) الخواص والمقارنة ---------- */
+q('props','mcq','من خواص المركبات التساهمية أن معظمها:',0,'معظم المركبات التساهمية لا يذوب في الماء.',{opts:['لا يذوب في الماء','يذوب في الماء دائماً','يوصل التيار الكهربي','درجة انصهاره عالية جداً']});
+q('props','mcq','المركبات التساهمية عادة:',1,'لا توصل التيار الكهربي عادة.',{opts:['توصل التيار الكهربي','لا توصل التيار الكهربي','توصل الحرارة فقط','تتحول إلى أيونات في الماء']});
+q('props','mcq','درجات انصهار وغليان المركبات التساهمية:',2,'منخفضة، وهذه إحدى خواصها الثلاث في الكتاب.',{opts:['عالية جداً','متوسطة','منخفضة','تساوي درجات الفلزات']});
+q('props','mcq','أي المركبين تساهمي؟',2,'<span class="f">H2O</span> مركب من لافلزيين، فهو تساهمي، أما <span class="f">NaCl</span> و<span class="f">MgO</span> و<span class="f">KCl</span> فأيونية.',{opts:['<span class="f">NaCl</span>','<span class="f">MgO</span>','<span class="f">H2O</span>','<span class="f">KCl</span>']});
+q('props','mcq','الترابط الأيوني ينتج عنه:',0,'ينتج عنه جزيئات مركبات فقط، مثل <span class="f">NaCl</span>.',{opts:['جزيئات مركبات فقط','جزيئات عناصر فقط','جزيئات عناصر ومركبات','لا ينتج جزيئات']});
+q('props','mcq','الترابط التساهمي ينتج عنه:',2,'ينتج عنه جزيئات عناصر مثل <span class="f">H2</span> أو جزيئات مركبات مثل <span class="f">HCl</span>.',{opts:['جزيئات مركبات فقط','جزيئات عناصر فقط','جزيئات عناصر أو مركبات','أيونات فقط']});
+q('props','mcq','أي الجمل الآتية خطأ؟',1,'الجملة الخطأ: الترابط الأيوني لا ينشأ بين ذرتين لعنصر واحد، لأنه يحتاج فلزاً ولافلزياً.',{opts:['الترابط التساهمي يمكن أن ينشأ بين ذرتين لعنصر واحد','الترابط الأيوني ينشأ بين ذرتين لعنصر واحد','الترابط الأيوني يتم بفقد واكتساب الإلكترونات','الترابط التساهمي يتم بالمشاركة']});
+q('props','mcq','أي الجمل الآتية خطأ؟',3,'الجملة الخطأ: المركبات التساهمية لا توصل التيار عادة، فهي ليست موصلة.',{opts:['المركبات التساهمية درجات انصهارها منخفضة','معظم المركبات التساهمية لا يذوب في الماء','الترابط التساهمي ينتج جزيئات عناصر','المركبات التساهمية توصل التيار الكهربي دائماً']});
+q('props','mcq','في أي المركبين يحدث تجاذب كهربي بين أيونين؟',1,'<span class="f">NaCl</span> مركب أيوني فيه تجاذب بين <span class="f">Na+</span> و<span class="f">Cl−</span>، أما <span class="f">H2O</span> فرابطته تساهمية.',{opts:['<span class="f">H2O</span>','<span class="f">NaCl</span>','<span class="f">N2</span>','<span class="f">O2</span>']});
+q('props','mcq','الترابط الأيوني يتم بـ:',0,'يتم بفقد الفلز للإلكترونات واكتساب اللافلزي لها.',{opts:['فقد واكتساب الإلكترونات','مشاركة الإلكترونات','تداخل المدارات فقط','انتقال النيوترونات']});
+q('props','mcq','الترابط التساهمي ينشأ بمشاركة:',2,'بمشاركة كل ذرة من الذرتين المرتبطتين إلكتروناً أو أكثر من إلكترونات التكافؤ المفردة.',{opts:['البروتونات','النيوترونات','إلكترونات التكافؤ المفردة','كل إلكترونات الذرة']});
+q('props','mcq','أي مما يلي ليس من خواص المركبات التساهمية؟',1,'المركبات التساهمية لا توصل التيار عادة، ودرجات انصهارها منخفضة، ومعظمها لا يذوب في الماء.',{opts:['درجات انصهار منخفضة','توصيل جيد للتيار الكهربي','عدم الذوبان في الماء عادة','معظمها غازات أو سوائل']});
+q('props','mcq','مركب من فلز ولافلزي تكون رابطته:',0,'الفلز مع اللافلزي يعطي ترابطاً أيونياً.',{opts:['أيونية','تساهمية أحادية','تساهمية ثنائية','تساهمية ثلاثية']});
+q('props','mcq','مركب من لافلزيين تكون رابطته:',1,'اللافلزي مع اللافلزي يعطي ترابطاً تساهمياً.',{opts:['أيونية','تساهممية','فلزية','لا توجد رابطة']});
+q('props','mcq','أي الجزيئات الآتية جزيء عنصر وليس جزيء مركب؟',2,'<span class="f">H2</span> جزيء عنصر لأن ذرتيه من نفس العنصر، أما <span class="f">HCl</span> و<span class="f">H2O</span> و<span class="f">NH3</span> فجزيئات مركبات.',{opts:['<span class="f">HCl</span>','<span class="f">H2O</span>','<span class="f">H2</span>','<span class="f">NH3</span>']});
+q('props','mcq','أي مما يلي يصف الفرق الأساسي بين الترابطين؟',1,'الأيوني يقوم على انتقال الإلكترونات ثم تجاذب كهربي، والتساهمي يقوم على المشاركة بالإلكترونات.',{opts:['الأيوني أضعف من التساهمي','الأيوني انتقال إلكترونات وتجاذب كهربي، والتساهمي مشاركة إلكترونات','كلاهما يتم بنفس الطريقة','التساهمي يحتاج فلزاً']});
+
+/* ============ أسئلة صفحتي 151 و 152 ============ */
+IDEAS.carbon = {name:'خواص ذرة الكربون والميثان', short:'الكربون', icon:'10'};
+
+/* --- خواص المركبات ومقارنة NaCl / HCl --- */
+q('props','mcq','المركبات الأيونية معظمها:',0,'من خواص المركبات الأيونية أن معظمها تذوب في الماء، بخلاف التساهمية.',{opts:['تذوب في الماء','لا تذوب في الماء','غازات دائماً','لا توصل التيار']});
+q('props','mcq','محاليل المركبات الأيونية المائية ومصهوراتها:',1,'محاليلها المائية ومصهوراتها توصل التيار الكهربي، لأنها تحتوي أيونات حرة الحركة.',{opts:['لا توصل التيار','توصل التيار الكهربي','توصل التيار في الحالة الصلبة فقط','لا تذوب']});
+q('props','mcq','درجات انصهار وغليان المركبات الأيونية:',2,'مرتفعة، وهذا فرق واضح عن المركبات التساهمية التي درجاتها منخفضة.',{opts:['منخفضة','متوسطة','مرتفعة','تساوي صفراً']});
+q('props','mcq','الحالة الفيزيائية لكلوريد الصوديوم <span class="f">NaCl</span> وكلوريد الهيدروجين <span class="f">HCl</span> على الترتيب:',0,'<span class="f">NaCl</span> مركب أيوني حالته صلبة، و<span class="f">HCl</span> مركب تساهمي حالته غازية.',{opts:['صلب ، غاز','غاز ، صلب','سائل ، صلب','غاز ، سائل']});
+q('props','mcq','درجتا الانصهار والغليان في <span class="f">NaCl</span> و <span class="f">HCl</span> على الترتيب:',1,'<span class="f">NaCl</span> الأيوني درجتاه مرتفعة، و<span class="f">HCl</span> التساهمي درجتاه منخفضة.',{opts:['منخفضة ، مرتفعة','مرتفعة ، منخفضة','متساوية','كلتاهما مرتفعة']});
+q('props','mcq','أي المركبين يتفاعل مع محلول الصودا الكاوية؟',2,'<span class="f">HCl</span> هو الذي يتفاعل مع محلول الصودا الكاوية، أما <span class="f">NaCl</span> فلا يتفاعل.',{opts:['<span class="f">NaCl</span>','كلاهما','<span class="f">HCl</span>','لا أحد منهما']});
+q('props','mcq','الصيغة الحقيقية لكلوريد الهيدروجين هي:',1,'صيغة كلوريد الهيدروجين <span class="f">HCl</span>، وكلوريد الصوديوم <span class="f">NaCl</span>.',{opts:['<span class="f">NaCl</span>','<span class="f">HCl</span>','<span class="f">H2Cl</span>','<span class="f">ClH2</span>']});
+q('props','mcq','الرابطة في جزيء <span class="f">HCl</span> تنشأ نتيجة:',1,'تنشأ نتيجة مشاركة ذرة الكلور بإلكترون التكافؤ المفرد مع الإلكترون المكافئ لذرة الهيدروجين.',{opts:['تجاذب كهربي بين أيونين','مشاركة الكلور بإلكترون التكافؤ مع إلكترون الهيدروجين','فقد الهيدروجين لإلكترون','انتقال بروتون']});
+q('props','mcq','الرابطة في جزيء <span class="f">NaCl</span> تنشأ نتيجة:',0,'تنشأ نتيجة التجاذب الكهربي بين كاتيون الصوديوم وأنيون الكلوريد.',{opts:['تجاذب كهربي بين كاتيون الصوديوم وأنيون الكلوريد','مشاركة إلكترونين','تداخل مدارات الكلور','تجاذب بين نواتين']});
+q('props','mcq','أي المركبين يذوب في الماء ويوصل محلوله التيار الكهربي؟',0,'<span class="f">NaCl</span> مركب أيوني: يذوب في الماء ومحلوله يوصل التيار، أما <span class="f">HCl</span> في حالته الغازية فلا يوصل.',{opts:['<span class="f">NaCl</span>','<span class="f">HCl</span>','كلاهما','لا أحد منهما']});
+q('props','mcq','لماذا لا توصل المركبات التساهمية التيار الكهربي عادة؟',1,'لأنها لا تتفكك إلى أيونات حرة الحركة، فلا يوجد حامل للشحنة يتحرك فيها.',{opts:['لأنها صلبة','لأنها لا تحتوي أيونات حرة الحركة','لأنها تذوب في الماء','لأن درجات انصهارها منخفضة']});
+q('props','mcq','أي الجمل الآتية تصف المركبات التساهمية وصفاً صحيحاً؟',2,'المركبات التساهمية: معظمها لا يذوب في الماء، ولا توصل التيار عادة، ودرجات انصهارها وغليانها منخفضة.',{opts:['تذوب في الماء وتوصل التيار','درجات غليانها مرتفعة','لا توصل التيار عادة ودرجات غليانها منخفضة','محاليلها توصل التيار']});
+q('props','mcq','مركب حالته غازية ودرجة غليانه منخفضة، فهو على الأرجح:',1,'هذه صفات المركبات التساهمية مثل <span class="f">HCl</span>.',{opts:['مركب أيوني','مركب تساهمي','فلز','غاز نبيل']});
+
+/* --- الكربون والميثان --- */
+q('carbon','num','كم عدد إلكترونات التكافؤ في ذرة الكربون <span class="f">6C</span>؟',4,'توزيع الكربون <span class="f">2 , 4</span>، فمستواه الأخير فيه 4 إلكترونات مفردة.');
+q('carbon','config','اكتب التوزيع الإلكتروني لذرة الكربون <span class="f">6C</span>:','2,4','الكربون عدده الذري 6: أول مستوى 2، والثاني 4، فيكون <span class="f">2 , 4</span>.');
+q('carbon','mcq','تتميز ذرة الكربون بقدرتها على:',1,'ذرات الكربون ترتبط مع بعضها في أشكال مختلفة، وترتبط كذلك مع ذرات العناصر الأخرى.',{opts:['فقد إلكتروناتها بسهولة','الارتباط مع ذرات الكربون الأخرى ومع ذرات العناصر الأخرى','الارتباط مع الغازات النبيلة','تكوين أيونات سالبة فقط']});
+q('carbon','mcq','أشكال السلاسل الكربونية في المركبات العضوية هي:',2,'ثلاثة أشكال: سلسلة متصلة، وسلسلة متفرعة، وشكل حلقي.',{opts:['متصلة فقط','متصلة ومتفرعة','متصلة ومتفرعة وحلقية','حلقية فقط']});
+q('carbon','mcq','الشكل الحلقي للسلسلة الكربونية يعني:',0,'الحلقة سلسلة كربونية مقفولة على نفسها، مثل حلقة من 5 ذرات كربون.',{opts:['سلسلة مقفولة على نفسها','سلسلة على خط واحد','سلسلة بها فرع جانبي','سلسلة من ذرتين فقط']});
+q('carbon','mcq','السلسلة المتفرعة تعني:',1,'سلسلة رئيسية يخرج منها فرع جانبي من ذرات كربون.',{opts:['سلسلة على خط واحد','سلسلة رئيسية يخرج منها فرع','سلسلة مقفولة','سلسلة بدون كربون']});
+q('carbon','num','الأشكال الثلاثة في الكتاب (متصلة، متفرعة، حلقية) كلها مكونة من كم ذرة كربون؟',5,'ملحوظة الكتاب: كل الأشكال تُعبّر عن سلسلة كربونية متصلة مكونة من 5 ذرات كربون.');
+q('carbon','mcq','أبسط جزيء لمركب عضوي هو:',1,'جزيء الميثان <span class="f">CH4</span> هو أبسط جزيء لمركب عضوي.',{opts:['<span class="f">H2O</span>','<span class="f">CH4</span>','<span class="f">HCl</span>','<span class="f">NH3</span>']});
+q('carbon','num','كم عدد ذرات الهيدروجين في جزيء الميثان <span class="f">CH4</span>؟',4,'الصيغة <span class="f">CH4</span> تعني ذرة كربون واحدة وأربع ذرات هيدروجين.');
+q('carbon','num','كم عدد الروابط في جزيء الميثان <span class="f">CH4</span>؟',4,'ذرة الكربون ترتبط بأربع ذرات هيدروجين عن طريق أربع روابط تساهمية أحادية.');
+q('carbon','mcq','نوع الروابط في جزيء الميثان <span class="f">CH4</span>:',2,'أربع روابط تساهمية أحادية بين الكربون والهيدروجين.',{opts:['أيونية','تساهمية ثنائية','تساهمية أحادية','ثلاثية']});
+q('carbon','mcq','لماذا يُعد الميثان مركباً تساهمياً؟',1,'الكربون والهيدروجين لافلزيان، والارتباط يتم بمشاركة الإلكترونات دون فقد أو اكتساب.',{opts:['لأنه يحتوي فلزاً','لأن الكربون والهيدروجين لافلزيان ويشتركان بالإلكترونات','لأنه يحتوي أيونات','لأنه غاز']});
+q('carbon','mcq','في جزيء الميثان، ذرة الكربون تكمل مستواها عن طريق:',0,'الكربون يحتاج 4 إلكترونات، فيحصل عليها من المشاركة في أربع روابط مع أربع ذرات هيدروجين.',{opts:['أربع روابط تساهمية','فقد أربعة إلكترونات','اكتساب أربعة إلكترونات','رابطة أيونية واحدة']});
+q('carbon','mcq','أي الجمل الآتية خطأ؟',2,'الجملة الخطأ: ذرة الكربون لها 6 إلكترونات تكافؤ، والصحيح أنها 4 إلكترونات تكافؤ وتوزيعها <span class="f">2 , 4</span>.',{opts:['ذرة الكربون لها 4 إلكترونات تكافؤ','الكربون يكوّن سلاسل متصلة ومتفرعة وحلقية','ذرة الكربون لها 6 إلكترونات تكافؤ','الميثان أبسط مركب عضوي']});
+q('carbon','mcq','السلاسل الكربونية توجد في:',1,'توجد في المركبات العضوية، حيث ترتبط ذرات الكربون مع بعضها بأشكال مختلفة.',{opts:['المركبات الأيونية','المركبات العضوية','الغازات النبيلة','الفلزات']});
+q('carbon','mcq','في تمثيل لويس لجزيء الميثان، ذرة الكربون تكون:',0,'الكربون في المنتصف وحوله أربع ذرات هيدروجين، وكل رابطة عبارة عن زوج مشترك.',{opts:['في المنتصف وحولها 4 ذرات هيدروجين','على الطرف وترتبط بهيدروجين واحد','في المنتصف وحولها 4 أزواج غير مشتركة','مرتبطة بأكسجين']});
+q('carbon','mcq','عدد الإلكترونات التي يحتاجها الكربون لإكمال مستواه الخارجي:',1,'الكربون عنده 4 إلكترونات تكافؤ ويحتاج 4 أخرى ليصل إلى 8.',{opts:['2','4','6','8']});
+
+
+'use strict';
+/* ================= أدوات ================= */
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const DOC_PHONE='966566361559';
+function E(tag,cls,html){const n=document.createElement(tag);if(cls)n.className=cls;if(html!=null)n.innerHTML=html;return n;}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function arNorm(s){
+  return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+    .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+    .replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+    .replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d))
+    .replace(/[\s\u00A0]+/g,'').toLowerCase().trim();
+}
+function parseNum(v){
+  const s=String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\d.\-+]/g,'');
+  if(!/^[+-]?\d*\.?\d+$/.test(s))return null;
+  const n=Number(s); return Number.isFinite(n)?n:null;
+}
+function parseConfig(v){
+  const s=String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();
+  if(!s)return null;
+  if(/[,،\s\-\/]/.test(s)){const parts=s.split(/[,،\s\-\/]+/).filter(Boolean).map(Number);return parts.length&&parts.every(n=>Number.isInteger(n)&&n>0)?parts:null;}
+  const digits=s.replace(/\D/g,'');
+  return digits?digits.split('').map(Number):null;
+}
+function parseCharge(v){
+  let s=String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\s/g,'').replace(/−|–/g,'-');
+  let m=s.match(/^([+-])(\d+)$/)||s.match(/^(\d+)([+-])$/);
+  if(!m)return null;
+  const sign=(m[1]==='+'||m[1]==='-')?m[1]:m[2];
+  const n=(m[1]==='+'||m[1]==='-')?m[2]:m[1];
+  if(sign==='-'&&Number(n)===0)return '0';
+  return (Number(n)===1?sign:sign+n);
+}
+function normFormula(v){
+  return String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+    .replace(/[₀₁₂₃₄₅₆₇₈₉]/g,c=>'₀₁₂₃₄₅₆₇₈₉'.indexOf(c))
+    .replace(/\s/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+}
+function fmtTime(ts){const d=new Date(ts);return d.toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});}
+function fmtDate(ts){const d=new Date(ts);return d.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'});}
+function dur(ms){const m=Math.round(ms/60000);if(m<1)return 'أقل من دقيقة';if(m<60)return m+' دقيقة';const h=Math.floor(m/60);return h+' ساعة و'+(m%60)+' دقيقة';}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function toast(msg){const t=$('#toast div');t.textContent=msg;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200);}
+
+/* ================= الحالة ================= */
+const KEY='moamen_bonds_v1';
+let S={start:Date.now(),attempts:[],seen:{}};
+function loadState(){
+  try{const raw=localStorage.getItem(KEY);if(raw){const o=JSON.parse(raw);if(o&&Array.isArray(o.attempts)){S={start:o.start||Date.now(),attempts:o.attempts,seen:o.seen||{}};}}}catch(e){}
+}
+function saveState(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function record(q,ok,given){
+  S.seen[q.id]=(S.seen[q.id]||0)+1;
+  S.attempts.push({q:q.id,idea:q.idea,ok:ok?1:0,given:String(given==null?'':given).slice(0,120),ts:Date.now(),n:S.seen[q.id]});
+  saveState();updateScore();
+}
+function stats(attempts){
+  const first={},byIdea={};
+  attempts.forEach(a=>{
+    if(a.n===1||!first[a.q]){if(!first[a.q])first[a.q]=a;}
+    const b=byIdea[a.idea]||(byIdea[a.idea]={ok:0,bad:0,total:0});
+    b.total++; a.ok?b.ok++:b.bad++;
+  });
+  const qs=Object.values(first);
+  const okAll=attempts.filter(a=>a.ok).length, badAll=attempts.length-okAll;
+  const right=qs.filter(a=>a.ok).length;
+  return {attempts:attempts.length,questions:qs.length,right,wrong:qs.length-right,okAll,badAll,byIdea,acc:qs.length?Math.round(right/qs.length*100):0};
+}
+function updateScore(){
+  const st=stats(S.attempts);
+  const p=$('#scorepill');
+  if(p)p.innerHTML='صح <b>'+st.okAll+'</b> · غلط <b>'+st.badAll+'</b>';
+  const f=$('#footscore');
+  if(f)f.textContent=st.questions?('أجبت '+st.questions+' سؤالاً · دقة '+st.acc+'%'):'لسه ما بدأتش التمارين';
+}
+
+/* ================= التوجيه ================= */
+const TABS=[['#/','الرئيسية',''],['#/lessons','الدروس',''],['#/labs','المعامل',''],['#/practice','التمارين',''],['#/report','التقرير','']];
+function go(h){if(location.hash===h)render();else location.hash=h;}
+function render(){
+  const h=location.hash||'#/';
+  if(h.startsWith('#report=')){renderReadonly(h);return;}
+  document.body.classList.toggle('inner',!(h==='#/'||h==='#'||h===''));
+  $$('#tabs a').forEach(a=>{const t=a.getAttribute('href');a.setAttribute('aria-current',(t==='#/'&&(h==='#/'||h==='#'))||(t!=='#/'&&h.startsWith(t))?'page':'false');});
+  const app=$('#app');app.innerHTML='';window.scrollTo(0,0);
+  const [,seg,arg]=h.split('/');
+  if(h==='#/'||h==='#'||!seg)return renderHome(app);
+  if(seg==='lessons')return arg?renderLesson(app,arg):renderLessons(app);
+  if(seg==='lesson')return renderLesson(app,arg);
+  if(seg==='labs')return arg?renderLab(app,arg):renderLabs(app);
+  if(seg==='lab')return renderLab(app,arg);
+  if(seg==='practice')return renderPractice(app,arg);
+  if(seg==='report')return renderReport(app);
+  renderHome(app);
+}
+
+/* ================= الرئيسية ================= */
+function renderHome(app){
+  const st=stats(S.attempts);
+  const hero=E('section','card');
+  hero.style.background='linear-gradient(150deg,#fff,#f7f9ff)';
+  hero.innerHTML=`
+    <div class="eyebrow">الوحدة الأولى · الدرس: الروابط الكيميائية</div>
+    <h2 style="font-size:1.35rem;margin:.2em 0 .3em">أهلاً مؤمن، جاهز تبقى شاطر في الروابط الكيميائية؟</h2>
+    <p class="lead">هنا الدرس كله مشروح بالراحة، و${LABS.length} معامل تفاعلية تجرّب فيها بإيدك: تبني أيون، ترسم نقاط لويس، تكتب الصيغة، وتصنّف نوع الرابطة. وفي الآخر ${Q.length} سؤال مقسّمين على ${Object.keys(IDEAS).length} أفكار، وكل إجابة غلط بتشرح لك السبب.</p>
+    <div class="row" style="margin-top:.6em">
+      <button class="btn primary" id="start">ابدأ من الدرس الأول</button>
+      <button class="btn" id="topractice">اختبرني في التمارين</button>
+    </div>`;
+  app.appendChild(hero);
+  $('#start',hero).onclick=()=>go('#/lesson/l1');
+  $('#topractice',hero).onclick=()=>go('#/practice');
+
+  const kp=E('div','kpis');kp.style.marginTop='14px';
+  kp.innerHTML=`
+    <div class="kpi"><span>الأسئلة المتاحة</span><b>${Q.length}</b></div>
+    <div class="kpi"><span>أجبت</span><b>${st.questions}</b></div>
+    <div class="kpi"><span>دقة</span><b>${st.acc}%</b></div>
+    <div class="kpi"><span>المعامل</span><b>${LABS.length}</b></div>`;
+  app.appendChild(kp);
+
+  const sec=E('section','grid two');sec.style.marginTop='14px';
+  const card1=E('div','card');
+  card1.innerHTML='<div class="eyebrow">خطة المذاكرة</div><h2>ابدأ بالترتيب ده</h2>'+
+   '<ol class="steps">'+
+   '<li><b>اقرأ الدرس</b> بسرعة، مش حفظ. ركّز على الجداول.</li>'+
+   '<li><b>افتح المعمل</b> وجرّب بنفسك: بناء أيون، نقاط لويس، الصيغة.</li>'+
+   '<li><b>حل تمارين الفكرة</b> نفسها بعد كل درس.</li>'+
+   '<li>آخر حاجة <b>الامتحان الشامل</b>، وبعدها ابعت التقرير.</li>'+
+   '</ol>';
+  const card2=E('div','card');
+  card2.innerHTML='<div class="eyebrow">أفكار الوحدة</div><h2>'+LESSONS.length+' دروس</h2>'+
+    '<div class="grid" style="gap:8px">'+LESSONS.map(l=>`<a class="lessonlink" href="#/lesson/${l.id}"><span class="numdot">${l.n}</span><span><strong>${l.title}</strong><span>${l.sub}</span></span></a>`).join('')+'</div>';
+  sec.appendChild(card1);sec.appendChild(card2);app.appendChild(sec);
+
+  const lab=E('section','card');lab.style.marginTop='14px';
+  lab.innerHTML='<div class="eyebrow">المعامل</div><h2>جرّب بإيدك</h2><div class="chips">'+
+    LABS.map(l=>`<a class="chip" href="#/lab/${l.id}" style="text-decoration:none">${l.title}</a>`).join('')+'</div>';
+  app.appendChild(lab);
+}
+
+/* ================= الدروس ================= */
+function renderLessons(app){
+  const box=E('section','card');
+  box.innerHTML='<div class="eyebrow">الدروس</div><h2>الوحدة الأولى: الروابط الكيميائية</h2><p class="lead">عشرة دروس قصيرة. كل درس آخره لينك للتمارين الخاصة بيه.</p>';
+  const list=E('div','grid');list.style.marginTop='10px';
+  LESSONS.forEach(l=>{
+    const a=E('a','lessonlink');a.href='#/lesson/'+l.id;
+    a.innerHTML=`<span class="numdot">${l.n}</span><span><strong>${l.title}</strong><span>${l.sub}</span></span>`;
+    list.appendChild(a);
+  });
+  box.appendChild(list);app.appendChild(box);
+}
+function renderLesson(app,id){
+  const i=LESSONS.findIndex(l=>l.id===id);
+  const l=LESSONS[i]||LESSONS[0];
+  const art=E('article','card');
+  art.innerHTML=`<div class="eyebrow">الدرس ${l.n} من ${LESSONS.length}</div><h2 style="font-size:1.4rem;margin:.15em 0 .5em">${l.title}</h2><div class="lessonbody">${l.body}</div>`;
+  app.appendChild(art);
+  const nav=E('div','row');nav.style.margin='14px 0';
+  if(i>0){const b=E('button','btn','→ الدرس السابق');b.onclick=()=>go('#/lesson/'+LESSONS[i-1].id);nav.appendChild(b);}
+  const p=E('button','btn primary','حل تمارين «'+IDEAS[l.idea].short+'» ('+Q.filter(q=>q.idea===l.idea).length+' سؤال)');
+  p.onclick=()=>go('#/practice/'+l.idea);nav.appendChild(p);
+  if(i<LESSONS.length-1){const b=E('button','btn','الدرس التالي ←');b.onclick=()=>go('#/lesson/'+LESSONS[i+1].id);nav.appendChild(b);}
+  app.appendChild(nav);
+  const t=E('p','muted');t.textContent='نص الدرس مبني على صفحات الكتاب 136 إلى 152، والأمثلة والأرقام كما وردت فيه.';
+  app.appendChild(t);
+}
+
+/* ================= محرّك التمارين ================= */
+let PQ={list:[],idx:0,idea:null,shownAt:0,answered:false};
+function buildQueue(idea){
+  let list=Q.filter(q=>!idea||q.idea===idea);
+  list=shuffle(list);
+  return list;
+}
+function renderPractice(app,idea){
+  const cur=(PQ.idea||null);
+  if(!PQ.list.length||cur!==(idea||null)){PQ.list=buildQueue(idea);PQ.idx=0;PQ.idea=idea||null;}
+  const wrap=E('section');
+  const head=E('div','card');
+  head.innerHTML=`<div class="spread"><div><div class="eyebrow">التمارين</div><h2 style="font-size:1.2rem">${idea?IDEAS[idea].name:'بنك شامل: كل الأفكار'}</h2></div>
+   <div class="row"><select class="inp" id="ideafilter" style="width:auto;max-width:230px">
+     <option value="">كل الأفكار (${Q.length})</option>
+     ${Object.keys(IDEAS).map(k=>`<option value="${k}" ${k===idea?'selected':''}>${IDEAS[k].name} (${Q.filter(q=>q.idea===k).length})</option>`).join('')}
+   </select><button class="btn sm" id="reshuffle">خلط جديد</button></div></div>`;
+  wrap.appendChild(head);
+  $('#ideafilter',head).onchange=e=>{PQ.list=buildQueue(e.target.value||null);PQ.idx=0;PQ.idea=e.target.value||null;go('#/practice'+(e.target.value?'/'+e.target.value:''));};
+  $('#reshuffle',head).onclick=()=>{PQ.list=shuffle(PQ.list);PQ.idx=0;render();};
+  const qbox=E('div','card');qbox.style.marginTop='12px';qbox.id='qbox';
+  wrap.appendChild(qbox);
+  app.appendChild(wrap);
+  renderCurrent();
+}
+function renderCurrent(){
+  const box=$('#qbox');if(!box)return;
+  box.innerHTML='';
+  if(!PQ.list.length){box.innerHTML='<p>مفيش أسئلة في الفكرة دي.</p>';return;}
+  if(PQ.idx>=PQ.list.length){renderPracticeDone(box);return;}
+  const q=PQ.list[PQ.idx];
+  PQ.answered=false;PQ.shownAt=Date.now();
+  const st=stats(S.attempts);
+  const head=E('div','qhead');
+  head.innerHTML=`<span>${IDEAS[q.idea].short} · سؤال ${PQ.idx+1} من ${PQ.list.length}</span><span>دقة الجلسة ${st.acc}%</span>`;
+  box.appendChild(head);
+  const bar=E('div','qbar');bar.innerHTML=`<i style="width:${Math.round(PQ.idx/PQ.list.length*100)}%"></i>`;box.appendChild(bar);
+  const prompt=E('div','qprompt',q.prompt);box.appendChild(prompt);
+  const zone=E('div');zone.id='zone';box.appendChild(zone);
+  const fb=E('div');fb.id='fb';box.appendChild(fb);
+  const nav=E('div','row');nav.style.marginTop='10px';
+  const nextBtn=E('button','btn','السؤال التالي ←');nextBtn.id='nextq';nextBtn.style.display='none';
+  nextBtn.onclick=()=>{PQ.idx++;renderCurrent();};
+  const skip=E('button','btn ghost','تخطي');skip.onclick=()=>{PQ.idx++;renderCurrent();};
+  nav.appendChild(nextBtn);nav.appendChild(skip);
+  box.appendChild(nav);
+  buildInput(q,zone,fb,nextBtn);
+}
+function buildInput(q,zone,fb,nextBtn){
+  const submit=(val)=>{handleAnswer(q,val,fb,nextBtn);};
+  if(q.type==='mcq'){
+    const opts=E('div','opts');
+    const order=shuffle(q.opts.map((o,i)=>i));
+    order.forEach((oi,k)=>{
+      const b=E('button','opt');
+      b.type='button';
+      b.innerHTML=`<span class="k">${['أ','ب','ج','د'][k]}</span><span>${q.opts[oi]}</span>`;
+      b.dataset.oi=oi;
+      b.onclick=()=>{
+        if(PQ.answered)return;
+        PQ.answered=true;
+        const ok=oi===q.ans;
+        $$('.opt',opts).forEach(x=>{if(Number(x.dataset.oi)===q.ans)x.dataset.state='ok';});
+        if(!ok)b.dataset.state='bad';
+        record(q,ok,q.opts[oi]);
+        submit(q.opts[oi]);
+        nextBtn.style.display='';
+      };
+      opts.appendChild(b);
+    });
+    zone.appendChild(opts);
+    return;
+  }
+  if(q.type==='multi'){
+    const t=E('div');
+    t.innerHTML='<div class="grid" style="gap:8px">'+q.rows.map((r,i)=>
+      `<label style="display:grid;grid-template-columns:1fr;gap:4px"><span style="font-weight:800;font-size:.9rem">${r.label}</span><input class="inp" data-i="${i}" autocomplete="off" inputmode="text" placeholder="اكتب الإجابة"></label>`).join('')+'</div>';
+    zone.appendChild(t);
+    const b=E('button','btn primary','تحقق');b.style.marginTop='8px';
+    b.onclick=()=>{
+      if(PQ.answered)return;PQ.answered=true;
+      const vals=$$('input',t).map(x=>x.value);
+      const res=q.rows.map((r,i)=>r.ans.some(a=>arNorm(a)===arNorm(vals[i])));
+      $$('input',t).forEach((x,i)=>{x.classList.add(res[i]?'ok':'bad');x.disabled=true;});
+      const ok=res.every(Boolean);
+      record(q,ok,vals.join(' / '));
+      submit(vals.join(' / '));
+      b.disabled=true;nextBtn.style.display='';
+    };
+    zone.appendChild(b);return;
+  }
+  // input types
+  const mono=(q.type==='formula'||q.type==='config'||q.type==='charge');
+  const wrap=E('div');
+  const hint={num:'اكتب رقماً',config:'مثال: 2 , 8 , 1',charge:'مثال: +2 أو -1',text:'اكتب الإجابة',formula:'مثال: Al2O3'}[q.type]||'';
+  wrap.innerHTML=`<div class="row" style="flex-wrap:nowrap"><input class="inp ${mono?'mono':''}" id="ans" autocomplete="off" placeholder="${hint}" ${q.type==='num'?'inputmode="numeric"':''}><button class="btn primary" id="chk" style="flex:0 0 auto">تحقق</button></div>`;
+  zone.appendChild(wrap);
+  const inp=$('#ans',wrap),btn=$('#chk',wrap);
+  const doCheck=()=>{
+    if(PQ.answered)return;
+    const ok=checkAnswer(q,inp.value);
+    PQ.answered=true;inp.classList.add(ok?'ok':'bad');inp.disabled=true;btn.disabled=true;
+    record(q,ok,inp.value);
+    submit(inp.value);
+    nextBtn.style.display='';
+  };
+  btn.onclick=doCheck;
+  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();doCheck();}});
+  setTimeout(()=>inp.focus({preventScroll:true}),60);
+}
+function checkAnswer(q,v){
+  if(q.type==='num'){const n=parseNum(v);return n!==null&&Math.abs(n-Number(q.ans))<1e-9;}
+  if(q.type==='config'){const a=parseConfig(v),b=parseConfig(q.ans);return !!a&&!!b&&a.join(',')===b.join(',');}
+  if(q.type==='charge'){const a=parseCharge(v),b=parseCharge(q.ans);return !!a&&!!b&&a===b;}
+  if(q.type==='text')return q.ans.some(a=>arNorm(a)===arNorm(v));
+  if(q.type==='formula')return normFormula(v)===normFormula(q.ans);
+  return false;
+}
+function handleAnswer(q,val,fb,nextBtn){
+  const ok=fb.dataset.ok==='1';
+  fb.innerHTML='';
+  const last=S.attempts[S.attempts.length-1];
+  const good=last&&last.ok===1;
+  const d=E('div','fb '+(good?'ok':'bad'));
+  d.innerHTML=`<b>${good?'إجابة صحيحة ✓':'مش دقيق، شوف السبب:'}</b><div>${q.why}</div>`;
+  if(!good&&q.type!=='mcq'){
+    const ansMap={num:q.ans,config:q.ans,charge:q.ans,formula:q.ans,text:(q.ans||[]).join(' أو '),multi:(q.rows||[]).map(r=>r.ans[0]).join(' / ')};
+    if(ansMap[q.type])d.innerHTML+=`<div style="margin-top:4px"><b>الإجابة:</b> <span class="f">${esc(ansMap[q.type])}</span></div>`;
+  }
+  fb.appendChild(d);
+  fb.scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function renderPracticeDone(box){
+  const st=stats(S.attempts);
+  box.innerHTML=`<div class="eyebrow">خلصت الجولة</div><h2>تمام! أجبت ${PQ.list.length} سؤال في الفكرة دي</h2>
+  <p class="lead">دقتك في الجلسة كلها ${st.acc}% (${st.right} صح من ${st.questions} سؤال).</p>
+  <div class="row"><button class="btn primary" id="again">جولة جديدة</button><button class="btn" id="rep">شوف التقرير</button></div>`;
+  $('#again',box).onclick=()=>{PQ.list=shuffle(buildQueue(PQ.idea));PQ.idx=0;renderCurrent();};
+  $('#rep',box).onclick=()=>go('#/report');
+}
+
+/* ================= التقرير ================= */
+function ideaBars(byIdea){
+  const keys=Object.keys(IDEAS).filter(k=>byIdea[k]);
+  if(!keys.length)return '<p class="muted">لسه ما حلّتش أسئلة.</p>';
+  return '<div class="bars">'+keys.map(k=>{
+    const b=byIdea[k];const pct=Math.round(b.ok/b.total*100);
+    return `<div class="bar"><span>${IDEAS[k].short}</span><span>${b.ok}/${b.total} · ${pct}%</span>
+      <span class="track"><i class="g" style="width:${pct}%"></i><i class="r" style="width:${100-pct}%"></i></span></div>`;
+  }).join('')+'</div>';
+}
+function ring(pct){
+  const r=62,c=2*Math.PI*r,off=c*(1-pct/100);
+  return `<div class="ring"><svg width="150" height="150" viewBox="0 0 150 150" aria-hidden="true">
+    <circle cx="75" cy="75" r="${r}" fill="none" stroke="#e7ecf8" stroke-width="14"/>
+    <circle cx="75" cy="75" r="${r}" fill="none" stroke="#15803d" stroke-width="14" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${off}"/>
+  </svg><div class="lbl"><div><b>${pct}%</b><span>دقة</span></div></div></div>`;
+}
+function reportText(st,extra){
+  const lines=[];
+  lines.push('تقرير جلسة مؤمن · الروابط الكيميائية (أولى إعدادي)');
+  lines.push('بدأت: '+fmtDate(S.start)+' - '+fmtTime(S.start));
+  lines.push('المدة: '+dur(Date.now()-S.start));
+  lines.push('الأسئلة: '+st.questions+' · صح: '+st.right+' · غلط: '+st.wrong+' · الدقة: '+st.acc+'%');
+  lines.push('عدد المحاولات: '+st.attempts);
+  const weak=Object.keys(st.byIdea).filter(k=>st.byIdea[k].bad>0).sort((a,b)=>(st.byIdea[b].bad/st.byIdea[b].total)-(st.byIdea[a].bad/st.byIdea[a].total));
+  if(weak.length)lines.push('أفكار تحتاج مراجعة: '+weak.slice(0,3).map(k=>IDEAS[k].short+' ('+st.byIdea[k].bad+' غلط)').join(' · '));
+  if(extra&&extra.link)lines.push('تقرير كامل: '+extra.link);
+  return lines.join('\n');
+}
+async function makeLink(){
+  const payload={v:1,s:S.start,a:S.attempts.map(a=>[a.q,a.ok,a.ts])};
+  const raw=new TextEncoder().encode(JSON.stringify(payload));
+  const u=new URL(location.href);u.hash='';
+  const b64=b=>{let s='';const arr=new Uint8Array(b);for(let i=0;i<arr.length;i+=8192)s+=String.fromCharCode.apply(null,arr.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
+  if(typeof CompressionStream==='function'){
+    const buf=await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+    u.hash='report=z'+b64(buf);
+  }else u.hash='report=j'+b64(raw);
+  return u.href;
+}
+async function decodeLink(hash){
+  const data=hash.slice('#report='.length);
+  if(!/^[jz][A-Za-z0-9_-]+$/.test(data)||data.length>200000)throw new Error('bad');
+  const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+  let bytes=b64(data.slice(1));
+  if(data[0]==='z'){
+    const rd=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')).getReader();
+    const chunks=[];let r;
+    while(!(r=await rd.read()).done)chunks.push(r.value);
+    bytes=new Uint8Array(await new Blob(chunks).arrayBuffer());
+  }
+  const obj=JSON.parse(new TextDecoder().decode(bytes));
+  if(!obj||!Array.isArray(obj.a))throw new Error('bad');
+  return {start:obj.s||Date.now(),attempts:obj.a.map(x=>({q:x[0],ok:x[1]?1:0,ts:x[2],idea:(Q.find(q=>q.id===x[0])||{}).idea||'valence',n:1,given:''}))};
+}
+function renderReport(app){
+  const st=stats(S.attempts);
+  const card=E('section','card');
+  card.innerHTML=`
+    <div class="eyebrow">تقرير الجلسة</div>
+    <h2 style="font-size:1.3rem">جلسة ${fmtDate(S.start)}</h2>
+    <p class="muted">بدأت ${fmtTime(S.start)} · المدة ${dur(Date.now()-S.start)}</p>
+    <div class="ringwrap" style="margin:14px 0">${ring(st.acc)}
+      <div class="kpis">
+        <div class="kpi"><span>أسئلة أجبتها</span><b>${st.questions}</b></div>
+        <div class="kpi"><span>صح</span><b style="color:#15803d">${st.right}</b></div>
+        <div class="kpi"><span>غلط</span><b style="color:#c8372d">${st.wrong}</b></div>
+        <div class="kpi"><span>محاولات</span><b>${st.attempts}</b></div>
+      </div></div>
+    <h3>الدقة حسب الفكرة</h3>
+    ${ideaBars(st.byIdea)}
+    <h3>سجل المحاولات</h3>
+    <div class="hist"><table><tbody>
+      ${S.attempts.slice().reverse().slice(0,80).map(a=>{const q=Q.find(x=>x.id===a.q)||{};return `<tr><td>${fmtTime(a.ts)}</td><td>${(IDEAS[a.idea]||{}).short||''}</td><td class="${a.ok?'g':'r'}">${a.ok?'صح':'غلط'}</td><td style="color:#6b7791">${esc(String(a.given).slice(0,28))}</td></tr>`;}).join('')||'<tr><td colspan="4">لسه ما فيش محاولات.</td></tr>'}
+    </tbody></table></div>
+    <h3>ابعت التقرير</h3>
+    <div class="sharebox">
+      <p>زر واتساب يفتح رسالة جاهزة للدكتور محمد فيها النتيجة والرابط. زر الرابط بينسخ تقرير كامل تقرأه من أي متصفح.</p>
+      <button class="btn wa" id="wa">إرسال التقرير للدكتور محمد</button>
+      <button class="btn" id="copytxt">نسخ التقرير كنص</button>
+      <div class="linkrow"><input class="inp" id="rlink" readonly value="جاري التجهيز..."><button class="btn" id="copylink" style="flex:0 0 auto;width:auto">نسخ الرابط</button></div>
+    </div>`;
+  app.appendChild(card);
+  makeLink().then(link=>{
+    const inp=$('#rlink',card);if(inp)inp.value=link;
+    const txt=reportText(st,{link});
+    $('#wa',card).onclick=()=>{
+      const url='https://wa.me/'+DOC_PHONE+'?text='+encodeURIComponent(txt);
+      window.open(url,'_blank','noopener');
+    };
+    $('#copytxt',card).onclick=()=>copy(txt,'تم نسخ التقرير');
+    $('#copylink',card).onclick=()=>copy(link,'تم نسخ رابط التقرير');
+  });
+  const reset=E('div','row');reset.style.margin='14px 0';
+  const b=E('button','btn ghost','ابدأ جلسة جديدة (يمسح النتيجة)');
+  b.onclick=()=>{if(confirm('متأكد؟ هتمسح كل المحاولات وتبدأ من جديد.')){S={start:Date.now(),attempts:[],seen:{}};saveState();updateScore();render();}};
+  reset.appendChild(b);app.appendChild(reset);
+}
+function copy(t,msg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>toast(msg),()=>fallbackCopy(t,msg));}
+  else fallbackCopy(t,msg);
+}
+function fallbackCopy(t,msg){
+  const a=E('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+  try{document.execCommand('copy');toast(msg);}catch(e){toast('انسخ يدوياً');}
+  a.remove();
+}
+function renderReadonly(hash){
+  const app=$('#app');app.innerHTML='';
+  $$('#tabs a').forEach(a=>a.setAttribute('aria-current','false'));
+  decodeLink(hash).then(data=>{
+    const st=stats(data.attempts);
+    const card=E('section','card');
+    card.innerHTML=`<div class="reportmode">تقرير للقراءة فقط · مش هيتم تسجيل أي إجابات في الرابط ده.</div>
+      <div class="eyebrow">تقرير جلسة مؤمن</div>
+      <h2 style="font-size:1.3rem">الروابط الكيميائية · أولى إعدادي</h2>
+      <p class="muted">بدأت ${fmtDate(data.start)} · ${fmtTime(data.start)}</p>
+      <div class="ringwrap" style="margin:14px 0">${ring(st.acc)}
+      <div class="kpis">
+        <div class="kpi"><span>أسئلة</span><b>${st.questions}</b></div>
+        <div class="kpi"><span>صح</span><b style="color:#15803d">${st.right}</b></div>
+        <div class="kpi"><span>غلط</span><b style="color:#c8372d">${st.wrong}</b></div>
+        <div class="kpi"><span>محاولات</span><b>${st.attempts}</b></div>
+      </div></div>
+      <h3>الدقة حسب الفكرة</h3>${ideaBars(st.byIdea)}
+      <div class="row" style="margin-top:14px"><button class="btn primary" id="fresh">ابدأ جلسة جديدة</button></div>`;
+    app.appendChild(card);
+    $('#fresh',card).onclick=()=>{location.hash='#/';};
+  }).catch(()=>{
+    const c=E('section','card');
+    c.innerHTML='<h2>الرابط مش سليم</h2><p>ممكن يكون اتقص أثناء النسخ. اطلب من مؤمن يبعته تاني.</p><div class="row"><a class="btn primary" href="#/">الرئيسية</a></div>';
+    app.appendChild(c);
+  });
+}
+
+/* ================= المعامل ================= */
+const LABS=[
+  {id:'ion',     title:'مختبر بناء الأيون',        sub:'ضيف أو شيل إلكترون وشوف الشحنة والتوزيع بيتغيروا', render:ionLab},
+  {id:'valence', title:'مستكشف إلكترونات التكافؤ', sub:'اضغط أي عنصر وتعرف نوعه وتكافؤه وسلوكه', render:valenceLab},
+  {id:'lewis',   title:'باني نقاط لويس',           sub:'ارسم النقاط بنفسك للذرات والأيونات والجزيئات', render:lewisLab},
+  {id:'formula', title:'باني الصيغة الأيونية',     sub:'طريقة التبادل خطوة بخطوة مع التأكد أن الشحنة صفر', render:formulaLab},
+  {id:'bond',    title:'مصنّف نوع الرابطة',        sub:'أيوني أم تساهمي؟ وأحادية أم ثنائية أم ثلاثية؟', render:bondLab},
+  {id:'tables',  title:'الجداول التفاعلية',        sub:'رتّب عبارات المقارنة في مكانها الصح', render:tablesLab},
+  {id:'carbon',  title:'مختبر أشكال الكربون',      sub:'ابنِ سلسلة متصلة ومتفرعة وحلقة من 5 ذرات كربون', render:carbonLab}
+];
+function renderLabs(app){
+  const box=E('section','card');
+  box.innerHTML='<div class="eyebrow">المعامل</div><h2>سبع تجارب تفاعلية</h2><p class="lead">كل معمل بيخليك تعمل الحاجة بإيدك بدل ما تقراها. جرّب كل واحد مرة على الأقل قبل التمارين.</p>';
+  const list=E('div','grid');list.style.marginTop='10px';
+  LABS.forEach((l,i)=>{
+    const a=E('a','lessonlink');a.href='#/lab/'+l.id;
+    a.innerHTML=`<span class="numdot">${i+1}</span><span><strong>${l.title}</strong><span>${l.sub}</span></span>`;
+    list.appendChild(a);
+  });
+  box.appendChild(list);app.appendChild(box);
+}
+function renderLab(app,id){
+  const lab=LABS.find(l=>l.id===id)||LABS[0];
+  const shell=E('section','lab');
+  shell.innerHTML=`<header><h2>${lab.title}</h2><p>${lab.sub}</p></header><div class="body" id="labbody"></div>`;
+  app.appendChild(shell);
+  lab.render($('#labbody',shell));
+  const back=E('div','row');back.style.margin='4px 0 10px';
+  const b=E('button','btn ghost','→ كل المعامل');b.onclick=()=>go('#/labs');back.appendChild(b);
+  app.appendChild(back);
+}
+
+/* ================= 1) مختبر بناء الأيون ================= */
+function fillShells(e){
+  const cap=[2,8,8,2],out=[];let r=e;
+  for(let i=0;i<cap.length&&r>0;i++){const n=Math.min(cap[i],r);out.push(n);r-=n;}
+  return out.length?out:[0];
+}
+function atomSVG(Z,e){
+  const shells=fillShells(e),R=[0,50,78,106,132];
+  let s=`<svg viewBox="0 0 320 320" role="img" aria-label="ذرة عدد بروتوناتها ${Z} وعدد إلكتروناتها ${e}">`;
+  s+=`<circle cx="160" cy="160" r="28" fill="#26327e"/>`;
+  s+=`<text x="160" y="158" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" direction="ltr">${Z}+</text>`;
+  s+=`<text x="160" y="174" text-anchor="middle" fill="#c9d3ff" font-size="9">بروتون</text>`;
+  shells.forEach((n,i)=>{
+    const r=R[i+1]||132, last=(i===shells.length-1);
+    s+=`<circle cx="160" cy="160" r="${r}" fill="none" stroke="#c7d2ee" stroke-width="1.3" stroke-dasharray="4 4"/>`;
+    s+=`<text x="${160+r+9}" y="163" fill="#9aa7c6" font-size="10">${['K','L','M','N'][i]}</text>`;
+    for(let k=0;k<n;k++){
+      const a=(k/n)*2*Math.PI-Math.PI/2;
+      const x=160+r*Math.cos(a),y=160+r*Math.sin(a);
+      s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6.6" fill="${last?'#e08a1e':'#3a49a8'}" stroke="#fff" stroke-width="1.2"/>`;
+    }
+  });
+  s+='</svg>';
+  return s;
+}
+function ionLab(root){
+  const groups=[['فلزات',['Na','Mg','Al','K','Ca']],['لافلزات',['N','O','F','S','Cl']],['غازات نبيلة',['Ne','Ar']]];
+  let sym='Na',e=EL.Na.Z,log=[];
+  root.innerHTML=`
+    <div class="chips" id="els"></div>
+    <div class="atomwrap" id="atom"></div>
+    <div class="counters" id="cnt"></div>
+    <div class="row" style="margin:.2em 0 .6em">
+      <button class="btn primary" id="add">+ أضف إلكترون</button>
+      <button class="btn amber" id="rem">− اسحب إلكترون</button>
+      <button class="btn ghost" id="reset">إرجاع الذرة</button>
+      <button class="btn" id="right">الأيون الصحيح لهذا العنصر</button>
+    </div>
+    <div id="status"></div>
+    <div class="log" id="log"></div>`;
+  const els=$('#els',root);
+  groups.forEach(([g,list])=>{
+    const d=E('div','');d.style.marginBottom='4px';
+    d.innerHTML=`<div class="muted" style="font-size:.78rem;font-weight:800">${g}</div>`;
+    const row=E('div','chips');
+    list.forEach(s=>{
+      const b=E('button','chip',s);b.type='button';
+      b.onclick=()=>{sym=s;e=EL[s].Z;log=[];paint();};
+      row.appendChild(b);d.appendChild(row);els.appendChild(d);
+    });
+  });
+  function paint(){
+    const el=EL[sym],Z=el.Z,chg=Z-e;
+    $$('.chip',els).forEach(c=>c.setAttribute('aria-pressed',c.textContent===sym?'true':'false'));
+    $('#atom',root).innerHTML=atomSVG(Z,e);
+    const shells=fillShells(e);
+    $('#cnt',root).innerHTML=`
+      <div class="cnt"><span>بروتونات</span><b>${Z}</b></div>
+      <div class="cnt"><span>إلكترونات</span><b>${e}</b></div>
+      <div class="cnt charge"><span>الشحنة</span><b style="color:${chg>0?'#15803d':chg<0?'#c8372d':'#3d4b66'}">${chg>0?'+':''}${chg}</b></div>`;
+    const outer=shells[shells.length-1], stable=(outer===8)||(Z===2&&e===2);
+    const nobleMap={'2,8':'النيون','2,8,8':'الأرجون','2':'الهيليوم'};
+    const nm=nobleMap[shells.join(',')];
+    let st='';
+    if(stable&&nm&&e!==0){
+      st=`<div class="fb ok"><b>التوزيع مستقر ✓</b>توزيع الإلكترونات <span class="f">${shells.join(' , ')}</span> مثل ${nm}، فمستوى الطاقة الخارجي مكتمل. الشحنة <span class="f">${chg>0?'+':''}${chg}</span>.</div>`;
+    }else{
+      const need=8-outer;
+      let advice;
+      if(el.type==='metal')advice=`الأسهل إنها <b>تفقد ${el.val}</b> إلكترون وتوصل لتوزيع ${el.noble}.`;
+      else if(el.type==='noble')advice=`الغاز النبيل مستقر، فلا يفقد ولا يكتسب.`;
+      else advice=`الأسهل إنها <b>تكتسب ${el.needs}</b> إلكترون وتوصل لتوزيع ${el.noble}.`;
+      const note=(e!==el.Z)?'<br><span class="muted">التوزيع اللي فوق مش توزيع الذرة المتعادلة، لأنك غيّرت عدد الإلكترونات.</span>':'';
+      st=`<div class="fb info"><b>لسه مش مستقر</b>مستوى الطاقة الخارجي فيه ${outer} إلكترون. ${advice} الشحنة الآن <span class="f">${chg>0?'+':''}${chg}</span>.${note}</div>`;
+    }
+    $('#status',root).innerHTML=st;
+    $('#log',root).innerHTML=log.slice(0,6).map(t=>`<div>${t}</div>`).join('')||'<div>ابدأ بالضغط على «أضف إلكترون» أو «اسحب إلكترون» وشوف اللي بيحصل.</div>';
+  }
+  $('#add',root).onclick=()=>{
+    const el=EL[sym],Z=el.Z;
+    if(e>=Z+3){toast('الذرة مش بتكتسب كل ده');return;}
+    const before=e;e++;
+    const chg=Z-e;
+    log.unshift(`<b>أضفت إلكتروناً:</b> بقى عندنا ${e} إلكترون و${Z} بروتون. الشحنة = ${Z} − ${e} = ${chg>0?'+':''}${chg}. ${chg<0?'البروتونات أقل من الإلكترونات، فهو أيون سالب (أنيون).':''}`);
+    paint();
+  };
+  $('#rem',root).onclick=()=>{
+    const el=EL[sym],Z=el.Z;
+    if(e<=Z-3||e<=1){toast('مش هنشيل أكتر من كده');return;}
+    e--;const chg=Z-e;
+    log.unshift(`<b>سحبت إلكتروناً:</b> بقى عندنا ${e} إلكترون و${Z} بروتون. الشحنة = ${Z} − ${e} = ${chg>0?'+':''}${chg}. ${chg>0?'البروتونات أكثر من الإلكترونات، فهو أيون موجب (كاتيون).':''}`);
+    paint();
+  };
+  $('#reset',root).onclick=()=>{e=EL[sym].Z;log.unshift('<b>رجّعت الذرة زي ما كانت:</b> عدد الإلكترونات = عدد البروتونات، والشحنة صفر.');paint();};
+  $('#right',root).onclick=()=>{
+    const el=EL[sym];
+    if(!el.ion){toast('الغاز النبيل مستقر ولا يكوّن أيوناً');return;}
+    const target=el.Z-el.chg;
+    e=target;
+    log.unshift(`<b>الأيون الصحيح:</b> ${sym} ${el.chg>0?'يفقد':'يكتسب'} ${Math.abs(el.chg)} إلكترون، فيصبح <span class="f">${el.ion}</span> بشحنة <span class="f">${el.chg>0?'+':''}${el.chg}</span>.`);
+    paint();
+  };
+  paint();
+}
+
+/* ================= 2) مستكشف إلكترونات التكافؤ ================= */
+const COLUMNS=[
+  {n:1,els:['Li','Na','K'],type:'metal',val:'أحادي'},
+  {n:2,els:['Mg','Ca'],type:'metal',val:'ثنائي'},
+  {n:3,els:['Al'],type:'metal',val:'ثلاثي'},
+  {n:4,els:['C','Si'],type:'nonmetal',val:'رباعي'},
+  {n:5,els:['N','P'],type:'nonmetal',val:'ثلاثي'},
+  {n:6,els:['O','S'],type:'nonmetal',val:'ثنائي'},
+  {n:7,els:['F','Cl'],type:'nonmetal',val:'أحادي'},
+  {n:8,els:['He','Ne','Ar'],type:'noble',val:'صفر'}
+];
+function valenceLab(root){
+  let cur='Na';
+  root.innerHTML=`
+    <p class="muted" style="margin-top:0">الجدول مبسّط على عدد إلكترونات التكافؤ من 1 إلى 8. اضغط أي عنصر.</p>
+    <div id="grid"></div>
+    <div id="panel" style="margin-top:12px"></div>`;
+  function paintGrid(){
+    const t=$('#grid',root);
+    t.innerHTML='<div class="vgrid">'+COLUMNS.map(c=>
+      `<div class="vcol"><div class="vnum">${c.n}</div><div class="vtype">${c.type==='metal'?'فلز':c.type==='noble'?'غاز نبيل':'لافلزي'}</div><div class="vval">${c.val}</div>`+
+      c.els.map(s=>`<button class="chip" data-el="${s}">${s}</button>`).join('')+'</div>').join('')+'</div>';
+    $$('.chip',t).forEach(b=>b.onclick=()=>{cur=b.dataset.el;paintGrid();paintPanel();});
+  }
+  function paintPanel(){
+    const el=EL[cur],p=$('#panel',root);
+    const col=COLUMNS.find(c=>c.els.includes(cur));
+    const typeAr=el.type==='metal'?'فلز':el.type==='noble'?'غاز نبيل':'لافلزي';
+    let action,why,ion;
+    if(el.type==='metal'){action='يفقد '+el.val+' إلكترون';why=`الفلزات عدد إلكترونات تكافؤها من 1 إلى 3، فالأسهل لها أنها تفقدها وتوصل لتوزيع الغاز النبيل الذي يسبقها (${el.noble}).`;ion=`<span class="f">${el.ion}</span> بشحنة <span class="f">${el.chg>0?'+':''}${el.chg}</span>`;}
+    else if(el.type==='noble'){action='لا يتفاعل';why='مستوى الطاقة الخارجي مكتمل (8، والهيليوم 2)، فهي عناصر مستقرة لا تفقد ولا تكتسب ولا تشارك.';ion='لا يكوّن أيوناً';}
+    else if(el.val===4){action='يشارك بـ 4 إلكترونات';why='عنده 4 إلكترونات تكافؤ، لا يفقدها ولا يكتسبها بسهولة، فيشارك بها في روابط تساهمية (مثل الكربون في الميثان).';ion='غالباً روابط تساهمية';}
+    else{action='يكتسب '+el.val+' إلكترون';why=`اللافلزات عدد إلكترونات تكافؤها من 4 إلى 7، فتحتاج ${el.val} إلكترون لتكمل الثمانية وتوصل لتوزيع الغاز النبيل الذي يليها (${el.noble}).`;ion=`<span class="f">${el.ion}</span> بشحنة <span class="f">${el.chg>0?'+':''}${el.chg}</span>`;}
+    p.innerHTML=`
+      <div class="card">
+        <div class="spread"><h3 style="margin:0;font-size:1.2rem">${cur} · ${el.ar}</h3><span class="pill">${typeAr}</span></div>
+        <div class="kpis" style="margin:10px 0">
+          <div class="kpi"><span>العدد الذري</span><b>${el.Z}</b></div>
+          <div class="kpi"><span>التوزيع</span><b class="f" style="font-size:1.05rem">${el.shells.join(',')}</b></div>
+          <div class="kpi"><span>إلكترونات التكافؤ</span><b>${el.val}</b></div>
+          <div class="kpi"><span>التكافؤ</span><b style="font-size:1.05rem">${col?col.val:''}</b></div>
+        </div>
+        <div class="def"><b>${action}</b>${why}</div>
+        <div class="tip"><b>الناتج المتوقع:</b> ${ion}</div>
+        <div class="row"><button class="btn sm" id="toion">جرّبها في مختبر الأيون</button><button class="btn sm ghost" id="tolewis">ارسمها في لويس</button></div>
+      </div>`;
+    $('#toion',p).onclick=()=>go('#/lab/ion');
+    $('#tolewis',p).onclick=()=>go('#/lab/lewis');
+  }
+  paintGrid();paintPanel();
+}
+
+/* ================= 3) باني نقاط لويس ================= */
+const DIRS={t:[0,-1],r:[1,0],b:[0,1],l:[-1,0]};
+const OPP={t:'b',b:'t',r:'l',l:'r'};
+const LEWIS_T=[
+  {id:'Na',g:'ذرات',name:'ذرة الصوديوم Na',atoms:[{s:'Na',x:190,y:130,need:1}],bonds:[]},
+  {id:'Mg',g:'ذرات',name:'ذرة الماغنسيوم Mg',atoms:[{s:'Mg',x:190,y:130,need:2}],bonds:[]},
+  {id:'Al',g:'ذرات',name:'ذرة الألومنيوم Al',atoms:[{s:'Al',x:190,y:130,need:3}],bonds:[]},
+  {id:'C', g:'ذرات',name:'ذرة الكربون C',atoms:[{s:'C',x:190,y:130,need:4}],bonds:[]},
+  {id:'N', g:'ذرات',name:'ذرة النيتروجين N',atoms:[{s:'N',x:190,y:130,need:5}],bonds:[]},
+  {id:'O', g:'ذرات',name:'ذرة الأكسجين O',atoms:[{s:'O',x:190,y:130,need:6}],bonds:[]},
+  {id:'F', g:'ذرات',name:'ذرة الفلور F',atoms:[{s:'F',x:190,y:130,need:7}],bonds:[]},
+  {id:'Cl',g:'ذرات',name:'ذرة الكلور Cl',atoms:[{s:'Cl',x:190,y:130,need:7}],bonds:[]},
+  {id:'H', g:'ذرات',name:'ذرة الهيدروجين H',atoms:[{s:'H',x:190,y:130,need:1}],bonds:[]},
+  {id:'Ne',g:'ذرات',name:'ذرة النيون Ne',atoms:[{s:'Ne',x:190,y:130,need:8}],bonds:[]},
+  {id:'Na+',g:'أيونات',name:'أيون الصوديوم Na+',atoms:[{s:'Na',x:190,y:130,need:0,chg:'+'}],bonds:[]},
+  {id:'Mg2+',g:'أيونات',name:'أيون الماغنسيوم Mg2+',atoms:[{s:'Mg',x:190,y:130,need:0,chg:'2+'}],bonds:[]},
+  {id:'Cl-',g:'أيونات',name:'أيون الكلوريد Cl−',atoms:[{s:'Cl',x:190,y:130,need:8,chg:'-'}],bonds:[]},
+  {id:'O2-',g:'أيونات',name:'أيون الأكسجين O2−',atoms:[{s:'O',x:190,y:130,need:8,chg:'2-'}],bonds:[]},
+  {id:'H2', g:'جزيئات',name:'جزيء الهيدروجين H2',atoms:[{s:'H',x:150,y:130,need:2},{s:'H',x:230,y:130,need:2}],bonds:[[0,1]]},
+  {id:'HCl',g:'جزيئات',name:'جزيء كلوريد الهيدروجين HCl',atoms:[{s:'H',x:135,y:130,need:2},{s:'Cl',x:245,y:130,need:8}],bonds:[[0,1]]},
+  {id:'H2O',g:'جزيئات',name:'جزيء الماء H2O',atoms:[{s:'O',x:190,y:115,need:8},{s:'H',x:110,y:190,need:2},{s:'H',x:270,y:190,need:2}],bonds:[[0,1],[0,2]]},
+  {id:'NH3',g:'جزيئات',name:'جزيء الأمونيا NH3',atoms:[{s:'N',x:190,y:100,need:8},{s:'H',x:105,y:175,need:2},{s:'H',x:275,y:175,need:2},{s:'H',x:190,y:225,need:2}],bonds:[[0,1],[0,2],[0,3]]},
+  {id:'CH4',g:'جزيئات',name:'جزيء الميثان CH4',atoms:[{s:'C',x:190,y:130,need:8},{s:'H',x:190,y:48,need:2},{s:'H',x:318,y:130,need:2},{s:'H',x:190,y:212,need:2},{s:'H',x:62,y:130,need:2}],bonds:[[0,1],[0,2],[0,3],[0,4]]},
+  {id:'O2', g:'جزيئات',name:'جزيء الأكسجين O2 (رابطة ثنائية)',atoms:[{s:'O',x:130,y:130,need:8},{s:'O',x:250,y:130,need:8}],bonds:[[0,1]],order:[2]},
+  {id:'N2', g:'جزيئات',name:'جزيء النيتروجين N2 (رابطة ثلاثية)',atoms:[{s:'N',x:130,y:130,need:8},{s:'N',x:250,y:130,need:8}],bonds:[[0,1]],order:[3]}
+];
+function nearestDir(dx,dy){return Math.abs(dx)>=Math.abs(dy)?(dx>0?'r':'l'):(dy>0?'b':'t');}
+function lewisLab(root){
+  let cur=LEWIS_T[14], lone={}, bonds=[], checked=false;
+  root.innerHTML=`
+    <div class="chips" id="tg"></div>
+    <div class="lewisbox"><div id="stage"></div>
+      <div class="legend"><span><i style="background:#3a49a8"></i>إلكترون</span><span><i style="background:#e08a1e"></i>زوج مشترك (رابطة)</span><span>اضغط الدايرة لزيادة النقاط</span></div>
+    </div>
+    <div class="row" style="margin:.7em 0"><button class="btn primary" id="chk">تحقق</button><button class="btn" id="sol">أرني الحل</button><button class="btn ghost" id="clr">مسح</button></div>
+    <div id="fb"></div>`;
+  const tg=$('#tg',root);
+  ['ذرات','أيونات','جزيئات'].forEach(g=>{
+    const row=E('div','chips');
+    row.innerHTML=`<span class="muted" style="align-self:center;font-size:.78rem;font-weight:800;min-width:48px">${g}</span>`;
+    LEWIS_T.filter(t=>t.g===g).forEach(t=>{
+      const b=E('button','chip','<span style="direction:ltr;unicode-bidi:isolate;display:inline-block">'+t.id+'</span>');b.type='button';
+      b.onclick=()=>{cur=t;lone={};bonds=cur.bonds.map(()=>0);checked=false;paint();paintFb('');};
+      row.appendChild(b);
+    });
+    tg.appendChild(row);
+  });
+  function reset(){lone={};bonds=cur.bonds.map(()=>0);checked=false;}
+  function geometry(){
+    const used=cur.atoms.map(()=>[]);
+    cur.bonds.forEach(([a,b])=>{const A=cur.atoms[a],B=cur.atoms[b];const d=nearestDir(B.x-A.x,B.y-A.y);used[a].push(d);used[b].push(OPP[d]);});
+    const loneSlots=[];
+    cur.atoms.forEach((a,i)=>{
+      if(a.s==='H')return;
+      Object.keys(DIRS).forEach(d=>{if(!used[i].includes(d))loneSlots.push({i,d,x:a.x+DIRS[d][0]*46,y:a.y+DIRS[d][1]*46});});
+    });
+    return {used,loneSlots};
+  }
+  function paint(){
+    $$('.chip',tg).forEach(c=>c.setAttribute('aria-pressed',c.textContent===cur.id?'true':'false'));
+    const g=geometry();
+    let s=`<svg viewBox="0 0 380 260" style="width:100%;height:auto;max-width:500px;display:block;margin:auto" role="img" aria-label="${esc(cur.name)}">`;
+    cur.bonds.forEach(([a,b],bi)=>{
+      const A=cur.atoms[a],B=cur.atoms[b];
+      s+=`<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="#e3e9f7" stroke-width="3"/>`;
+      const n=bonds[bi]||0,mx=(A.x+B.x)/2,my=(A.y+B.y)/2;
+      const dx=B.x-A.x,dy=B.y-A.y,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
+      const px=-uy,py=ux;
+      for(let k=0;k<n;k++){
+        const off=(k-(n-1)/2)*11;
+        const cx=mx+px*off,cy=my+py*off;
+        s+=`<circle cx="${cx-ux*4}" cy="${cy-uy*4}" r="3.4" fill="#e08a1e"/>`;
+        s+=`<circle cx="${cx+ux*4}" cy="${cy+uy*4}" r="3.4" fill="#e08a1e"/>`;
+      }
+      s+=`<circle class="slot bond" data-bond="${bi}" cx="${mx}" cy="${my}" r="19" fill="${n?'rgba(224,138,30,.14)':'rgba(255,255,255,.9)'}" stroke="${n?'#e08a1e':'#d7c3a6'}" stroke-width="2" stroke-dasharray="${n?'0':'4 3'}"/>`;
+      if(!n)s+=`<text x="${mx}" y="${my+4}" text-anchor="middle" font-size="13" fill="#b08447">+</text>`;
+      else s+=`<text x="${mx}" y="${my+4}" text-anchor="middle" font-size="11" font-weight="800" fill="#8a5312">${n}</text>`;
+    });
+    g.loneSlots.forEach(sl=>{
+      const n=lone[sl.i+':'+sl.d]||0;
+      s+=`<circle class="slot lone" data-atom="${sl.i}" data-side="${sl.d}" cx="${sl.x}" cy="${sl.y}" r="16" fill="${n?'#eef2ff':'#fff'}" stroke="${n?'#3a49a8':'#c3cdec'}" stroke-width="2" stroke-dasharray="${n?'0':'4 3'}"/>`;
+      if(n===1)s+=`<circle cx="${sl.x}" cy="${sl.y}" r="3.6" fill="#3a49a8"/>`;
+      if(n===2){
+        const d=DIRS[sl.d],px=-d[1],py=d[0];
+        s+=`<circle cx="${sl.x+px*4.5}" cy="${sl.y+py*4.5}" r="3.2" fill="#3a49a8"/>`;
+        s+=`<circle cx="${sl.x-px*4.5}" cy="${sl.y-py*4.5}" r="3.2" fill="#3a49a8"/>`;
+      }
+    });
+    cur.atoms.forEach((a,i)=>{
+      const br=a.chg?'[':'',br2=a.chg?']':'';
+      s+=`<text x="${a.x}" y="${a.y+9}" text-anchor="middle" font-size="26" font-weight="800" fill="#132038" direction="ltr">${a.s}</text>`;
+      if(a.chg){
+        s+=`<text x="${a.x-30}" y="${a.y+9}" text-anchor="middle" font-size="26" fill="#26327e">[</text>`;
+        s+=`<text x="${a.x+30}" y="${a.y+9}" text-anchor="middle" font-size="26" fill="#26327e">]</text>`;
+        s+=`<text x="${a.x+34}" y="${a.y-8}" font-size="15" font-weight="800" fill="#c8372d" direction="ltr">${a.chg}</text>`;
+      }
+    });
+    s+='</svg>';
+    const st=$('#stage',root);st.innerHTML=s;
+    $$('.slot.bond',st).forEach(el=>el.onclick=()=>{const bi=Number(el.dataset.bond);bonds[bi]=((bonds[bi]||0)+1)%4;checked=false;paint();});
+    $$('.slot.lone',st).forEach(el=>el.onclick=()=>{const k=el.dataset.atom+':'+el.dataset.side;lone[k]=((lone[k]||0)+1)%3;checked=false;paint();});
+  }
+  function totals(){
+    return cur.atoms.map((a,i)=>{
+      let t=0;
+      cur.bonds.forEach((b,bi)=>{if(b[0]===i||b[1]===i)t+=2*(bonds[bi]||0);});
+      Object.keys(lone).forEach(k=>{if(Number(k.split(':')[0])===i)t+=lone[k];});
+      return t;
+    });
+  }
+  function check(){
+    const tot=totals();
+    const bad=cur.atoms.map((a,i)=>({a,i,t:tot[i]})).filter(x=>x.t!==x.a.need);
+    const noBond=cur.bonds.map((b,bi)=>bi).filter(bi=>!bonds[bi]);
+    if(!bad.length&&!noBond.length)return {ok:true,msg:'تمام! كل ذرة عندها العدد الصح من الإلكترونات.'};
+    let msg='';
+    if(bad.length)msg+=bad.map(x=>`ذرة <span class="f">${x.a.s}</span> عندها ${x.t} إلكترون والمطلوب ${x.a.need}${x.t<x.a.need?` (ناقصها ${x.a.need-x.t})`:` (زيادة ${x.t-x.a.need})`}.`).join(' ')+' ';
+    if(noBond.length)msg+='فيه رابطة لسه من غير زوج مشترك.';
+    return {ok:false,msg};
+  }
+  function paintFb(html,cls){$('#fb',root).innerHTML=html?`<div class="fb ${cls||'info'}">${html}</div>`:'';}
+  $('#chk',root).onclick=()=>{
+    const r=check();
+    paintFb(`<b>${r.ok?'صح ✓':'لسه'}</b>${r.msg}`,r.ok?'ok':'bad');
+  };
+  $('#sol',root).onclick=()=>{
+    reset();
+    cur.bonds.forEach((b,bi)=>{bonds[bi]=(cur.order&&cur.order[bi])||1;});
+    const g=geometry();
+    const need=cur.atoms.map(a=>a.need);
+    cur.bonds.forEach((b,bi)=>{need[b[0]]-=2*bonds[bi];need[b[1]]-=2*bonds[bi];});
+    g.loneSlots.forEach(sl=>{const left=need[sl.i];if(left>0){lone[sl.i+':'+sl.d]=Math.min(2,left);need[sl.i]-=Math.min(2,left);}});
+    paint();
+    paintFb('<b>ده الحل</b>كل رابطة بزوج مشترك، والباقي أزواج غير مشتركة.','info');
+  };
+  $('#clr',root).onclick=()=>{reset();paint();paintFb('');};
+  reset();paint();
+}
+
+/* ================= 4) باني الصيغة الأيونية ================= */
+const CATIONS=[{s:'Na',ch:1},{s:'K',ch:1},{s:'Mg',ch:2},{s:'Ca',ch:2},{s:'Al',ch:3}];
+const ANIONS=[{s:'Cl',ch:-1},{s:'F',ch:-1},{s:'O',ch:-2},{s:'S',ch:-2},{s:'N',ch:-3}];
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+function formulaOf(c,a){
+  const g=gcd(Math.abs(c.ch),Math.abs(a.ch));
+  const n1=Math.abs(a.ch)/g,n2=Math.abs(c.ch)/g;
+  return {n1,n2,formula:c.s+(n1>1?n1:'')+a.s+(n2>1?n2:'')};
+}
+function formulaLab(root){
+  let ci=0,ai=0;
+  root.innerHTML=`
+    <div class="grid two" style="gap:10px">
+      <label><span class="muted" style="font-size:.8rem;font-weight:800">الكاتيون (أيون موجب)</span><select class="inp" id="cat">${CATIONS.map((c,i)=>`<option value="${i}">${c.s} (شحنة +${c.ch})</option>`).join('')}</select></label>
+      <label><span class="muted" style="font-size:.8rem;font-weight:800">الأنيون (أيون سالب)</span><select class="inp" id="an">${ANIONS.map((a,i)=>`<option value="${i}">${a.s} (شحنة ${a.ch})</option>`).join('')}</select></label>
+    </div>
+    <div id="work" style="margin-top:12px"></div>`;
+  function paint(){
+    const c=CATIONS[ci],a=ANIONS[ai],r=formulaOf(c,a);
+    const raw1=Math.abs(a.ch),raw2=Math.abs(c.ch);
+    const total1=r.n1*c.ch,total2=r.n2*a.ch;
+    $('#work',root).innerHTML=`
+      <div class="cross">
+        <div class="ioncard cat"><b>${c.s}</b><span>شحنة <span class="f">${c.ch>0?'+':''}${c.ch}</span></span></div>
+        <svg class="xarrow" viewBox="0 0 64 80" aria-hidden="true"><path d="M8 10 Q32 34 52 66" fill="none" stroke="#e08a1e" stroke-width="3" stroke-linecap="round"/><path d="M46 60 L53 69 L42 69" fill="none" stroke="#e08a1e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 10 Q32 34 12 66" fill="none" stroke="#3a49a8" stroke-width="3" stroke-linecap="round"/><path d="M18 60 L11 69 L22 69" fill="none" stroke="#3a49a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="ioncard an"><b>${a.s}</b><span>شحنة <span class="f">${a.ch}</span></span></div>
+      </div>
+      <ol class="steps">
+        <li>شحنة الكاتيون <span class="f">${c.ch>0?'+':''}${c.ch}</span> معناها أننا محتاجين <b>${raw1}</b> من الأنيون.</li>
+        <li>شحنة الأنيون <span class="f">${a.ch}</span> معناها أننا محتاجين <b>${raw2}</b> من الكاتيون.</li>
+        <li>التبادل يعطي <span class="f">${c.s}${raw2>1?raw2:''}${a.s}${raw1>1?raw1:''}</span>${(r.n1!==raw2||r.n2!==raw1)?`، وبالتبسيط تصبح <span class="f">${r.formula}</span>`:''}.</li>
+      </ol>
+      <div class="balance">
+        <div class="balcard">الكاتيونات<b>${r.n1} × (${c.ch>0?'+':''}${c.ch}) = ${total1>0?'+':''}${total1}</b></div>
+        <div class="balcard">الأنيونات<b>${r.n2} × (${a.ch}) = ${total2}</b></div>
+        <div class="balcard" style="background:#eefbf3;border-color:#b9e4c9">المجموع<b style="color:#0f5c33">${total1+total2}</b></div>
+      </div>
+      <p class="muted" style="margin:.2em 0 .6em">اكتب الصيغة النهائية بنفسك:</p>
+      <div class="row" style="flex-wrap:nowrap"><input class="inp mono" id="ans" placeholder="اكتب الصيغة هنا" autocomplete="off"><button class="btn primary" id="chk" style="flex:0 0 auto">تحقق</button></div>
+      <div id="fb"></div>`;
+    $('#ans',root).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#chk',root).click();}});
+    $('#chk',root).onclick=()=>{
+      const v=$('#ans',root).value;
+      const ok=normFormula(v)===normFormula(r.formula);
+      const fb=$('#fb',root);
+      fb.innerHTML=`<div class="fb ${ok?'ok':'bad'}"><b>${ok?'صح ✓':'مش صح'}</b>الصيغة الصحيحة <span class="f">${r.formula}</span>. مجموع الشحنات <span class="f">${total1>0?'+':''}${total1} ${total2}</span> = صفر، فالمركب متعادل الشحنة.</div>`;
+    };
+  }
+  $('#cat',root).onchange=e=>{ci=Number(e.target.value);paint();};
+  $('#an',root).onchange=e=>{ai=Number(e.target.value);paint();};
+  paint();
+}
+
+/* ================= 5) مصنّف نوع الرابطة ================= */
+const PAIRS=[
+  {a:'Na',b:'Cl',t:'ionic',w:'صوديوم فلز + كلور لافلزي: الفلز يفقد إلكتروناً واللافلزي يكتسبه، فيحدث تجاذب كهربي.'},
+  {a:'Mg',b:'O',t:'ionic',w:'ماغنسيوم فلز + أكسجين لافلزي: ينتقل إلكترونان ويتكون MgO الأيوني.'},
+  {a:'K',b:'F',t:'ionic',w:'بوتاسيوم فلز + فلور لافلزي: فلز مع لافلزي دائماً أيوني.'},
+  {a:'Al',b:'O',t:'ionic',w:'ألومنيوم فلز + أكسجين لافلزي: ينتقل 3 إلكترونات ويتكون Al2O3.'},
+  {a:'Ca',b:'Cl',t:'ionic',w:'كالسيوم فلز + كلور لافلزي: يتكون CaCl2 برابطة أيونية.'},
+  {a:'H',b:'H',t:'covalent',w:'ذرتان لافلزيتان من نفس العنصر: تشاركان بإلكترون واحد، رابطة تساهمية أحادية.'},
+  {a:'H',b:'Cl',t:'covalent',w:'هيدروجين وكلور كلاهما لافلزي: مشاركة بالإلكترونات دون فقد أو اكتساب.'},
+  {a:'O',b:'O',t:'covalent',w:'ذرتان أكسجين لافلزيتان: كل واحدة تحتاج إلكترونين، فتتكون رابطة ثنائية.'},
+  {a:'N',b:'N',t:'covalent',w:'ذرتان نيتروجين: كل واحدة تحتاج 3 إلكترونات، فتتكون رابطة ثلاثية.'},
+  {a:'H',b:'O',t:'covalent',w:'هيدروجين وأكسجين لافلزيان: يتكون الماء بروابط تساهمية أحادية.'},
+  {a:'C',b:'H',t:'covalent',w:'كربون وهيدروجين لافلزيان: أربع روابط تساهمية أحادية في الميثان.'},
+  {a:'N',b:'H',t:'covalent',w:'نيتروجين وهيدروجين لافلزيان: ثلاث روابط أحادية في الأمونيا.'}
+];
+const BONDS=[
+  {f:'H2',t:1,w:'كل ذرة هيدروجين تحتاج إلكتروناً واحداً، فيتشاركان بزوج واحد: أحادية.'},
+  {f:'HCl',t:1,w:'الهيدروجين يحتاج إلكتروناً والكلور يحتاج إلكتروناً: زوج مشترك واحد، أحادية.'},
+  {f:'H2O',t:1,w:'الأكسجين يرتبط بذرتي هيدروجين، كل رابطة زوج واحد: أحادية (اثنتان).'},
+  {f:'NH3',t:1,w:'النيتروجين يرتبط بثلاث ذرات هيدروجين، كل رابطة أحادية.'},
+  {f:'CH4',t:1,w:'الكربون يرتبط بأربع ذرات هيدروجين بأربع روابط أحادية.'},
+  {f:'Cl2',t:1,w:'كل ذرة كلور تحتاج إلكتروناً واحداً: زوج مشترك واحد، أحادية.'},
+  {f:'O2',t:2,w:'كل ذرة أكسجين تحتاج إلكترونين: زوجان مشتركان، ثنائية.'},
+  {f:'N2',t:3,w:'كل ذرة نيتروجين تحتاج 3 إلكترونات: ثلاثة أزواج، ثلاثية.'}
+];
+function bondLab(root){
+  let mode='type',i=0,ok=0,bad=0;
+  root.innerHTML=`
+    <div class="chips" id="mode">
+      <button class="chip" data-m="type" aria-pressed="true">عنصران: أيوني أم تساهمي؟</button>
+      <button class="chip" data-m="order" aria-pressed="false">صيغة: أحادية أم ثنائية أم ثلاثية؟</button>
+    </div>
+    <div id="card" style="margin-top:10px"></div>`;
+  const list=()=>mode==='type'?shuffle(PAIRS):shuffle(BONDS);
+  let queue=list();
+  function paint(){
+    $$('.chip',$('#mode',root)).forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode?'true':'false'));
+    const q=queue[i%queue.length];
+    const card=$('#card',root);
+    if(mode==='type'){
+      card.innerHTML=`
+        <div class="qhead"><span>جرّب بنفسك</span><span>صح ${ok} · غلط ${bad}</span></div>
+        <div class="qprompt" style="text-align:center;font-size:1.4rem"><span class="f">${q.a}</span> + <span class="f">${q.b}</span></div>
+        <p class="muted" style="text-align:center;margin-top:-.3em">${EL[q.a].ar} و${EL[q.b].ar}</p>
+        <div class="row" style="justify-content:center">
+          <button class="btn primary" data-t="ionic">رابطة أيونية</button>
+          <button class="btn amber" data-t="covalent">رابطة تساهمية</button>
+        </div>
+        <div id="f"></div>`;
+    }else{
+      card.innerHTML=`
+        <div class="qhead"><span>نوع الرابطة في الجزيء</span><span>صح ${ok} · غلط ${bad}</span></div>
+        <div class="qprompt" style="text-align:center;font-size:1.6rem"><span class="f">${q.f}</span></div>
+        <div class="row" style="justify-content:center">
+          <button class="btn" data-t="1">أحادية −</button>
+          <button class="btn" data-t="2">ثنائية =</button>
+          <button class="btn" data-t="3">ثلاثية ≡</button>
+        </div>
+        <div id="f"></div>`;
+    }
+    $$('[data-t]',card).forEach(b=>b.onclick=()=>{
+      const v=mode==='type'?b.dataset.t:Number(b.dataset.t);
+      const good=v===q.t;
+      good?ok++:bad++;
+      $('#f',card).innerHTML=`<div class="fb ${good?'ok':'bad'}"><b>${good?'صح ✓':'مش صح'}</b>${q.w}</div>
+        <button class="btn primary" id="nx" style="margin-top:8px">اللي بعده ←</button>`;
+      $$('[data-t]',card).forEach(x=>x.disabled=true);
+      $('#nx',card).onclick=()=>{i++;paint();};
+    });
+  }
+  $$('.chip',$('#mode',root)).forEach(b=>b.onclick=()=>{mode=b.dataset.m;i=0;ok=0;bad=0;queue=list();paint();});
+  paint();
+}
+
+/* ================= 6) الجداول التفاعلية ================= */
+const SORTERS=[
+ {id:'s1',title:'الذرة أم الأيون؟',l:'الذرة',r:'الأيون',items:[
+   ['متعادلة الشحنة الكهربية.','l'],
+   ['موجب أو سالب الشحنة الكهربية.','r'],
+   ['عدد الإلكترونات بها يساوي عدد البروتونات.','l'],
+   ['عدد الإلكترونات به لا يساوي عدد البروتونات.','r'],
+   ['مستوى الطاقة الخارجي مكتمل بالإلكترونات، باستثناء ذرات الغازات النبيلة.','l'],
+   ['مستوى الطاقة الخارجي به مكتمل بالإلكترونات.','r']]},
+ {id:'s2',title:'الكاتيون أم الأنيون؟',l:'الأيون الموجب (كاتيون)',r:'الأيون السالب (أنيون)',items:[
+   ['ذرة عنصر فلزي فقدت إلكتروناً أو أكثر.','l'],
+   ['ذرة عنصر لافلزي اكتسبت إلكتروناً أو أكثر.','r'],
+   ['يحمل عدداً من الشحنات الموجبة يساوي عدد الإلكترونات المفقودة.','l'],
+   ['يحمل عدداً من الشحنات السالبة يساوي عدد الإلكترونات المكتسبة.','r'],
+   ['عدد الإلكترونات فيه أقل من عدد البروتونات.','l'],
+   ['عدد الإلكترونات فيه أكبر من عدد البروتونات.','r'],
+   ['عدد مستويات الطاقة فيه أقل من عدد مستويات الطاقة في ذرته.','l'],
+   ['عدد مستويات الطاقة فيه يساوي عدد مستويات الطاقة في ذرته.','r'],
+   ['توزيعه الإلكتروني يشبه أقرب غاز نبيل يسبقه في الجدول الدوري.','l'],
+   ['توزيعه الإلكتروني يشبه أقرب غاز نبيل يليه في الجدول الدوري.','r']]},
+ {id:'s3',title:'الترابط الأيوني أم التساهمي؟',l:'الترابط الأيوني',r:'الترابط التساهمي',items:[
+   ['ينشأ بين أيون موجب لذرة عنصر فلزي وأيون سالب لذرة عنصر لافلزي.','l'],
+   ['ينشأ بين ذرتين لعنصرين لافلزيين، واحد أو مختلفين.','r'],
+   ['يتم بفقد واكتساب الإلكترونات.','l'],
+   ['يتم بالمشاركة بالإلكترونات دون فقد أو اكتساب.','r'],
+   ['ينشأ نتيجة للتجاذب الكهربي بين أيون موجب وأيون سالب.','l'],
+   ['ينشأ بمشاركة كل ذرة بإلكترون أو أكثر من إلكترونات التكافؤ المفردة.','r'],
+   ['لا يمكن أن ينشأ بين ذرتين لعنصر واحد.','l'],
+   ['يمكن أن ينشأ بين ذرتين لعنصر واحد لافلزي مثل H2.','r'],
+   ['ينتج عنه جزيئات مركبات فقط مثل NaCl.','l'],
+   ['ينتج عنه جزيئات عناصر مثل H2 أو مركبات مثل HCl.','r']]},
+ {id:'s4',title:'كلوريد الصوديوم أم كلوريد الهيدروجين؟',l:'كلوريد الصوديوم NaCl',r:'كلوريد الهيدروجين HCl',items:[
+   ['مركب أيوني.','l'],
+   ['مركب تساهمي.','r'],
+   ['الرابطة ناتجة عن التجاذب الكهربي بين كاتيون الصوديوم وأنيون الكلوريد.','l'],
+   ['الرابطة ناتجة عن مشاركة ذرة الكلور بإلكترون التكافؤ المفرد مع إلكترون ذرة الهيدروجين.','r'],
+   ['الحالة الفيزيائية صلبة.','l'],
+   ['الحالة الفيزيائية غازية.','r'],
+   ['درجتا الانصهار والغليان مرتفعة.','l'],
+   ['درجتا الانصهار والغليان منخفضة.','r'],
+   ['لا يتفاعل مع محلول الصودا الكاوية.','l'],
+   ['يتفاعل مع محلول الصودا الكاوية.','r'],
+   ['الصيغة الحقيقية NaCl.','l'],
+   ['الصيغة الحقيقية HCl.','r']]},
+ {id:'s5',title:'المركبات الأيونية أم التساهمية؟',l:'خواص المركبات الأيونية',r:'خواص المركبات التساهمية',items:[
+   ['معظمها تذوب في الماء.','l'],
+   ['معظمها لا تذوب في الماء.','r'],
+   ['محاليلها المائية ومصهوراتها توصل التيار الكهربي.','l'],
+   ['لا توصل التيار الكهربي عادة.','r'],
+   ['درجات انصهارها وغليانها مرتفعة.','l'],
+   ['درجات انصهارها وغليانها منخفضة.','r']]}
+];
+function tablesLab(root){
+  root.innerHTML='<p class="muted" style="margin-top:0">خمسة جداول من الكتاب. اضغط العبارة الأول، وبعدها اضغط العمود اللي تنتمي إليه. اضغط أي عبارة موضوعة ترجع مكانها.</p><div id="list"></div>';
+  const list=$('#list',root);
+  SORTERS.forEach((cfg,idx)=>{
+    const box=E('section','card');box.style.marginBottom='12px';
+    const head=E('div','spread');head.style.cursor='pointer';
+    head.innerHTML=`<h3 style="margin:0;font-size:1.02rem">${idx+1}. ${cfg.title}</h3><span class="pill" id="tag-${cfg.id}">لسه</span>`;
+    box.appendChild(head);
+    const body=E('div');body.style.marginTop='10px';body.hidden=idx!==0;
+    box.appendChild(body);
+    head.onclick=()=>{body.hidden=!body.hidden;};
+    list.appendChild(box);
+    makeSorter(cfg,body,$('#tag-'+cfg.id,box));
+  });
+}
+function makeSorter(cfg,host,tag){
+  const items=shuffle(cfg.items.map((x,i)=>({id:cfg.id+i,t:x[0],side:x[1]})));
+  let place={},sel=null,checked=false;
+  host.innerHTML=`
+    <div class="bank" id="bank" style="display:flex;flex-wrap:wrap;gap:6px;min-height:40px;padding:6px;background:#f7f9ff;border:1px dashed #cdd8f2;border-radius:12px"></div>
+    <div class="grid two" style="margin-top:10px;gap:8px">
+      <div class="col" data-side="l" style="border:2px solid #d8e2fb;border-radius:14px;padding:8px;min-height:70px;background:#f9fbff">
+        <div style="font-weight:900;font-size:.86rem;color:#26327e;margin-bottom:6px">${cfg.l}</div>
+        <div class="drop" style="display:grid;gap:6px"></div>
+      </div>
+      <div class="col" data-side="r" style="border:2px solid #f6ddb6;border-radius:14px;padding:8px;min-height:70px;background:#fffdf8">
+        <div style="font-weight:900;font-size:.86rem;color:#8a5a17;margin-bottom:6px">${cfg.r}</div>
+        <div class="drop" style="display:grid;gap:6px"></div>
+      </div>
+    </div>
+    <div class="row" style="margin-top:8px"><button class="btn primary sm" id="chk">تحقق</button><button class="btn sm" id="rev">أظهر الحل</button><button class="btn ghost sm" id="rst">من الأول</button></div>
+    <div id="fb"></div>`;
+  const bank=$('#bank',host);
+  function chip(it,placed){
+    const b=E('button','sitem',it.t);
+    b.type='button';
+    b.dataset.id=it.id;
+    b.style.cssText='text-align:right;font:inherit;font-size:.88rem;font-weight:650;line-height:1.5;padding:8px 10px;border-radius:10px;border:1.5px solid #dde4f1;background:#fff;cursor:pointer;width:100%;min-height:42px';
+    if(sel===it.id){b.style.borderColor='#26327e';b.style.background='#eef2ff';b.style.boxShadow='0 0 0 3px #26327e22';}
+    if(checked&&placed){
+      const good=place[it.id]===it.side;
+      b.style.borderColor=good?'#9fd9b6':'#f2b7b1';
+      b.style.background=good?'#eefbf3':'#fdeeec';
+    }
+    b.onclick=e=>{
+      e.stopPropagation();
+      if(placed){delete place[it.id];checked=false;sel=null;}
+      else sel=(sel===it.id?null:it.id);
+      paint();
+    };
+    return b;
+  }
+  function paint(){
+    bank.innerHTML='';
+    const unplaced=items.filter(it=>!place[it.id]);
+    if(!unplaced.length)bank.innerHTML='<span class="muted" style="font-size:.85rem">كل العبارات اتوزعت. اضغط «تحقق».</span>';
+    unplaced.forEach(it=>bank.appendChild(chip(it,false)));
+    $$('.col',host).forEach(col=>{
+      const side=col.dataset.side,drop=$('.drop',col);
+      drop.innerHTML='';
+      const mine=items.filter(it=>place[it.id]===side);
+      if(!mine.length)drop.innerHTML='<span class="muted" style="font-size:.82rem">— اضغط العبارة بعدين هنا —</span>';
+      mine.forEach(it=>drop.appendChild(chip(it,true)));
+      col.onclick=()=>{if(sel){place[sel]=side;sel=null;checked=false;paint();}};
+      col.style.cursor=sel?'pointer':'default';
+      col.style.outline=sel?'3px solid #26327e33':'none';
+    });
+  }
+  $('#chk',host).onclick=()=>{
+    checked=true;
+    let good=0,badN=0;
+    items.forEach(it=>{if(place[it.id]){place[it.id]===it.side?good++:badN++;}});
+    const left=items.length-good-badN;
+    const allOk=good===items.length;
+    $('#fb',host).innerHTML=`<div class="fb ${allOk?'ok':'bad'}"><b>${allOk?'تمام ✓':'لسه فيه غلط'}</b>صح ${good} من ${items.length}${badN?` · غلط ${badN}`:''}${left?` · ${left} لسه في البنك`:''}.</div>`;
+    tag.textContent=allOk?'خلص ✓':good+'/'+items.length;
+    tag.className='pill '+(allOk?'green':'amber');
+    paint();
+  };
+  $('#rev',host).onclick=()=>{items.forEach(it=>place[it.id]=it.side);checked=true;paint();$('#fb',host).innerHTML='<div class="fb info"><b>ده الترتيب الصح</b>قارنه باللي عملته.</div>';};
+  $('#rst',host).onclick=()=>{place={};sel=null;checked=false;paint();$('#fb',host).innerHTML='';tag.textContent='لسه';tag.className='pill';};
+  paint();
+}
+
+/* ================= 7) مختبر أشكال الكربون ================= */
+function carbonLab(root){
+  const N=6,S=44,P=14;
+  let cells=[],challenge=null,won=false;
+  root.innerHTML=`
+    <p class="muted" style="margin-top:0">اضغط على الشبكة تحط ذرة كربون (5 ذرات بالكتير). الذرات المتجاورة أفقياً أو رأسياً بتترابط. الكربون له 4 روابط، والباقي بيكمله هيدروجين.</p>
+    <div class="row" style="margin-bottom:8px">
+      <button class="btn sm" data-ch="chain">اعمل سلسلة متصلة</button>
+      <button class="btn sm" data-ch="branch">اعمل سلسلة متفرعة</button>
+      <button class="btn sm" data-ch="ring">اعمل شكل حلقي</button>
+      <button class="btn sm ghost" id="clr">مسح</button>
+    </div>
+    <div id="stage"></div>
+    <div id="info" style="margin-top:10px"></div>`;
+  const NB=[[1,0],[-1,0],[0,1],[0,-1]];
+  function adj(){
+    const key=(r,c)=>r+','+c,set=new Set(cells.map(x=>key(x.r,x.c)));
+    const g={};cells.forEach(x=>{g[key(x.r,x.c)]=[];});
+    cells.forEach(x=>{
+      NB.forEach(([dr,dc])=>{
+        const k=key(x.r+dr,x.c+dc);
+        if(set.has(k))g[key(x.r,x.c)].push(k);
+      });
+    });
+    return g;
+  }
+  function classify(){
+    if(cells.length!==5)return {key:'',label:`عندك ${cells.length} ذرات كربون، والمطلوب 5`};
+    const g=adj(),keys=Object.keys(g);
+    const seen=new Set([keys[0]]),q=[keys[0]];
+    while(q.length){const k=q.pop();g[k].forEach(n=>{if(!seen.has(n)){seen.add(n);q.push(n);}});}
+    if(seen.size!==5)return {key:'dis',label:'الذرات مش متصلة ببعضها'};
+    let edges=0,maxDeg=0;
+    keys.forEach(k=>{edges+=g[k].length;maxDeg=Math.max(maxDeg,g[k].length);});
+    edges/=2;
+    if(edges>=5)return {key:'ring',label:'شكل حلقي'};
+    if(maxDeg>=3)return {key:'branch',label:'سلسلة متفرعة'};
+    return {key:'chain',label:'سلسلة متصلة'};
+  }
+  function paint(){
+    const g=adj();
+    let s=`<svg viewBox="0 0 ${N*S+P*2} ${N*S+P*2}" style="width:100%;max-width:400px;height:auto;display:block;margin:auto" role="img" aria-label="شبكة بناء الكربون">`;
+    s+=`<rect x="0" y="0" width="${N*S+P*2}" height="${N*S+P*2}" fill="#fbfcff" rx="14"/>`;
+    for(let r=0;r<N;r++)for(let c=0;c<N;c++){
+      s+=`<circle class="cell" data-r="${r}" data-c="${c}" cx="${P+c*S+S/2}" cy="${P+r*S+S/2}" r="15" fill="#fff" stroke="#dbe3f5" stroke-width="1.5" style="cursor:pointer"/>`;
+    }
+    const drawn=new Set();
+    cells.forEach(x=>{
+      g[x.r+','+x.c].forEach(k=>{
+        const [r2,c2]=k.split(',').map(Number);
+        const id=[x.r,x.c,r2,c2].join('-'),id2=[r2,c2,x.r,x.c].join('-');
+        if(drawn.has(id)||drawn.has(id2))return;
+        drawn.add(id);
+        s+=`<line x1="${P+x.c*S+S/2}" y1="${P+x.r*S+S/2}" x2="${P+c2*S+S/2}" y2="${P+r2*S+S/2}" stroke="#26327e" stroke-width="4" stroke-linecap="round"/>`;
+      });
+    });
+    cells.forEach(x=>{
+      const deg=g[x.r+','+x.c].length;
+      s+=`<circle cx="${P+x.c*S+S/2}" cy="${P+x.r*S+S/2}" r="15" fill="#26327e"/>`;
+      s+=`<text x="${P+x.c*S+S/2}" y="${P+x.r*S+S/2+5}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">C</text>`;
+      s+=`<text x="${P+x.c*S+S/2}" y="${P+x.r*S+S/2-20}" text-anchor="middle" font-size="9" fill="#8a5a17" font-weight="700">${4-deg}H</text>`;
+    });
+    s+='</svg>';
+    $('#stage',root).innerHTML=s;
+    $$('.cell',root).forEach(el=>el.onclick=()=>{
+      const r=Number(el.dataset.r),c=Number(el.dataset.c);
+      const i=cells.findIndex(x=>x.r===r&&x.c===c);
+      if(i>=0)cells.splice(i,1);
+      else{if(cells.length>=5){toast('عندك 5 ذرات كربون بالفعل، شيل واحدة الأول');return;}cells.push({r,c});}
+      won=false;paint();
+    });
+    const cl=classify();
+    const extra={chain:'السلسلة المتصلة: كل ذرة كربون متصلة بجار أو اتنين، مفيش تفرع ومفيش حلقة.',branch:'السلسلة المتفرعة: فيها ذرة كربون متصلة بتلات ذرات، فبيخرج منها فرع.',ring:'الشكل الحلقي: السلسلة مقفولة على نفسها. الكتاب بيرسمها خماسية، وعلى الشبكة أسهل طريقة إنك تعمل حلقة مربعة من 4 ذرات وتحط الخامسة جنبها.',dis:'لازم كل ذرات الكربون تكون متصلة ببعضها.', '':'حط 5 ذرات الأول.'}[cl.key];
+    let html=`<div class="fb info"><b>الشكل الحالي: ${cl.label}</b>${extra}</div>`;
+    if(challenge&&cl.key===challenge&&!won){won=true;html=`<div class="fb ok"><b>برافو ✓ عملت ${cl.label} من 5 ذرات كربون</b>${extra} نفس عدد الذرات، شكل مختلف، وده اللي بيخلي خواص المركبات العضوية مختلفة.</div>`;}
+    $('#info',root).innerHTML=html;
+  }
+  $$('[data-ch]',root).forEach(b=>b.onclick=()=>{challenge=b.dataset.ch;won=false;paint();});
+  $('#clr',root).onclick=()=>{cells=[];won=false;paint();};
+  paint();
+}
+
+/* ================= التشغيل ================= */
+loadState();
+updateScore();
+if(!location.hash)location.hash='#/';
+render();
+window.addEventListener('hashchange',render);
+
+
+</script>
+</body>
+</html>
